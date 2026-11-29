@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-11-27T19:30:45.897Z
+> Automatically updated: 2026-11-29T18:44:53.846Z
 
-206 transcripts are available across 207 long-form videos. Each transcript is stored in its own readable Markdown file.
+210 transcripts are available across 211 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -216,3 +216,7 @@ The archive checks for new uploads once every 24 hours.
 205. [How To Provide A Solution For Every Seller (HINT: There Are ONLY 4...)](./transcripts/9HxDGrP470U.md) — en
 206. [How To Wholesale 3 Deals A Month - JUST Cold Calling](./transcripts/USxmXC63fcQ.md) — en
 207. [What it Takes To Wholesale Deals \[EVERY Single Month\]](./transcripts/jQHwj4lYlMU.md) — en
+208. [The DO NOT CALL (DNC) List Is Dead. Cold Calling Sellers Is Back!](./transcripts/5n9-wzEO8U4.md) — en
+209. [The Worst Regulation For Wholesalers Just Passed in Washington (HB 1081)](./transcripts/4NKiLuARDTk.md) — en
+210. [How To CONVINCE PMLs To Lend You Their Money On Deals](./transcripts/XshR6NPf4A0.md) — en
+211. [The ONLY 5 Metrics That Matter In A Wholesale Real Estate Business](./transcripts/VbAA7TcCmqE.md) — en
