@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-11-28T18:16:50.593Z
+> Automatically updated: 2026-11-29T18:44:18.032Z
 
-209 transcripts are available across 212 long-form videos. Each transcript is stored in its own readable Markdown file.
+213 transcripts are available across 213 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -206,18 +206,19 @@ The archive checks for new uploads once every 24 hours.
 195. [22 Year Old Does $122,000 In First Year Wholesaling](./transcripts/PW9f_i35mYc.md) — en
 196. [ZERO Experience Required | 4 Deals in 4 Months](./transcripts/Gz5uJRsAfq8.md) — en
 197. [THE BEST WAY to Find On-Market Wholesale Deals | Access the MLS](./transcripts/rQP9xpV4Kbo.md) — en
-198. [21 Year Old Makes $93,000 in a Single Month (Small Market)](./transcripts/o8_-IvQeiVM.md) — Transcript unavailable
-199. [4 Questions to Pre-qualify Every Motivated Seller](./transcripts/tOiOxgCQ3W8.md) — Transcript unavailable
-200. [Marine Makes $100,000 Wholesaling Part-Time | Wholesaling Inc Podcast](./transcripts/deeWlHBc054.md) — Transcript unavailable
-201. [Getting Rich is Easy. STAYING Rich is Hard | Building Wealth with Wholesaling](./transcripts/rtN3nw0qdMI.md) — en
-202. [New Wholesaler Does 16 Deals in 8 Months](./transcripts/r7NqM7uxfZY.md) — en
-203. [80% of Wholesalers Get Their First Deal With This Strategy](./transcripts/KpNdM0CPJG4.md) — en
-204. [Building a 7-Figure Team | 20 Steps to Wholesaling \[Part 5\]](./transcripts/3QYV61I37_c.md) — en
-205. [Best Title Company for Wholesalers? \[Automate the Deal\]](./transcripts/9tAewL43s-U.md) — en
-206. [Build a Cash Buyers List in 24 Hours | 20 Steps to Wholesaling \[Part 4\]](./transcripts/zriHqFMHouw.md) — en
-207. [Get the Seller to Sign the Contract | 20 Steps to Wholesaling \[Part 3\]](./transcripts/iRWOj2k6OcU.md) — en
-208. [20 Steps to a Million Dollar Wholesaling Business \[Part 2\]](./transcripts/Vz6yzr4f7nU.md) — en
-209. [20 Steps to a Million Dollar Wholesaling Business \[Part 1\]](./transcripts/Sh8m8a4-viY.md) — en
-210. [$150 Million in Apartments | 400+ Flips | Lessons From a Real Estate Titan](./transcripts/h_1V6p8D-n0.md) — en
-211. [Ultimate Side Hustle for 2023 | Part-Time Wholesaler Closes $86,000 Deal](./transcripts/em2V8RuFZFY.md) — en
-212. [30 Wholesale Deals with $0 Spent on Marketing](./transcripts/SLh8qL-eF9s.md) — en
+198. [Getting Rich is Easy. STAYING Rich is Hard | Building Wealth with Wholesaling](./transcripts/rtN3nw0qdMI.md) — en
+199. [New Wholesaler Does 16 Deals in 8 Months](./transcripts/r7NqM7uxfZY.md) — en
+200. [80% of Wholesalers Get Their First Deal With This Strategy](./transcripts/KpNdM0CPJG4.md) — en
+201. [Building a 7-Figure Team | 20 Steps to Wholesaling \[Part 5\]](./transcripts/3QYV61I37_c.md) — en
+202. [Best Title Company for Wholesalers? \[Automate the Deal\]](./transcripts/9tAewL43s-U.md) — en
+203. [Build a Cash Buyers List in 24 Hours | 20 Steps to Wholesaling \[Part 4\]](./transcripts/zriHqFMHouw.md) — en
+204. [Get the Seller to Sign the Contract | 20 Steps to Wholesaling \[Part 3\]](./transcripts/iRWOj2k6OcU.md) — en
+205. [20 Steps to a Million Dollar Wholesaling Business \[Part 2\]](./transcripts/Vz6yzr4f7nU.md) — en
+206. [20 Steps to a Million Dollar Wholesaling Business \[Part 1\]](./transcripts/Sh8m8a4-viY.md) — en
+207. [$150 Million in Apartments | 400+ Flips | Lessons From a Real Estate Titan](./transcripts/h_1V6p8D-n0.md) — en
+208. [Ultimate Side Hustle for 2023 | Part-Time Wholesaler Closes $86,000 Deal](./transcripts/em2V8RuFZFY.md) — en
+209. [21 Year Old Makes $93,000 in a Single Month (Small Market)](./transcripts/o8_-IvQeiVM.md) — en
+210. [30 Wholesale Deals with $0 Spent on Marketing](./transcripts/SLh8qL-eF9s.md) — en
+211. [4 Questions to Pre-qualify Every Motivated Seller](./transcripts/tOiOxgCQ3W8.md) — en
+212. [Marine Makes $100,000 Wholesaling Part-Time | Wholesaling Inc Podcast](./transcripts/deeWlHBc054.md) — en
+213. [Wholesalers Do Their First Flip and Make $293,000](./transcripts/WxtMtwPg9K4.md) — en
