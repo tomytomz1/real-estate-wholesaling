@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-11-27T19:30:13.444Z
+> Automatically updated: 2026-11-29T18:44:36.764Z
 
-208 transcripts are available across 208 long-form videos. Each transcript is stored in its own readable Markdown file.
+212 transcripts are available across 212 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -217,3 +217,7 @@ The archive checks for new uploads once every 24 hours.
 206. [What People Get Wrong About Setting Goals (Unrealistic)](./transcripts/zR9jylKuKvo.md) — en
 207. [The Most Impactful Change I've Ever Made](./transcripts/nnSyMZc-kB4.md) — en
 208. [How to Transform your Life and Find Good People to Hire](./transcripts/ppFpfwGzHhY.md) — en
+209. [What I learned growing up poor](./transcripts/X8LuTA180jQ.md) — en
+210. [The Event That Brought the Wholesale Community Together](./transcripts/WfsvqjjySbM.md) — en
+211. [The MUST WATCH Real Estate Competition Closer Olympics](./transcripts/JkTtkHlwDRI.md) — en
+212. [We Reserve the Right to Change Our Minds](./transcripts/nyJinMYYtjk.md) — en
