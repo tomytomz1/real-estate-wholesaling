@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-11-29T18:45:24.240Z
+> Automatically updated: 2026-11-30T23:28:08.969Z
 
-228 transcripts are available across 228 long-form videos. Each transcript is stored in its own readable Markdown file.
+232 transcripts are available across 232 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -237,3 +237,7 @@ The archive checks for new uploads once every 24 hours.
 226. [From Isolation to Collaboration in Alaska](./transcripts/1mKIhk2uY4k.md) — en
 227. [Helping a Stranger Get Their First Deal in Hawaii | Creative Nation Tour](./transcripts/2AKOeKXMHcY.md) — en
 228. [Electrician Turned Investor Found a Way to Get Paid Twice! (Here's How)](./transcripts/ZSpVE-aLw0s.md) — en
+229. [The Real Estate Strategy Nobody Believes Works (But It Does)](./transcripts/WvtFTBtJG-8.md) — en
+230. [How I'd Start in Real Estate in 2026 (If I Had to Start Over)](./transcripts/6ITYRzAcuKI.md) — en
+231. [The Creative Finance Call Every Investor Needs to Hear](./transcripts/pTFKUHY9As4.md) — en
+232. [THIS Is How You Get Your First Real Estate Deal (No Talking To Sellers Required)](./transcripts/s36E297h2nI.md) — en
