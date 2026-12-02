@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-11-30T23:28:08.969Z
+> Automatically updated: 2026-12-02T08:04:17.581Z
 
-232 transcripts are available across 232 long-form videos. Each transcript is stored in its own readable Markdown file.
+236 transcripts are available across 236 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -241,3 +241,7 @@ The archive checks for new uploads once every 24 hours.
 230. [How I'd Start in Real Estate in 2026 (If I Had to Start Over)](./transcripts/6ITYRzAcuKI.md) — en
 231. [The Creative Finance Call Every Investor Needs to Hear](./transcripts/pTFKUHY9As4.md) — en
 232. [THIS Is How You Get Your First Real Estate Deal (No Talking To Sellers Required)](./transcripts/s36E297h2nI.md) — en
+233. [Not Ready for Big Real Estate Deals? You're Wrong!](./transcripts/hIH0uoNZJV8.md) — en
+234. [The Government Pays Me Every Month (Super Section 8 Explained)](./transcripts/j7tstp_JXL0.md) — en
+235. [Multifamily Millions: The Power of Creative Finance](./transcripts/tHF89UDtVxs.md) — en
+236. [Own a Neighborhood - It’s Not That Hard](./transcripts/3AN5SCiF1es.md) — en
