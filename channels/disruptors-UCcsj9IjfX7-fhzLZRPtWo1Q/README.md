@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-11-30T23:27:22.533Z
+> Automatically updated: 2026-12-02T08:03:16.074Z
 
-216 transcripts are available across 216 long-form videos. Each transcript is stored in its own readable Markdown file.
+220 transcripts are available across 220 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -225,3 +225,7 @@ The archive checks for new uploads once every 24 hours.
 214. [The TRUTH About Debt Collections](./transcripts/sr6vw6aALpo.md) — en
 215. [Why Real Estate Agents come off as disingenuous](./transcripts/BNy0c1hMiJE.md) — en
 216. [From Broke Realtor to Flipping 83 Houses in 2022](./transcripts/ZzlGlGYP0Gs.md) — en
+217. [Chris Burrow's Untold Rags to Riches Story](./transcripts/yHvV2bNCTkk.md) — en
+218. [How to Make Your CASE: Should Steve Build a Realtor Team?](./transcripts/gzr2nnkQZ3Y.md) — en
+219. [Raising $30 Million Dollars is easier than I thought](./transcripts/RT9VVDilEYU.md) — en
+220. [How to Wholesale Self Storages](./transcripts/GZl-jVeRmQ8.md) — en
