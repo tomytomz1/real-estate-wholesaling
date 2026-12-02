@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-11-30T23:27:45.097Z
+> Automatically updated: 2026-12-02T08:03:47.697Z
 
-213 transcripts are available across 214 long-form videos. Each transcript is stored in its own readable Markdown file.
+217 transcripts are available across 218 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -223,3 +223,7 @@ The archive checks for new uploads once every 24 hours.
 212. [The ONLY 5 Metrics That Matter In A Wholesale Real Estate Business](./transcripts/VbAA7TcCmqE.md) — en
 213. [Should You Tell The Seller You’re A Wholesaler? (The New Way To Wholesale)](./transcripts/asnWLwe3SDY.md) — en
 214. [New Wholesale Regulation Just Passed in Oklahoma (2025)](./transcripts/nQNfm8_8bqo.md) — en
+215. [Watch Me Explain Subject-To LIVE To A Seller (The Right Way)](./transcripts/U9xOz8b5-Uo.md) — en
+216. [EXACTLY How Ryan Did His First Wholesale Deal!](./transcripts/4TXCXRU2jS4.md) — en
+217. [How To Use Awkward Silence To Close Wholesale Deals...](./transcripts/XqQYx8D_3e8.md) — en
+218. [This Method Instantly Finds a Cash Buyer For Your Wholesale Deals (WATCH ME)](./transcripts/nkGN_rD71fc.md) — en
