@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-02T08:04:17.581Z
+> Automatically updated: 2026-12-03T12:41:51.582Z
 
-236 transcripts are available across 236 long-form videos. Each transcript is stored in its own readable Markdown file.
+240 transcripts are available across 240 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -245,3 +245,7 @@ The archive checks for new uploads once every 24 hours.
 234. [The Government Pays Me Every Month (Super Section 8 Explained)](./transcripts/j7tstp_JXL0.md) — en
 235. [Multifamily Millions: The Power of Creative Finance](./transcripts/tHF89UDtVxs.md) — en
 236. [Own a Neighborhood - It’s Not That Hard](./transcripts/3AN5SCiF1es.md) — en
+237. [How to Start Investing in Multifamily Real Estate: The ONLY Guide You Need](./transcripts/76mMQS43JCk.md) — en
+238. [Negotiating Multifamily & RV Parks With No Bank, No Credit](./transcripts/4PtFgWdAk7w.md) — en
+239. [Real Estate Basics - The First Step to Getting Started](./transcripts/W40UCuWgkac.md) — en
+240. [Quit Your Job With One Flip? Watch This Partnership Work](./transcripts/sUfbtHlMiHk.md) — en
