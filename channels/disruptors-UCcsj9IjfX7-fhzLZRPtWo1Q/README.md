@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-02T08:03:16.074Z
+> Automatically updated: 2026-12-03T12:40:56.875Z
 
-220 transcripts are available across 220 long-form videos. Each transcript is stored in its own readable Markdown file.
+224 transcripts are available across 224 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -229,3 +229,7 @@ The archive checks for new uploads once every 24 hours.
 218. [How to Make Your CASE: Should Steve Build a Realtor Team?](./transcripts/gzr2nnkQZ3Y.md) — en
 219. [Raising $30 Million Dollars is easier than I thought](./transcripts/RT9VVDilEYU.md) — en
 220. [How to Wholesale Self Storages](./transcripts/GZl-jVeRmQ8.md) — en
+221. [The REAL reason your marketing is not working](./transcripts/HU-rEoGf2yU.md) — en
+222. [Airbnb hack](./transcripts/1jdninlJrWg.md) — en
+223. [What people get wrong about Facebook Ads and Facebook Marketing](./transcripts/m88D-pFkn74.md) — en
+224. [Best Digital Marketing for Realtors and Wholesalers](./transcripts/3G1k3lj_tss.md) — en
