@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-02T08:02:53.422Z
+> Automatically updated: 2026-12-03T12:40:32.542Z
 
-221 transcripts are available across 221 long-form videos. Each transcript is stored in its own readable Markdown file.
+225 transcripts are available across 225 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -230,3 +230,7 @@ The archive checks for new uploads once every 24 hours.
 219. [10 Ways to Use A.I. in Your Wholesaling Business (Instant Deal Calculator)](./transcripts/D8o47i-rtHk.md) — en
 220. [Wholesaler Closes $60k Multi-Family Deal \[Case Study\]](./transcripts/H7_5NR2shUI.md) — en
 221. [$102,000 Wholesale Deal Using a VA from Egypt](./transcripts/-ybhTGJ3L_k.md) — en
+222. [Get 8-10 Wholesale Real Estate Deals EVERY Day!!!](./transcripts/FrSviTRYgUA.md) — en
+223. [From Jobless to Wholesaling Real Estate | Colin Bumann #250 | #wholesalerealestate](./transcripts/Z_47Yp6JbjI.md) — en
+224. [RECAP: PPC VS. Cold Calling: Which Strategy Is Best For You?](./transcripts/aW38EBswAcE.md) — en
+225. [How To Average $72,789 Per Deal In Wholesale Real Estate | #wholesalerealestate](./transcripts/aJeqQk1hp3M.md) — en
