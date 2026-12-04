@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-03T12:40:56.875Z
+> Automatically updated: 2026-12-04T19:11:45.670Z
 
-224 transcripts are available across 224 long-form videos. Each transcript is stored in its own readable Markdown file.
+228 transcripts are available across 228 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -233,3 +233,7 @@ The archive checks for new uploads once every 24 hours.
 222. [Airbnb hack](./transcripts/1jdninlJrWg.md) — en
 223. [What people get wrong about Facebook Ads and Facebook Marketing](./transcripts/m88D-pFkn74.md) — en
 224. [Best Digital Marketing for Realtors and Wholesalers](./transcripts/3G1k3lj_tss.md) — en
+225. [The App Everyone in Real Estate Needs](./transcripts/LTzVVe3LBkk.md) — en
+226. [How to Raise $30MM in Private Money](./transcripts/NGKSeYb903w.md) — en
+227. [Meet Alex Quezada The Self-Storage King](./transcripts/-TJeC0fyKsw.md) — en
+228. [How to Use Solvable Problem to Raise More Capital for Your Business](./transcripts/3fT2joY7m0k.md) — en
