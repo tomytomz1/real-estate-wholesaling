@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-03T12:41:51.582Z
+> Automatically updated: 2026-12-04T19:12:39.786Z
 
-240 transcripts are available across 240 long-form videos. Each transcript is stored in its own readable Markdown file.
+244 transcripts are available across 244 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -249,3 +249,7 @@ The archive checks for new uploads once every 24 hours.
 238. [Negotiating Multifamily & RV Parks With No Bank, No Credit](./transcripts/4PtFgWdAk7w.md) — en
 239. [Real Estate Basics - The First Step to Getting Started](./transcripts/W40UCuWgkac.md) — en
 240. [Quit Your Job With One Flip? Watch This Partnership Work](./transcripts/sUfbtHlMiHk.md) — en
+241. [The Government Contract Deal That Paid Me $220K](./transcripts/TlyTxBb2gLY.md) — en
+242. [How to Work With Agents on Creative Finance Deals](./transcripts/Y6nr1MDcxsI.md) — en
+243. [I Took a Stranger from Homeless to Investor in 30 Days (Ep. 3)](./transcripts/cHR6fzYPFP8.md) — en
+244. [RV Parks: The Secret to Escaping Your 9-5](./transcripts/IFJGKxT-RC0.md) — en
