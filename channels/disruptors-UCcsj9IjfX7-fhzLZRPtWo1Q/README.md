@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-04T19:11:45.670Z
+> Automatically updated: 2026-12-05T18:48:40.866Z
 
-228 transcripts are available across 228 long-form videos. Each transcript is stored in its own readable Markdown file.
+232 transcripts are available across 232 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -237,3 +237,7 @@ The archive checks for new uploads once every 24 hours.
 226. [How to Raise $30MM in Private Money](./transcripts/NGKSeYb903w.md) — en
 227. [Meet Alex Quezada The Self-Storage King](./transcripts/-TJeC0fyKsw.md) — en
 228. [How to Use Solvable Problem to Raise More Capital for Your Business](./transcripts/3fT2joY7m0k.md) — en
+229. [REAL DEALS  Episode 3: Nightmare On Elm Street](./transcripts/9_kjvq0aRjQ.md) — en
+230. [What they don't tell you about Driving for Dollars](./transcripts/oeGPrpm5j2A.md) — en
+231. [Best Place To Meet Millionaires](./transcripts/XlRmPZKgkXc.md) — en
+232. [Is college really a SCAM?](./transcripts/GLRC5-YH69g.md) — en
