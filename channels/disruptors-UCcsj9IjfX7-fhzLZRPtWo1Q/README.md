@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-05T18:48:40.866Z
+> Automatically updated: 2026-12-06T18:47:22.400Z
 
-232 transcripts are available across 232 long-form videos. Each transcript is stored in its own readable Markdown file.
+236 transcripts are available across 236 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -241,3 +241,7 @@ The archive checks for new uploads once every 24 hours.
 230. [What they don't tell you about Driving for Dollars](./transcripts/oeGPrpm5j2A.md) — en
 231. [Best Place To Meet Millionaires](./transcripts/XlRmPZKgkXc.md) — en
 232. [Is college really a SCAM?](./transcripts/GLRC5-YH69g.md) — en
+233. [How Bryan Acquired $5MM in Real Estate as a Side Hustle](./transcripts/PVC7cOz71uA.md) — en
+234. [Meet Bryan Driscoll The Marketing Genius](./transcripts/BQk4QI95wrU.md) — en
+235. [How Elon Musk Rigs the Game and you can too](./transcripts/O_gutBZ6xyg.md) — en
+236. [The Basics of Finding Land Deals](./transcripts/-4xCY1QeFqk.md) — en
