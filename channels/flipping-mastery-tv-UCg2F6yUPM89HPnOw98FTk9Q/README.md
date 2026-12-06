@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-05T18:49:08.200Z
+> Automatically updated: 2026-12-06T18:48:25.806Z
 
-229 transcripts are available across 230 long-form videos. Each transcript is stored in its own readable Markdown file.
+233 transcripts are available across 234 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -239,3 +239,7 @@ The archive checks for new uploads once every 24 hours.
 228. [How To Make Cash Offers On Distressed Properties Listed With Agents](./transcripts/MXtyEOdaR-Q.md) — en
 229. [How To Get Started With PPL Using LeadZolo](./transcripts/SbNjfjp-0PQ.md) — en
 230. [I Moved To Puerto Rico For Tax Benefits (ACT 60). After 4 Years I'm Leaving...](./transcripts/MR8AIAw9TS4.md) — en
+231. [EXACTLY How David Did His First Deal...](./transcripts/r-xaScPUGP4.md) — en
+232. [Does PRICE Matter When Doing Creative Financing Deals?](./transcripts/OeH3uRayrJE.md) — en
+233. [Watch This Video If You Hate Cold Calling Sellers...](./transcripts/MdViVTMa0f4.md) — en
+234. [When Wholesaling Listed Properties, This One Mistake Will Kill Your Deal EVERY Time!](./transcripts/YcvJFPZzgEg.md) — en
