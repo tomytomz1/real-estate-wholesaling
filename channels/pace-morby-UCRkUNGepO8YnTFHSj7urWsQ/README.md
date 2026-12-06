@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-05T18:49:36.887Z
+> Automatically updated: 2026-12-06T18:49:14.076Z
 
-248 transcripts are available across 248 long-form videos. Each transcript is stored in its own readable Markdown file.
+252 transcripts are available across 252 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -257,3 +257,7 @@ The archive checks for new uploads once every 24 hours.
 246. [The Complete Guide to RV Park Investing (Real Deals & Case Studies)](./transcripts/VifXFyFx7Jw.md) — en
 247. [$5M RV Park - No Bank, No Credit, No Money Down](./transcripts/gQfv1GX5Po4.md) — en
 248. [The Real Estate Cheat Code Nobody Talks About](./transcripts/VFThvodDKdE.md) — en
+249. [I Took A Stranger From Homeless To Investor In 30 Days (Ep. 2)](./transcripts/48w_LKeFVsc.md) — en
+250. [Where to Actually Find Real Estate Deals (Not Zillow)](./transcripts/XTDhK6Hq81g.md) — en
+251. [I Took A Stranger From Homeless To Investor In 30 Days (Ep. 1)](./transcripts/hZM-tgonf2M.md) — en
+252. [She Wanted Airbnb - I Showed Her a Better Deal](./transcripts/EFok6E6yiwo.md) — en
