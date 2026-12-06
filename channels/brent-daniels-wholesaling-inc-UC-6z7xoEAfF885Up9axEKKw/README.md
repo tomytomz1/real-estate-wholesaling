@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-05T18:48:20.423Z
+> Automatically updated: 2026-12-06T18:46:00.379Z
 
-233 transcripts are available across 233 long-form videos. Each transcript is stored in its own readable Markdown file.
+237 transcripts are available across 237 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -242,3 +242,7 @@ The archive checks for new uploads once every 24 hours.
 231. [What Robert Kiyosaki's Personal CPA Says About Taxes In 2023 | Tom Wheelwright #246](./transcripts/KfBadPholVE.md) — en
 232. [The Fastest Way To Close Real Estate Deals In 2023: Expert Guide](./transcripts/cUU9aR8f7H8.md) — en
 233. [Learn How This Wholesaler Is Scaling His Wholesaling Business By Doing 2 To 3 Deals A Month!](./transcripts/ByxqhPQPZEA.md) — en
+234. [Full-Time Wall Street Associate Closes 14 Deals in 2 Months!](./transcripts/KbQn0QSRQBc.md) — en
+235. [RECAP: Wholesale Negotiation 101: The Secret To Massive Wholesale Profits](./transcripts/aPWHfQiFruM.md) — en
+236. [5 Scripts That The Top Wholesale Closers Are Using In 2023](./transcripts/xakw4h3MD8A.md) — en
+237. [How This Wholesaler Closes MULTIPLE Deals/Month While Working FULL-TIME](./transcripts/UO_Kq86sPwQ.md) — en
