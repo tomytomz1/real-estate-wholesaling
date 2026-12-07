@@ -1,245 +1,249 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-06T18:48:25.806Z
+> Automatically updated: 2026-12-07T23:52:32.036Z
 
-233 transcripts are available across 234 long-form videos. Each transcript is stored in its own readable Markdown file.
+237 transcripts are available across 238 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
 ## Videos
 
-1. [The Best Real Estate Investing Strategies in 2027](./transcripts/axwIlucxz4k.md) — en
-2. [How To Adjust Your Offer Price in 2027](./transcripts/d2IuTlho0Es.md) — en
-3. [How To Comp Houses in 2027 (Updated Guidelines)](./transcripts/NjfJ4HBsljc.md) — en
-4. [How to Negotiate With A Seller Who Won’t Budge on Price (Live Masterclass)](./transcripts/4ksHJfNfQP0.md) — en
-5. [A Wholesaler Burned This Seller. Now He Won't Sign My Contract](./transcripts/i_Ql4TjB8JI.md) — en
-6. [What It Really Costs to Borrow Money to Flip a House](./transcripts/nEykVr2yo1E.md) — en
-7. [Buying This Trailer For Cash. Wait Until You Find Out What The Seller Is Breeding Inside!](./transcripts/54p_4kWwsT0.md) — en
-8. [10 Threats to Wholesale Real Estate in 2027 (and how to adapt)](./transcripts/Vv-63ppYWnI.md) — en
-9. [How To Make Cash Offers to Real Estate Agents (Proven Process)](./transcripts/2rsqn0oV6vM.md) — en
-10. [Home Sales Just Hit a 16-Year Low! What Investors MUST Do in 2027](./transcripts/QHCknkdE-HY.md) — en
-11. [How to Wholesale 5 Houses a Month (With $0 Cost)!](./transcripts/ryUukVDZL70.md) — en
-12. [Zillow's New 0% Loan: Compared To 3 Other Lenders (Shocking Results!)](./transcripts/QT8yWhqObJA.md) — en
-13. [I Offered to Take Over His Bank Loan. Seller Doesn't Understand How Foreclosure Works...](./transcripts/oeN-AM8s6wI.md) — en
-14. [Closing A Seller For $275k in 7 Minutes (Zillow is $427k)!](./transcripts/LnIjP6qS4n4.md) — en
-15. [How To Find Investor Deals On Zillow - Using This FREE Ai Tool!](./transcripts/WQOLu9NJE-s.md) — en
-16. [He Builds Affordable Homes for Profit—Here Are the Numbers](./transcripts/Zdqa7gQhIVI.md) — en
-17. [Zillow’s New $0 Down Loan Program! What’s The Catch?](./transcripts/mvNIf2GYAB8.md) — en
-18. [How to Wholesale Your First House in 30 Days (Step by Step)](./transcripts/QUQNIX1RwpI.md) — en
-19. [Which Makes More Money - Virtual or Local Wholesaling?](./transcripts/XJ1QjBdLerw.md) — en
-20. [How to Find the BEST Real Estate Agents to Bring You Wholesale Deals - Using This New Tool](./transcripts/B2_8GuFV2fs.md) — en
-21. [Watch Me Wholesale This House Start to Finish - Part 2 - Find The Buyer](./transcripts/jOxMs6nsE1M.md) — en
-22. [Watch Me Wholesale This House Start to Finish - Part 1: Find The Deal](./transcripts/fPXaXrBrO84.md) — en
-23. [The Seller Said It Has Cockroaches… I Still Bought It! (Live Seller Call)](./transcripts/oqhB2lTO1j0.md) — en
-24. [Why Most Real Estate Investors Never Become Successful](./transcripts/VZer3C1eod4.md) — en
-25. [Why Most Wholesalers Are Broke And How To Fix It INSTANTLY](./transcripts/xTvw947qkxU.md) — en
-26. [The Wholesaling Crackdown: What the Media Isn’t Telling You](./transcripts/xldRNdDusk4.md) — en
-27. [When The Seller Won’t Sign The Contract WITHOUT You Seeing The House First…](./transcripts/C0Cg2iZv4PU.md) — en
-28. [I Asked John C. Maxwell How to Become a Better Leader (75 min interview)](./transcripts/B3yk1KHPL80.md) — en
-29. [Wholesaling Houses EXPLAINED (so anyone can understand)](./transcripts/NIoCTQPITKA.md) — en
-30. [Exactly How to Get Your First Land Deal](./transcripts/4o_9yIFIAnw.md) — en
-31. [The Real Cost of Running a Wholesale Business (My Actual Numbers)](./transcripts/kJiWYUnrhg8.md) — en
-32. [Steal My Exact Agent Outreach Formula to Get More Wholesale Deals](./transcripts/U8aCiqFrcsw.md) — en
-33. [Why Land Is Better Than Houses](./transcripts/e1POOKSNBJ4.md) — en
-34. [Land Investors Reveal Their Favorite Way to Make Money](./transcripts/LY-fAwF-EFY.md) — en
-35. [How To Wholesale Houses Virtually - $20k Profit From Cold Calling](./transcripts/IME0tF9nlwI.md) — en
-36. [The Fastest Way to Estimate Repairs on Any Property](./transcripts/ZHLfkBGXnC4.md) — en
-37. [You’ll Keep Losing Wholesale Deals Until You Learn to Close Sellers](./transcripts/NcTOk46CMRk.md) — en
-38. [60 Minutes of REAL Seller Calls—Watch How I Negotiate](./transcripts/I1-50GZUbJs.md) — en
-39. [How to Find UNLIMITED Cash Buyers for Wholesale Deals! (new tool)](./transcripts/CIqMCKUH7RU.md) — en
-40. [The Ugly Truth About Wholesaling Houses on Zillow](./transcripts/3xqAS1GETzE.md) — en
-41. [WATCH ME Get 2 Multi-Family Properties From 1 Seller (LIVE CALL)](./transcripts/6SvUsZbfj5s.md) — en
-42. [I Found The Worst Real Estate Agent (how to avoid bad agents)](./transcripts/DMJQg1lVy1U.md) — en
-43. [Stop Analyzing Wholesale Deals. Do this instead](./transcripts/yqgArWKFaFE.md) — en
-44. [How I’d Start Wholesaling in 2026 (if I had to start over...)](./transcripts/y5zQuO2xUDo.md) — en
-45. [EXACTLY How To Get Your First Deal In The Next 7 Days!](./transcripts/fYOw1CV9Od4.md) — en
-46. [WATCH ME Get A Subject-To Deal For Only $5000 (LIVE CALL)](./transcripts/wLyz-IWMe8o.md) — en
-47. [The Hardest Call I've EVER Had With A Motivated Seller](./transcripts/L13HYH0CnYo.md) — en
-48. [The Best Way to Start Real Estate Investing in 2026](./transcripts/VT9HkOGgcaI.md) — en
-49. [Why Most Wholesalers Can’t Scale Past a Few Deals](./transcripts/WZoRsCTa3A4.md) — en
-50. [My Son’s First House Flip: PART 1 - Finding the Deal](./transcripts/sDkjFN8efJ8.md) — en
-51. [Wholesalers - Do This to 4x Your Revenue in 2026 (NOT Fix & Flip)](./transcripts/BsLVnob8yWI.md) — en
-52. [How To Wholesale Houses - $5000 in Under An Hour!](./transcripts/kjTfHMn4hbQ.md) — en
-53. [How I Calculate Wholesale Offers (While On The Phone)](./transcripts/pXv0hArYXYk.md) — en
-54. [Complete Note Flipping System Revealed (Detailed Training)](./transcripts/eigyUjk2eP4.md) — en
-55. [How To Make Big Profit Flipping Real Estate "Notes"](./transcripts/H4prpnfDzfo.md) — en
-56. [How To Wholesale Land For FREE (Steal This EXACT Blueprint)](./transcripts/fj7727H-yjI.md) — en
-57. [Watch Me Close 3 Wholesale Deals In Under 40 Minutes!](./transcripts/dAJWOajUGDk.md) — en
-58. [WATCH ME Get A Deal in 10 Minutes From An Agent (Cost Me $0)](./transcripts/BTzZ2S-0mSg.md) — en
-59. [Every Way To Make Money Flipping Real Estate EXPLAINED](./transcripts/REACMmRC0XM.md) — en
-60. [How To Get Agents To Bring You Off-Market Deals (LIVE CALL Breakdown)](./transcripts/B4o951f46w0.md) — en
-61. [How To Make A Cash Offer To A Real Estate Agent (LIVE Call)](./transcripts/UtIgDhMDE5c.md) — en
-62. [How To Go From $0 to $1 Million A Year in Real Estate w/ Mark Stubler](./transcripts/Pitu3jNYsx0.md) — en
-63. [WATCH ME Negotiate With A Difficult Seller (LIVE CALL)](./transcripts/RL5c0gVpMVU.md) — en
-64. [How to Tell Sellers You’re a Wholesaler (Without Killing the Deal)](./transcripts/t0d-5IC3GsM.md) — en
-65. [How to Build A Real Estate Business That Runs WITHOUT You!](./transcripts/nWzVex2evj8.md) — en
-66. [Watch Me Call Sellers & Make Offers For 90 Minutes (call compilation)](./transcripts/-x4vsJoG75k.md) — en
-67. [Forget Houses… Flipping Land Is Easier](./transcripts/0u7sM0FQSsA.md) — en
-68. [Delaware’s New Wholesaling Law Is a Huge Problem!](./transcripts/3ouOt1_f8DQ.md) — en
-69. [If I Had to Start Over, I’d Do This To Get My First Deal](./transcripts/U1AtIY20FYc.md) — en
-70. [Missouri Just Changed Wholesaling Forever! (NEW LAW)](./transcripts/soLH3Ggw0Zg.md) — en
-71. [How I Turned a $15,000 Wholesale Fee Into a $100,000 Payday](./transcripts/qYSzTvPqAYk.md) — en
-72. [The Ultimate AI Prompt Library for Wholesalers (Free Download)](./transcripts/oNpXsWasLlE.md) — en
-73. [House Flipping Profits Just Increased for the First Time in 2 Years](./transcripts/XUV0rxDspUY.md) — en
-74. [How To Wholesale Houses Like A Pro! (DEAL Breakdown)](./transcripts/JXH-q21YYB4.md) — en
-75. [How Beginners Are Getting Wholesale Deals (Using AI)](./transcripts/mCXhbzNjxZo.md) — en
-76. [Is Bird-Dogging Legal? The Truth Nobody Talks About](./transcripts/XcQAKSakohI.md) — en
-77. [This Wholesale Deal Failed (Then Made Me $10,293)](./transcripts/dolFTStkhio.md) — en
-78. [Louisiana Just Changed Wholesaling (New Law Just Passed)](./transcripts/mcbq_L189dc.md) — en
-79. [Virtual Wholesaling Is Broken... Here's Why](./transcripts/izkbNt_BVOM.md) — en
-80. [20 Years Experience Closing Sellers Explained in 75 Minutes! (Jerry Norton Live) ](./transcripts/BYZwSLu6F-c.md) — en
-81. [If You're In Real Estate, Agritourism is The Next Big Thing](./transcripts/S5dqdQxrIM4.md) — en
-82. [Wholesaling Rural Is Hard! Do This Instead](./transcripts/lnOFR_FZ7yA.md) — en
-83. [The Cheapest Seller Leads Available ANYWHERE! (WCL Updated)](./transcripts/a0nGEe0VDuI.md) — en
-84. [I Almost Lost This Deal Trying To Close On The Phone](./transcripts/JB69HRmDxpY.md) — en
-85. [The TRUTH About Wholesaling Direct-To-Agent](./transcripts/OT3uM5f7YvM.md) — en
-86. [WATCH ME Get A Listed Wholesale Deal In 10 Minutes!](./transcripts/-qYuYzeFq7Q.md) — en
-87. [How 3 Wholesalers Split a $44,000 Profit (Deal Breakdown)](./transcripts/yW_ChEx2Opw.md) — en
-88. [I Turned 3 Houses Into $5 Million (Without Flipping)](./transcripts/-BNkK6-Z8D0.md) — en
-89. [This AI System Finds Real Estate Deals For You! \[Detailed Training\]](./transcripts/6uC_03n-6cI.md) — en
-90. [How I Find Hidden Deals on Zillow (Before Anyone Else)](./transcripts/z3HQ0qgkakI.md) — en
-91. [My Proven Framework To Close Sellers (used on 10,000 calls)](./transcripts/2FC2RP7B-oo.md) — en
-92. [I Made $3,000 in 1 Hour Flipping This House (never saw it)](./transcripts/GZwvzjRdqbQ.md) — en
-93. [2026 Is Crushing Wholesalers - Here's Why Most Are Failing](./transcripts/Syi3OoGQi4A.md) — en
-94. [How To Get Agents To List Your Deals For ONLY 1%...](./transcripts/ZB-gEt6Rudc.md) — en
-95. [ONLY The Best Real Estate Investors Will Make it in 2026](./transcripts/7oSzPVuR9qM.md) — en
-96. [This Is Why You Suck At Wholesaling...\[LIVE Deal Breakdown\]](./transcripts/0ZpH99asg1I.md) — en
-97. [How To Wholesale Houses Like A Pro! \[Deal Breakdown\] ](./transcripts/ibtshO5ZeQ8.md) — en
-98. [What It Takes To Do BIG Deals in Real Estate w/ Pace Morby](./transcripts/Z7XYjVEO8HM.md) — en
-99. [How To Make $10,000 Wholesaling Houses - LIVE Deal Breakdown](./transcripts/3cyHqwXEJ3E.md) — en
-100. [Exactly How to Get Your First Wholesale Deal (no real estate experience required)](./transcripts/l37-Zg2dB-w.md) — en
-101. [How Agents Are Getting 10 Listing Leads Per Week (Done For You)](./transcripts/pq9w7afmWgM.md) — en
-102. [I Stole A Deal From A Bad Wholesaler (Tulsa, OK)](./transcripts/35w9wO-2ia0.md) — en
-103. [Calling Sellers LIVE for 90 Minutes | Teaching My Son How to Wholesale](./transcripts/WEJF2HBMgCY.md) — en
-104. [Watch Me Negotiate With A Rude Seller Who Hates Flippers](./transcripts/Jd6bPS6MBtI.md) — en
-105. [Teaching My Son How To Wholesale - LIVE Seller Call (Mexico, MO)](./transcripts/Jpk5WSx3YG8.md) — en
-106. [This Is Better Than Wholesaling... (Double The Profit!)](./transcripts/YiNU62GtJy8.md) — en
-107. [How To Wholesale Houses - Deal Breakdown Tulsa, OK](./transcripts/0-u0oBgKY5c.md) — en
-108. [NEW 2026 Wholesale DOUBLE CLOSE Contract (Nationwide Compliant) | Part 3](./transcripts/46RWL1soCuk.md) — en
-109. [NEW 2026 Wholesale ASSIGNMENT Contract (Nationwide Compliant) | Part 2](./transcripts/lSVmu2OOFw0.md) — en
-110. [NEW 2026 Wholesale PURCHASE Contract (Nationwide Compliant) | Part 1](./transcripts/Tij28RaIMgg.md) — en
-111. [Wholesaling $0 to $100k Masterclass - Step 7: Scaling Past $100k](./transcripts/4J8QvpR69Zw.md) — en
-112. [Wholesaling $0 to $100k Masterclass - Step 6: Finding A Cash Buyer (Dispo)](./transcripts/wmVN4xtrxDw.md) — en
-113. [Wholesaling $0 to $100k Masterclass - Step 5: Due Diligence Process](./transcripts/jcg5d6sEam0.md) — en
-114. [Wholesaling $0 to $100k Masterclass - Step 4: Underwriting Deals](./transcripts/Sl9ZUuG-0lU.md) — en
-115. [Wholesaling $0 to $100k Masterclass - Step 3: Follow A Sales Process](./transcripts/ugIy3vNbONY.md) — en
-116. [Wholesaling $0 to $100k Masterclass - Step 2: Choose Your Lead Source](./transcripts/6bDkQGO4B9Q.md) — en
-117. [Wholesaling $0 to $100k Masterclass - Step 1: Choose Your Market](./transcripts/44fReSW9Ymo.md) — en
-118. [Connecticut’s New Wholesale Regulation EXPLAINED (Registration Required!)](./transcripts/k5I-AU5YVPs.md) — en
-119. [Alabama's Wholesale Regulation EXPLAINED (2 different laws)](./transcripts/PSJJfDgSgts.md) — en
-120. [The 2026 Comping Guidelines - Expert Training From The CompGoat @Jamil Damji](./transcripts/JQQCoUEmA7Y.md) — en
-121. [10 Steps To Close Sellers \[Detailed Training\]](./transcripts/Ny9w4NJUe3E.md) — en
-122. [EXACTLY How Martin Made An $18,600 Wholesale Profit!](./transcripts/he6c0KLKpuI.md) — en
-123. [How To ACTUALLY Build A Successful Real Estate Business w/ Tony Mont](./transcripts/6oIpqNQRGOM.md) — en
-124. [How To Get MORE Wholesale Deals To The Closing Table - w/David Olds](./transcripts/HtT2xD5BcDE.md) — en
-125. [Watch Me Make A Subject-To Offer To A Seller (LIVE CALL)](./transcripts/Qo99Bh9ehqo.md) — en
-126. [Watch Me Overcome Common Seller Objections (LIVE CALL)](./transcripts/b65j7oZKkk8.md) — en
-127. [How Hieu did $1,700,000 in 2025 Wholesaling With Agents!](./transcripts/ibiby95Pb3M.md) — en
-128. [WATCH ME Call Live & Close This Seller For Less Than Half of Zillow!](./transcripts/dzbwrJg-C94.md) — en
-129. [WATCH ME Call Live & Close This Seller in UNDER 5 Minutes!](./transcripts/W8t17nmG-Wc.md) — en
-130. [Stop Talking Like a Wholesaler! (How To Get Seller’s To Stay YES)](./transcripts/v6Tc2ClVL5s.md) — en
-131. [This New Arizona Bill Would Make Normal Real Estate Deals Illegal!](./transcripts/hBzXfAJI5h8.md) — en
-132. [Real Estate Wholesalers Scam Sellers of Their Equity...](./transcripts/c_z-HyZPRoo.md) — en
-133. [Why Most Wholesalers FAIL at MLS Deals — and How to Beat the System](./transcripts/j72Zlt6sI7k.md) — en
-134. [Over 400 Deals Completed at 40 LIVE Meetups! - Using These Leads](./transcripts/k3TVQFV3Gj8.md) — en
-135. [How To NOT Get Cut Out Of Your Wholesale Deals in 2026](./transcripts/1XB1DAcze1s.md) — en
-136. [Att. Wholesalers - You Have A Conversion Problem NOT A Lead Problem](./transcripts/iIAvT7jDaKs.md) — en
-137. [From First Contact to Signed Contract: My 5-Step Process](./transcripts/X9puYTimA_o.md) — en
-138. [How To Find & Hire A Killer Acquisitions Rep For You Wholesale Business](./transcripts/6Zh0Qxi7jFs.md) — en
-139. [How To Go From Beginner To Expert Wholesaler (as fast as possible)](./transcripts/3ttcnbMR8xo.md) — en
-140. [Another Wholesaler Filed A Memo on My Deal!😡](./transcripts/IYdCgnoTBRQ.md) — en
-141. [You Will Never Win at Wholesaling WITHOUT Understanding This…](./transcripts/f9kICaBdsPY.md) — en
-142. [Day 5 (Decision Day) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/V9L-NNqH16o.md) — en
-143. [Days 3-4 (Property Walkthrough) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/u4nCVcn96zE.md) — en
-144. [Days 0-1 (Prep & Blast) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/qCjzSSjwkcg.md) — en
-145. [Day 2 (Buyer Outreach) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/FSpytUVY1nA.md) — en
-146. [Introduction To The Ultimate 5-Day Dispo Masterclass For Million-Dollar Wholesalers](./transcripts/NuYn-U7wqPk.md) — en
-147. [Do This When A Seller Won't Give Their Price First...](./transcripts/DKyZT6OzLXk.md) — en
-148. [How To Find & Hire Boots On The Ground - Virtual Wholesaling](./transcripts/9I7WY9oXuLY.md) — en
-149. [This Is How You Talk To Sellers & Close Deals! (Watch A Pro In Action)](./transcripts/8sbTqUQuHZI.md) — en
-150. [I Stopped Coaching & Joined RJ Bates' Titanium University. Here's Why...](./transcripts/w_SV-XvNs8U.md) — en
-151. [How to Become A Pro Wholesaler in 12 Months! - w/ Anthony Cassar](./transcripts/snGguzk2mso.md) — en
-152. [The Hard TRUTH About Flipping Houses w/ Robbie Crager](./transcripts/YAMmM02r81g.md) — en
-153. [How Tamera Wholesaled 4 Houses From 1 Agent (her first deal!)](./transcripts/UFS2esEbPh8.md) — en
-154. [10 Behaviors With Sellers That Are KILLING Your Deals! (and how to fix it)](./transcripts/OuB41qA9fqU.md) — en
-155. [If You’re A New Wholesaler - ONLY Ask Sellers These 10 Questions](./transcripts/7m8WoTRi65Q.md) — en
-156. [How To Wholesale ANY House Using InvestorBase (even a crappy trailer in nowhere Oklahoma)](./transcripts/ntq-i6SufYk.md) — en
-157. [Direct-to-Agent Vs. Direct-to-Seller. Which Is Better?](./transcripts/AMjVN7m_IVw.md) — en
-158. [Everything You Need To Know About Maryland's New Wholesale Regulation (SB 155)](./transcripts/7rEk_ECGSak.md) — en
-159. [Everything You Need to Know About Oklahoma's New Wholesale Regulation (2025 Edition)](./transcripts/QNKH3l3oQo8.md) — en
-160. [If You Wholesale or Flip Houses, This is The Biggest Opportunity in 2026](./transcripts/q0T82mFxUuw.md) — en
-161. [Everything You Need To Know About Ohio's New Wholesale Regulation (SB 155)](./transcripts/ZkfKnEZ84rk.md) — en
-162. [This is Why You Suck At Wholesaling (and how to fix it)](./transcripts/0yITYcXnBks.md) — en
-163. [This Is Why You Should Attend Pace Morby's Creative Nation Tour!](./transcripts/tNSa9sTn0Ys.md) — en
-164. [This Cash Buyer Tried To Screw Us! (how to protect yourself)](./transcripts/T9Znw5NiUY0.md) — en
-165. [Most People Suck at Closing Sellers! (Just Follow This…)](./transcripts/rgbkOYLqCMA.md) — en
-166. [Get Warm Seller Leads For ONLY $2.49 Per Lead (Don't Wait This Time!)](./transcripts/YUa8ctE7R38.md) — en
-167. [How To NOT Get Burned By Contractors When Flipping Houses](./transcripts/EGViNH31HkI.md) — en
-168. [How To Get Your First Wholesale Deal in 10 Days!](./transcripts/sO8AkJilReU.md) — en
-169. [Warm Leads For ONLY $1.66... (Complete No-Brainer!)](./transcripts/99wwYq0ZxhI.md) — en
-170. [How To Flip 15 Houses a Year Part-Time (Even If You Hate Renovations)](./transcripts/sLGsyhtVffQ.md) — en
-171. [A Buyer Tried To Screw Me. So I Sued Him and Won!](./transcripts/efZ6w3HgxxI.md) — en
-172. [The Real Estate Market Sucks Right Now — Do This To Still Make Money](./transcripts/NL4k5szx-9g.md) — en
-173. [How to Build Real Estate Wealth the RIGHT Way (Fast → Medium → Slow)](./transcripts/gaiJBvkYL-w.md) — en
-174. [The Latest Scam in Wholesale Real Estate (More Regulation)](./transcripts/U8-GDN5Dtkg.md) — en
-175. [Watch Me Find Cash Buyers - LIVE Using Zillow](./transcripts/WR2r0lDkQR0.md) — en
-176. [The Easiest Way to Start Wholesaling Houses](./transcripts/CQGTQqLA0ug.md) — en
-177. [My Mentor Taught Me How To Retire DEBT-FREE in 10 Years (NO ONE Teaches This)](./transcripts/WtuFnG2dcY4.md) — en
-178. [How To Calculate The Wholesale Offer Price On Any House in 90 Seconds \[New & Improved\]](./transcripts/KmmDpklGB3k.md) — en
-179. [The 2026 Wholesaling Crisis: Why Most Wholesalers Won’t Survive!](./transcripts/Yg7zOh3N-IA.md) — en
-180. [How To Go From $0 to $100k - Wholesaling Real Estate](./transcripts/OUH-IOYHB70.md) — en
-181. [Find Deals & Get Paid $10,000! \[Deal Finder TRAINING\]](./transcripts/SPtp0nhu-Xk.md) — en
-182. [RE-NEGOTIATING Price With A Seller Sucks! (Watch Me Do It Live!)](./transcripts/biaApEXCvso.md) — en
-183. [How to Lend Money From Your IRA on Real Estate Deals (tax free!)](./transcripts/U5CoCiaFmkA.md) — en
-184. [The Best Interview On Closing Distressed Sellers You’ll Watch All Day!  (Leads2Deals Podcast)](./transcripts/0Z5xD0I4NFU.md) — en
-185. [Wholesalers Are CONFUSED About Texas SB 140! ](./transcripts/IgrVp-LkP9g.md) — en
-186. [Texas Just Made Cold Calling & SMS For Wholesalers ALMOST Impossible!](./transcripts/6IIfhGo36BE.md) — en
-187. [5 Easy Steps To Find Unlimited Cash Buyers For FREE - Using Propwire](./transcripts/My81360A4gI.md) — en
-188. [Propwire Just Changed The Game for Real Estate (this is insane!)](./transcripts/JHTJPqvCoYc.md) — en
-189. [How Many Leads Does It Take To Wholesale 5 Deals A Month? (the real math)](./transcripts/155ljhDxzn4.md) — en
-190. [The PERFECT Real Estate Agent Call (This Works!)](./transcripts/Z3JQHToZnwU.md) — en
-191. [The UGLY Truth About Real Estate Wholesaling (you won’t like it)](./transcripts/cQQ5rJcmLCw.md) — en
-192. [3 Ways to Comp Houses Fast & FREE (2025 update)](./transcripts/P0jVDpeMs9Y.md) — en
-193. [5 Simple Steps To Close A Seller](./transcripts/GjPz0IArsL8.md) — en
-194. [How to Wholesale $100,000 Per Month (with NO team) ft. Mark Gabryel](./transcripts/V-4iZdVfej8.md) — en
-195. [The Future of Wholesale Real Estate (do this before 2026)](./transcripts/B7rItjhTGgE.md) — en
-196. [After Calling 10,000 Sellers, I Discovered 7 Closing Techniques That Work!](./transcripts/ty9nCytaDGU.md) — en
-197. [How To Instantly Find Good Deals On Zillow - Using AI](./transcripts/tDHn3TKreZc.md) — en
-198. [Morning Routine On My Farm (Feeding The Animals)](./transcripts/__GGVD1EzEM.md) — Transcript unavailable
-199. [How To Negotiate & Close Motivated Sellers Like A Pro…](./transcripts/gjffu19ZiaM.md) — en
-200. [Do This If You Have $1,500 A Month for Marketing \[Wholesaling Houses\]](./transcripts/tl9PPUreLeM.md) — en
-201. [How Donnell Wholesaled His First Deal At 17 Years Old!](./transcripts/z0EOWZZAzVc.md) — en
-202. [This is Why You Need Flipster For Wholesaling & Flipping Houses](./transcripts/aAnAytXkD7g.md) — en
-203. [The 5 Ways To Manage A Rehab (Most Flippers Get This Wrong)](./transcripts/EvH_iNcdlqU.md) — en
-204. [How To Comp Properties in 2025 (Detailed Guide)](./transcripts/3E0rDt42dhs.md) — en
-205. [This Method ALWAYS Gets The Highest Price From Buyers](./transcripts/qFxYXFogKXk.md) — en
-206. [I Cloned Myself with AI to Coach You in Real Estate!](./transcripts/JRZ3IrmHW7o.md) — en
-207. [Wholesalers - This Is How To Beat Your Competition on EVERY Deal in 2025](./transcripts/hM4N7l1gjXA.md) — en
-208. [17 Ways Wholesalers Are Unethical](./transcripts/6KVZ7XPYAes.md) — en
-209. [The Truth About Trump's New Tax Law (No One’s Telling You)](./transcripts/VjguV8Z0aRc.md) — en
-210. [How To Provide A Solution For Every Seller (HINT: There Are ONLY 4...)](./transcripts/9HxDGrP470U.md) — en
-211. [How To Wholesale 3 Deals A Month - JUST Cold Calling](./transcripts/USxmXC63fcQ.md) — en
-212. [What it Takes To Wholesale Deals \[EVERY Single Month\]](./transcripts/jQHwj4lYlMU.md) — en
-213. [The DO NOT CALL (DNC) List Is Dead. Cold Calling Sellers Is Back!](./transcripts/5n9-wzEO8U4.md) — en
-214. [The Worst Regulation For Wholesalers Just Passed in Washington (HB 1081)](./transcripts/4NKiLuARDTk.md) — en
-215. [How To CONVINCE PMLs To Lend You Their Money On Deals](./transcripts/XshR6NPf4A0.md) — en
-216. [The ONLY 5 Metrics That Matter In A Wholesale Real Estate Business](./transcripts/VbAA7TcCmqE.md) — en
-217. [Should You Tell The Seller You’re A Wholesaler? (The New Way To Wholesale)](./transcripts/asnWLwe3SDY.md) — en
-218. [New Wholesale Regulation Just Passed in Oklahoma (2025)](./transcripts/nQNfm8_8bqo.md) — en
-219. [Watch Me Explain Subject-To LIVE To A Seller (The Right Way)](./transcripts/U9xOz8b5-Uo.md) — en
-220. [EXACTLY How Ryan Did His First Wholesale Deal!](./transcripts/4TXCXRU2jS4.md) — en
-221. [How To Use Awkward Silence To Close Wholesale Deals...](./transcripts/XqQYx8D_3e8.md) — en
-222. [This Method Instantly Finds a Cash Buyer For Your Wholesale Deals (WATCH ME)](./transcripts/nkGN_rD71fc.md) — en
-223. [EXACTLY How Dimitri Wholesaled A Vacant Lot (from Belgium)](./transcripts/az2CyipA_80.md) — en
-224. [I Bought A Property Lead For $29. It Made Me $10,000 (Deal Breakdown)](./transcripts/0JX5UcN8Jrs.md) — en
-225. [Building & Flipping A Luxury House in Puerto Rico! 🇵🇷 (progress update)](./transcripts/BW2eRzCb8uY.md) — en
-226. [Propwire’s MLS Data Is Better than Zillow!](./transcripts/pudqobqeDLk.md) — en
-227. [EXACTLY How Chris Rood Makes Huge Profits Flipping NEW Manufactured Homes...](./transcripts/02CgxC0D8Gg.md) — en
-228. [How To Make Cash Offers On Distressed Properties Listed With Agents](./transcripts/MXtyEOdaR-Q.md) — en
-229. [How To Get Started With PPL Using LeadZolo](./transcripts/SbNjfjp-0PQ.md) — en
-230. [I Moved To Puerto Rico For Tax Benefits (ACT 60). After 4 Years I'm Leaving...](./transcripts/MR8AIAw9TS4.md) — en
-231. [EXACTLY How David Did His First Deal...](./transcripts/r-xaScPUGP4.md) — en
-232. [Does PRICE Matter When Doing Creative Financing Deals?](./transcripts/OeH3uRayrJE.md) — en
-233. [Watch This Video If You Hate Cold Calling Sellers...](./transcripts/MdViVTMa0f4.md) — en
-234. [When Wholesaling Listed Properties, This One Mistake Will Kill Your Deal EVERY Time!](./transcripts/YcvJFPZzgEg.md) — en
+1. [Seller Wanted $10k Cash For A Renovated Home. I Tried To Buy It Even Lower!](./transcripts/9jsG2jeRem0.md) — en
+2. [The Best Real Estate Investing Strategies in 2027](./transcripts/axwIlucxz4k.md) — en
+3. [How To Adjust Your Offer Price in 2027](./transcripts/d2IuTlho0Es.md) — en
+4. [How To Comp Houses in 2027 (Updated Guidelines)](./transcripts/NjfJ4HBsljc.md) — en
+5. [How to Negotiate With A Seller Who Won’t Budge on Price (Live Masterclass)](./transcripts/4ksHJfNfQP0.md) — en
+6. [A Wholesaler Burned This Seller. Now He Won't Sign My Contract](./transcripts/i_Ql4TjB8JI.md) — en
+7. [What It Really Costs to Borrow Money to Flip a House](./transcripts/nEykVr2yo1E.md) — en
+8. [Buying This Trailer For Cash. Wait Until You Find Out What The Seller Is Breeding Inside!](./transcripts/54p_4kWwsT0.md) — en
+9. [10 Threats to Wholesale Real Estate in 2027 (and how to adapt)](./transcripts/Vv-63ppYWnI.md) — en
+10. [How To Make Cash Offers to Real Estate Agents (Proven Process)](./transcripts/2rsqn0oV6vM.md) — en
+11. [Home Sales Just Hit a 16-Year Low! What Investors MUST Do in 2027](./transcripts/QHCknkdE-HY.md) — en
+12. [How to Wholesale 5 Houses a Month (With $0 Cost)!](./transcripts/ryUukVDZL70.md) — en
+13. [Zillow's New 0% Loan: Compared To 3 Other Lenders (Shocking Results!)](./transcripts/QT8yWhqObJA.md) — en
+14. [I Offered to Take Over His Bank Loan. Seller Doesn't Understand How Foreclosure Works...](./transcripts/oeN-AM8s6wI.md) — en
+15. [Closing A Seller For $275k in 7 Minutes (Zillow is $427k)!](./transcripts/LnIjP6qS4n4.md) — en
+16. [How To Find Investor Deals On Zillow - Using This FREE Ai Tool!](./transcripts/WQOLu9NJE-s.md) — en
+17. [He Builds Affordable Homes for Profit—Here Are the Numbers](./transcripts/Zdqa7gQhIVI.md) — en
+18. [Zillow’s New $0 Down Loan Program! What’s The Catch?](./transcripts/mvNIf2GYAB8.md) — en
+19. [How to Wholesale Your First House in 30 Days (Step by Step)](./transcripts/QUQNIX1RwpI.md) — en
+20. [Which Makes More Money - Virtual or Local Wholesaling?](./transcripts/XJ1QjBdLerw.md) — en
+21. [How to Find the BEST Real Estate Agents to Bring You Wholesale Deals - Using This New Tool](./transcripts/B2_8GuFV2fs.md) — en
+22. [Watch Me Wholesale This House Start to Finish - Part 2 - Find The Buyer](./transcripts/jOxMs6nsE1M.md) — en
+23. [Watch Me Wholesale This House Start to Finish - Part 1: Find The Deal](./transcripts/fPXaXrBrO84.md) — en
+24. [The Seller Said It Has Cockroaches… I Still Bought It! (Live Seller Call)](./transcripts/oqhB2lTO1j0.md) — en
+25. [Why Most Real Estate Investors Never Become Successful](./transcripts/VZer3C1eod4.md) — en
+26. [Why Most Wholesalers Are Broke And How To Fix It INSTANTLY](./transcripts/xTvw947qkxU.md) — en
+27. [The Wholesaling Crackdown: What the Media Isn’t Telling You](./transcripts/xldRNdDusk4.md) — en
+28. [When The Seller Won’t Sign The Contract WITHOUT You Seeing The House First…](./transcripts/C0Cg2iZv4PU.md) — en
+29. [I Asked John C. Maxwell How to Become a Better Leader (75 min interview)](./transcripts/B3yk1KHPL80.md) — en
+30. [Wholesaling Houses EXPLAINED (so anyone can understand)](./transcripts/NIoCTQPITKA.md) — en
+31. [Exactly How to Get Your First Land Deal](./transcripts/4o_9yIFIAnw.md) — en
+32. [The Real Cost of Running a Wholesale Business (My Actual Numbers)](./transcripts/kJiWYUnrhg8.md) — en
+33. [Steal My Exact Agent Outreach Formula to Get More Wholesale Deals](./transcripts/U8aCiqFrcsw.md) — en
+34. [Why Land Is Better Than Houses](./transcripts/e1POOKSNBJ4.md) — en
+35. [Land Investors Reveal Their Favorite Way to Make Money](./transcripts/LY-fAwF-EFY.md) — en
+36. [How To Wholesale Houses Virtually - $20k Profit From Cold Calling](./transcripts/IME0tF9nlwI.md) — en
+37. [The Fastest Way to Estimate Repairs on Any Property](./transcripts/ZHLfkBGXnC4.md) — en
+38. [You’ll Keep Losing Wholesale Deals Until You Learn to Close Sellers](./transcripts/NcTOk46CMRk.md) — en
+39. [60 Minutes of REAL Seller Calls—Watch How I Negotiate](./transcripts/I1-50GZUbJs.md) — en
+40. [How to Find UNLIMITED Cash Buyers for Wholesale Deals! (new tool)](./transcripts/CIqMCKUH7RU.md) — en
+41. [The Ugly Truth About Wholesaling Houses on Zillow](./transcripts/3xqAS1GETzE.md) — en
+42. [WATCH ME Get 2 Multi-Family Properties From 1 Seller (LIVE CALL)](./transcripts/6SvUsZbfj5s.md) — en
+43. [I Found The Worst Real Estate Agent (how to avoid bad agents)](./transcripts/DMJQg1lVy1U.md) — en
+44. [Stop Analyzing Wholesale Deals. Do this instead](./transcripts/yqgArWKFaFE.md) — en
+45. [How I’d Start Wholesaling in 2026 (if I had to start over...)](./transcripts/y5zQuO2xUDo.md) — en
+46. [EXACTLY How To Get Your First Deal In The Next 7 Days!](./transcripts/fYOw1CV9Od4.md) — en
+47. [WATCH ME Get A Subject-To Deal For Only $5000 (LIVE CALL)](./transcripts/wLyz-IWMe8o.md) — en
+48. [The Hardest Call I've EVER Had With A Motivated Seller](./transcripts/L13HYH0CnYo.md) — en
+49. [The Best Way to Start Real Estate Investing in 2026](./transcripts/VT9HkOGgcaI.md) — en
+50. [Why Most Wholesalers Can’t Scale Past a Few Deals](./transcripts/WZoRsCTa3A4.md) — en
+51. [My Son’s First House Flip: PART 1 - Finding the Deal](./transcripts/sDkjFN8efJ8.md) — en
+52. [Wholesalers - Do This to 4x Your Revenue in 2026 (NOT Fix & Flip)](./transcripts/BsLVnob8yWI.md) — en
+53. [How To Wholesale Houses - $5000 in Under An Hour!](./transcripts/kjTfHMn4hbQ.md) — en
+54. [How I Calculate Wholesale Offers (While On The Phone)](./transcripts/pXv0hArYXYk.md) — en
+55. [Complete Note Flipping System Revealed (Detailed Training)](./transcripts/eigyUjk2eP4.md) — en
+56. [How To Make Big Profit Flipping Real Estate "Notes"](./transcripts/H4prpnfDzfo.md) — en
+57. [How To Wholesale Land For FREE (Steal This EXACT Blueprint)](./transcripts/fj7727H-yjI.md) — en
+58. [Watch Me Close 3 Wholesale Deals In Under 40 Minutes!](./transcripts/dAJWOajUGDk.md) — en
+59. [WATCH ME Get A Deal in 10 Minutes From An Agent (Cost Me $0)](./transcripts/BTzZ2S-0mSg.md) — en
+60. [Every Way To Make Money Flipping Real Estate EXPLAINED](./transcripts/REACMmRC0XM.md) — en
+61. [How To Get Agents To Bring You Off-Market Deals (LIVE CALL Breakdown)](./transcripts/B4o951f46w0.md) — en
+62. [How To Make A Cash Offer To A Real Estate Agent (LIVE Call)](./transcripts/UtIgDhMDE5c.md) — en
+63. [How To Go From $0 to $1 Million A Year in Real Estate w/ Mark Stubler](./transcripts/Pitu3jNYsx0.md) — en
+64. [WATCH ME Negotiate With A Difficult Seller (LIVE CALL)](./transcripts/RL5c0gVpMVU.md) — en
+65. [How to Tell Sellers You’re a Wholesaler (Without Killing the Deal)](./transcripts/t0d-5IC3GsM.md) — en
+66. [How to Build A Real Estate Business That Runs WITHOUT You!](./transcripts/nWzVex2evj8.md) — en
+67. [Watch Me Call Sellers & Make Offers For 90 Minutes (call compilation)](./transcripts/-x4vsJoG75k.md) — en
+68. [Forget Houses… Flipping Land Is Easier](./transcripts/0u7sM0FQSsA.md) — en
+69. [Delaware’s New Wholesaling Law Is a Huge Problem!](./transcripts/3ouOt1_f8DQ.md) — en
+70. [If I Had to Start Over, I’d Do This To Get My First Deal](./transcripts/U1AtIY20FYc.md) — en
+71. [Missouri Just Changed Wholesaling Forever! (NEW LAW)](./transcripts/soLH3Ggw0Zg.md) — en
+72. [How I Turned a $15,000 Wholesale Fee Into a $100,000 Payday](./transcripts/qYSzTvPqAYk.md) — en
+73. [The Ultimate AI Prompt Library for Wholesalers (Free Download)](./transcripts/oNpXsWasLlE.md) — en
+74. [House Flipping Profits Just Increased for the First Time in 2 Years](./transcripts/XUV0rxDspUY.md) — en
+75. [How To Wholesale Houses Like A Pro! (DEAL Breakdown)](./transcripts/JXH-q21YYB4.md) — en
+76. [How Beginners Are Getting Wholesale Deals (Using AI)](./transcripts/mCXhbzNjxZo.md) — en
+77. [Is Bird-Dogging Legal? The Truth Nobody Talks About](./transcripts/XcQAKSakohI.md) — en
+78. [This Wholesale Deal Failed (Then Made Me $10,293)](./transcripts/dolFTStkhio.md) — en
+79. [Louisiana Just Changed Wholesaling (New Law Just Passed)](./transcripts/mcbq_L189dc.md) — en
+80. [Virtual Wholesaling Is Broken... Here's Why](./transcripts/izkbNt_BVOM.md) — en
+81. [20 Years Experience Closing Sellers Explained in 75 Minutes! (Jerry Norton Live) ](./transcripts/BYZwSLu6F-c.md) — en
+82. [If You're In Real Estate, Agritourism is The Next Big Thing](./transcripts/S5dqdQxrIM4.md) — en
+83. [Wholesaling Rural Is Hard! Do This Instead](./transcripts/lnOFR_FZ7yA.md) — en
+84. [The Cheapest Seller Leads Available ANYWHERE! (WCL Updated)](./transcripts/a0nGEe0VDuI.md) — en
+85. [I Almost Lost This Deal Trying To Close On The Phone](./transcripts/JB69HRmDxpY.md) — en
+86. [The TRUTH About Wholesaling Direct-To-Agent](./transcripts/OT3uM5f7YvM.md) — en
+87. [WATCH ME Get A Listed Wholesale Deal In 10 Minutes!](./transcripts/-qYuYzeFq7Q.md) — en
+88. [How 3 Wholesalers Split a $44,000 Profit (Deal Breakdown)](./transcripts/yW_ChEx2Opw.md) — en
+89. [I Turned 3 Houses Into $5 Million (Without Flipping)](./transcripts/-BNkK6-Z8D0.md) — en
+90. [This AI System Finds Real Estate Deals For You! \[Detailed Training\]](./transcripts/6uC_03n-6cI.md) — en
+91. [How I Find Hidden Deals on Zillow (Before Anyone Else)](./transcripts/z3HQ0qgkakI.md) — en
+92. [My Proven Framework To Close Sellers (used on 10,000 calls)](./transcripts/2FC2RP7B-oo.md) — en
+93. [I Made $3,000 in 1 Hour Flipping This House (never saw it)](./transcripts/GZwvzjRdqbQ.md) — en
+94. [2026 Is Crushing Wholesalers - Here's Why Most Are Failing](./transcripts/Syi3OoGQi4A.md) — en
+95. [How To Get Agents To List Your Deals For ONLY 1%...](./transcripts/ZB-gEt6Rudc.md) — en
+96. [ONLY The Best Real Estate Investors Will Make it in 2026](./transcripts/7oSzPVuR9qM.md) — en
+97. [This Is Why You Suck At Wholesaling...\[LIVE Deal Breakdown\]](./transcripts/0ZpH99asg1I.md) — en
+98. [How To Wholesale Houses Like A Pro! \[Deal Breakdown\] ](./transcripts/ibtshO5ZeQ8.md) — en
+99. [What It Takes To Do BIG Deals in Real Estate w/ Pace Morby](./transcripts/Z7XYjVEO8HM.md) — en
+100. [How To Make $10,000 Wholesaling Houses - LIVE Deal Breakdown](./transcripts/3cyHqwXEJ3E.md) — en
+101. [Exactly How to Get Your First Wholesale Deal (no real estate experience required)](./transcripts/l37-Zg2dB-w.md) — en
+102. [How Agents Are Getting 10 Listing Leads Per Week (Done For You)](./transcripts/pq9w7afmWgM.md) — en
+103. [I Stole A Deal From A Bad Wholesaler (Tulsa, OK)](./transcripts/35w9wO-2ia0.md) — en
+104. [Calling Sellers LIVE for 90 Minutes | Teaching My Son How to Wholesale](./transcripts/WEJF2HBMgCY.md) — en
+105. [Watch Me Negotiate With A Rude Seller Who Hates Flippers](./transcripts/Jd6bPS6MBtI.md) — en
+106. [Teaching My Son How To Wholesale - LIVE Seller Call (Mexico, MO)](./transcripts/Jpk5WSx3YG8.md) — en
+107. [This Is Better Than Wholesaling... (Double The Profit!)](./transcripts/YiNU62GtJy8.md) — en
+108. [How To Wholesale Houses - Deal Breakdown Tulsa, OK](./transcripts/0-u0oBgKY5c.md) — en
+109. [NEW 2026 Wholesale DOUBLE CLOSE Contract (Nationwide Compliant) | Part 3](./transcripts/46RWL1soCuk.md) — en
+110. [NEW 2026 Wholesale ASSIGNMENT Contract (Nationwide Compliant) | Part 2](./transcripts/lSVmu2OOFw0.md) — en
+111. [NEW 2026 Wholesale PURCHASE Contract (Nationwide Compliant) | Part 1](./transcripts/Tij28RaIMgg.md) — en
+112. [Wholesaling $0 to $100k Masterclass - Step 7: Scaling Past $100k](./transcripts/4J8QvpR69Zw.md) — en
+113. [Wholesaling $0 to $100k Masterclass - Step 6: Finding A Cash Buyer (Dispo)](./transcripts/wmVN4xtrxDw.md) — en
+114. [Wholesaling $0 to $100k Masterclass - Step 5: Due Diligence Process](./transcripts/jcg5d6sEam0.md) — en
+115. [Wholesaling $0 to $100k Masterclass - Step 4: Underwriting Deals](./transcripts/Sl9ZUuG-0lU.md) — en
+116. [Wholesaling $0 to $100k Masterclass - Step 3: Follow A Sales Process](./transcripts/ugIy3vNbONY.md) — en
+117. [Wholesaling $0 to $100k Masterclass - Step 2: Choose Your Lead Source](./transcripts/6bDkQGO4B9Q.md) — en
+118. [Wholesaling $0 to $100k Masterclass - Step 1: Choose Your Market](./transcripts/44fReSW9Ymo.md) — en
+119. [Connecticut’s New Wholesale Regulation EXPLAINED (Registration Required!)](./transcripts/k5I-AU5YVPs.md) — en
+120. [Alabama's Wholesale Regulation EXPLAINED (2 different laws)](./transcripts/PSJJfDgSgts.md) — en
+121. [The 2026 Comping Guidelines - Expert Training From The CompGoat @Jamil Damji](./transcripts/JQQCoUEmA7Y.md) — en
+122. [10 Steps To Close Sellers \[Detailed Training\]](./transcripts/Ny9w4NJUe3E.md) — en
+123. [EXACTLY How Martin Made An $18,600 Wholesale Profit!](./transcripts/he6c0KLKpuI.md) — en
+124. [How To ACTUALLY Build A Successful Real Estate Business w/ Tony Mont](./transcripts/6oIpqNQRGOM.md) — en
+125. [How To Get MORE Wholesale Deals To The Closing Table - w/David Olds](./transcripts/HtT2xD5BcDE.md) — en
+126. [Watch Me Make A Subject-To Offer To A Seller (LIVE CALL)](./transcripts/Qo99Bh9ehqo.md) — en
+127. [Watch Me Overcome Common Seller Objections (LIVE CALL)](./transcripts/b65j7oZKkk8.md) — en
+128. [How Hieu did $1,700,000 in 2025 Wholesaling With Agents!](./transcripts/ibiby95Pb3M.md) — en
+129. [WATCH ME Call Live & Close This Seller For Less Than Half of Zillow!](./transcripts/dzbwrJg-C94.md) — en
+130. [WATCH ME Call Live & Close This Seller in UNDER 5 Minutes!](./transcripts/W8t17nmG-Wc.md) — en
+131. [Stop Talking Like a Wholesaler! (How To Get Seller’s To Stay YES)](./transcripts/v6Tc2ClVL5s.md) — en
+132. [This New Arizona Bill Would Make Normal Real Estate Deals Illegal!](./transcripts/hBzXfAJI5h8.md) — en
+133. [Real Estate Wholesalers Scam Sellers of Their Equity...](./transcripts/c_z-HyZPRoo.md) — en
+134. [Why Most Wholesalers FAIL at MLS Deals — and How to Beat the System](./transcripts/j72Zlt6sI7k.md) — en
+135. [Over 400 Deals Completed at 40 LIVE Meetups! - Using These Leads](./transcripts/k3TVQFV3Gj8.md) — en
+136. [How To NOT Get Cut Out Of Your Wholesale Deals in 2026](./transcripts/1XB1DAcze1s.md) — en
+137. [Att. Wholesalers - You Have A Conversion Problem NOT A Lead Problem](./transcripts/iIAvT7jDaKs.md) — en
+138. [From First Contact to Signed Contract: My 5-Step Process](./transcripts/X9puYTimA_o.md) — en
+139. [How To Find & Hire A Killer Acquisitions Rep For You Wholesale Business](./transcripts/6Zh0Qxi7jFs.md) — en
+140. [How To Go From Beginner To Expert Wholesaler (as fast as possible)](./transcripts/3ttcnbMR8xo.md) — en
+141. [Another Wholesaler Filed A Memo on My Deal!😡](./transcripts/IYdCgnoTBRQ.md) — en
+142. [You Will Never Win at Wholesaling WITHOUT Understanding This…](./transcripts/f9kICaBdsPY.md) — en
+143. [Day 5 (Decision Day) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/V9L-NNqH16o.md) — en
+144. [Days 3-4 (Property Walkthrough) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/u4nCVcn96zE.md) — en
+145. [Days 0-1 (Prep & Blast) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/qCjzSSjwkcg.md) — en
+146. [Day 2 (Buyer Outreach) - Dispo Masterclass For Million Dollar Wholesalers](./transcripts/FSpytUVY1nA.md) — en
+147. [Introduction To The Ultimate 5-Day Dispo Masterclass For Million-Dollar Wholesalers](./transcripts/NuYn-U7wqPk.md) — en
+148. [Do This When A Seller Won't Give Their Price First...](./transcripts/DKyZT6OzLXk.md) — en
+149. [How To Find & Hire Boots On The Ground - Virtual Wholesaling](./transcripts/9I7WY9oXuLY.md) — en
+150. [This Is How You Talk To Sellers & Close Deals! (Watch A Pro In Action)](./transcripts/8sbTqUQuHZI.md) — en
+151. [I Stopped Coaching & Joined RJ Bates' Titanium University. Here's Why...](./transcripts/w_SV-XvNs8U.md) — en
+152. [How to Become A Pro Wholesaler in 12 Months! - w/ Anthony Cassar](./transcripts/snGguzk2mso.md) — en
+153. [The Hard TRUTH About Flipping Houses w/ Robbie Crager](./transcripts/YAMmM02r81g.md) — en
+154. [How Tamera Wholesaled 4 Houses From 1 Agent (her first deal!)](./transcripts/UFS2esEbPh8.md) — en
+155. [10 Behaviors With Sellers That Are KILLING Your Deals! (and how to fix it)](./transcripts/OuB41qA9fqU.md) — en
+156. [If You’re A New Wholesaler - ONLY Ask Sellers These 10 Questions](./transcripts/7m8WoTRi65Q.md) — en
+157. [How To Wholesale ANY House Using InvestorBase (even a crappy trailer in nowhere Oklahoma)](./transcripts/ntq-i6SufYk.md) — en
+158. [Direct-to-Agent Vs. Direct-to-Seller. Which Is Better?](./transcripts/AMjVN7m_IVw.md) — en
+159. [Everything You Need To Know About Maryland's New Wholesale Regulation (SB 155)](./transcripts/7rEk_ECGSak.md) — en
+160. [Everything You Need to Know About Oklahoma's New Wholesale Regulation (2025 Edition)](./transcripts/QNKH3l3oQo8.md) — en
+161. [If You Wholesale or Flip Houses, This is The Biggest Opportunity in 2026](./transcripts/q0T82mFxUuw.md) — en
+162. [Everything You Need To Know About Ohio's New Wholesale Regulation (SB 155)](./transcripts/ZkfKnEZ84rk.md) — en
+163. [This is Why You Suck At Wholesaling (and how to fix it)](./transcripts/0yITYcXnBks.md) — en
+164. [This Is Why You Should Attend Pace Morby's Creative Nation Tour!](./transcripts/tNSa9sTn0Ys.md) — en
+165. [This Cash Buyer Tried To Screw Us! (how to protect yourself)](./transcripts/T9Znw5NiUY0.md) — en
+166. [Most People Suck at Closing Sellers! (Just Follow This…)](./transcripts/rgbkOYLqCMA.md) — en
+167. [Get Warm Seller Leads For ONLY $2.49 Per Lead (Don't Wait This Time!)](./transcripts/YUa8ctE7R38.md) — en
+168. [How To NOT Get Burned By Contractors When Flipping Houses](./transcripts/EGViNH31HkI.md) — en
+169. [How To Get Your First Wholesale Deal in 10 Days!](./transcripts/sO8AkJilReU.md) — en
+170. [Warm Leads For ONLY $1.66... (Complete No-Brainer!)](./transcripts/99wwYq0ZxhI.md) — en
+171. [How To Flip 15 Houses a Year Part-Time (Even If You Hate Renovations)](./transcripts/sLGsyhtVffQ.md) — en
+172. [A Buyer Tried To Screw Me. So I Sued Him and Won!](./transcripts/efZ6w3HgxxI.md) — en
+173. [The Real Estate Market Sucks Right Now — Do This To Still Make Money](./transcripts/NL4k5szx-9g.md) — en
+174. [How to Build Real Estate Wealth the RIGHT Way (Fast → Medium → Slow)](./transcripts/gaiJBvkYL-w.md) — en
+175. [The Latest Scam in Wholesale Real Estate (More Regulation)](./transcripts/U8-GDN5Dtkg.md) — en
+176. [Watch Me Find Cash Buyers - LIVE Using Zillow](./transcripts/WR2r0lDkQR0.md) — en
+177. [The Easiest Way to Start Wholesaling Houses](./transcripts/CQGTQqLA0ug.md) — en
+178. [My Mentor Taught Me How To Retire DEBT-FREE in 10 Years (NO ONE Teaches This)](./transcripts/WtuFnG2dcY4.md) — en
+179. [How To Calculate The Wholesale Offer Price On Any House in 90 Seconds \[New & Improved\]](./transcripts/KmmDpklGB3k.md) — en
+180. [The 2026 Wholesaling Crisis: Why Most Wholesalers Won’t Survive!](./transcripts/Yg7zOh3N-IA.md) — en
+181. [How To Go From $0 to $100k - Wholesaling Real Estate](./transcripts/OUH-IOYHB70.md) — en
+182. [Find Deals & Get Paid $10,000! \[Deal Finder TRAINING\]](./transcripts/SPtp0nhu-Xk.md) — en
+183. [RE-NEGOTIATING Price With A Seller Sucks! (Watch Me Do It Live!)](./transcripts/biaApEXCvso.md) — en
+184. [How to Lend Money From Your IRA on Real Estate Deals (tax free!)](./transcripts/U5CoCiaFmkA.md) — en
+185. [The Best Interview On Closing Distressed Sellers You’ll Watch All Day!  (Leads2Deals Podcast)](./transcripts/0Z5xD0I4NFU.md) — en
+186. [Wholesalers Are CONFUSED About Texas SB 140! ](./transcripts/IgrVp-LkP9g.md) — en
+187. [Texas Just Made Cold Calling & SMS For Wholesalers ALMOST Impossible!](./transcripts/6IIfhGo36BE.md) — en
+188. [5 Easy Steps To Find Unlimited Cash Buyers For FREE - Using Propwire](./transcripts/My81360A4gI.md) — en
+189. [Propwire Just Changed The Game for Real Estate (this is insane!)](./transcripts/JHTJPqvCoYc.md) — en
+190. [How Many Leads Does It Take To Wholesale 5 Deals A Month? (the real math)](./transcripts/155ljhDxzn4.md) — en
+191. [The PERFECT Real Estate Agent Call (This Works!)](./transcripts/Z3JQHToZnwU.md) — en
+192. [The UGLY Truth About Real Estate Wholesaling (you won’t like it)](./transcripts/cQQ5rJcmLCw.md) — en
+193. [3 Ways to Comp Houses Fast & FREE (2025 update)](./transcripts/P0jVDpeMs9Y.md) — en
+194. [5 Simple Steps To Close A Seller](./transcripts/GjPz0IArsL8.md) — en
+195. [How to Wholesale $100,000 Per Month (with NO team) ft. Mark Gabryel](./transcripts/V-4iZdVfej8.md) — en
+196. [The Future of Wholesale Real Estate (do this before 2026)](./transcripts/B7rItjhTGgE.md) — en
+197. [After Calling 10,000 Sellers, I Discovered 7 Closing Techniques That Work!](./transcripts/ty9nCytaDGU.md) — en
+198. [How To Instantly Find Good Deals On Zillow - Using AI](./transcripts/tDHn3TKreZc.md) — en
+199. [Morning Routine On My Farm (Feeding The Animals)](./transcripts/__GGVD1EzEM.md) — Transcript unavailable
+200. [How To Negotiate & Close Motivated Sellers Like A Pro…](./transcripts/gjffu19ZiaM.md) — en
+201. [Do This If You Have $1,500 A Month for Marketing \[Wholesaling Houses\]](./transcripts/tl9PPUreLeM.md) — en
+202. [How Donnell Wholesaled His First Deal At 17 Years Old!](./transcripts/z0EOWZZAzVc.md) — en
+203. [This is Why You Need Flipster For Wholesaling & Flipping Houses](./transcripts/aAnAytXkD7g.md) — en
+204. [The 5 Ways To Manage A Rehab (Most Flippers Get This Wrong)](./transcripts/EvH_iNcdlqU.md) — en
+205. [How To Comp Properties in 2025 (Detailed Guide)](./transcripts/3E0rDt42dhs.md) — en
+206. [This Method ALWAYS Gets The Highest Price From Buyers](./transcripts/qFxYXFogKXk.md) — en
+207. [I Cloned Myself with AI to Coach You in Real Estate!](./transcripts/JRZ3IrmHW7o.md) — en
+208. [Wholesalers - This Is How To Beat Your Competition on EVERY Deal in 2025](./transcripts/hM4N7l1gjXA.md) — en
+209. [17 Ways Wholesalers Are Unethical](./transcripts/6KVZ7XPYAes.md) — en
+210. [The Truth About Trump's New Tax Law (No One’s Telling You)](./transcripts/VjguV8Z0aRc.md) — en
+211. [How To Provide A Solution For Every Seller (HINT: There Are ONLY 4...)](./transcripts/9HxDGrP470U.md) — en
+212. [How To Wholesale 3 Deals A Month - JUST Cold Calling](./transcripts/USxmXC63fcQ.md) — en
+213. [What it Takes To Wholesale Deals \[EVERY Single Month\]](./transcripts/jQHwj4lYlMU.md) — en
+214. [The DO NOT CALL (DNC) List Is Dead. Cold Calling Sellers Is Back!](./transcripts/5n9-wzEO8U4.md) — en
+215. [The Worst Regulation For Wholesalers Just Passed in Washington (HB 1081)](./transcripts/4NKiLuARDTk.md) — en
+216. [How To CONVINCE PMLs To Lend You Their Money On Deals](./transcripts/XshR6NPf4A0.md) — en
+217. [The ONLY 5 Metrics That Matter In A Wholesale Real Estate Business](./transcripts/VbAA7TcCmqE.md) — en
+218. [Should You Tell The Seller You’re A Wholesaler? (The New Way To Wholesale)](./transcripts/asnWLwe3SDY.md) — en
+219. [New Wholesale Regulation Just Passed in Oklahoma (2025)](./transcripts/nQNfm8_8bqo.md) — en
+220. [Watch Me Explain Subject-To LIVE To A Seller (The Right Way)](./transcripts/U9xOz8b5-Uo.md) — en
+221. [EXACTLY How Ryan Did His First Wholesale Deal!](./transcripts/4TXCXRU2jS4.md) — en
+222. [How To Use Awkward Silence To Close Wholesale Deals...](./transcripts/XqQYx8D_3e8.md) — en
+223. [This Method Instantly Finds a Cash Buyer For Your Wholesale Deals (WATCH ME)](./transcripts/nkGN_rD71fc.md) — en
+224. [EXACTLY How Dimitri Wholesaled A Vacant Lot (from Belgium)](./transcripts/az2CyipA_80.md) — en
+225. [I Bought A Property Lead For $29. It Made Me $10,000 (Deal Breakdown)](./transcripts/0JX5UcN8Jrs.md) — en
+226. [Building & Flipping A Luxury House in Puerto Rico! 🇵🇷 (progress update)](./transcripts/BW2eRzCb8uY.md) — en
+227. [Propwire’s MLS Data Is Better than Zillow!](./transcripts/pudqobqeDLk.md) — en
+228. [EXACTLY How Chris Rood Makes Huge Profits Flipping NEW Manufactured Homes...](./transcripts/02CgxC0D8Gg.md) — en
+229. [How To Make Cash Offers On Distressed Properties Listed With Agents](./transcripts/MXtyEOdaR-Q.md) — en
+230. [How To Get Started With PPL Using LeadZolo](./transcripts/SbNjfjp-0PQ.md) — en
+231. [I Moved To Puerto Rico For Tax Benefits (ACT 60). After 4 Years I'm Leaving...](./transcripts/MR8AIAw9TS4.md) — en
+232. [EXACTLY How David Did His First Deal...](./transcripts/r-xaScPUGP4.md) — en
+233. [Does PRICE Matter When Doing Creative Financing Deals?](./transcripts/OeH3uRayrJE.md) — en
+234. [Watch This Video If You Hate Cold Calling Sellers...](./transcripts/MdViVTMa0f4.md) — en
+235. [When Wholesaling Listed Properties, This One Mistake Will Kill Your Deal EVERY Time!](./transcripts/YcvJFPZzgEg.md) — en
+236. [How To Negotiate Deals Like A SAVAGE!](./transcripts/7fm88FgVXPc.md) — en
+237. [How to Wholesaling Houses (Step-by-Step Guide)](./transcripts/IhxlMf8loHc.md) — en
+238. [EXACTLY How Jen Did Her FIRST DEAL](./transcripts/KHx9OqkxfYs.md) — en
