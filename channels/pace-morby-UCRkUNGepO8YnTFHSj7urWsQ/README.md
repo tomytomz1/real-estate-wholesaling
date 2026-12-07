@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-06T18:49:14.076Z
+> Automatically updated: 2026-12-07T23:52:55.984Z
 
-252 transcripts are available across 252 long-form videos. Each transcript is stored in its own readable Markdown file.
+256 transcripts are available across 256 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -261,3 +261,7 @@ The archive checks for new uploads once every 24 hours.
 250. [Where to Actually Find Real Estate Deals (Not Zillow)](./transcripts/XTDhK6Hq81g.md) — en
 251. [I Took A Stranger From Homeless To Investor In 30 Days (Ep. 1)](./transcripts/hZM-tgonf2M.md) — en
 252. [She Wanted Airbnb - I Showed Her a Better Deal](./transcripts/EFok6E6yiwo.md) — en
+253. [How to Buy Real Estate Without a Bank Loan](./transcripts/AE8Cu68LdJc.md) — en
+254. [99% of People Who Watch This Fail - Here’s Why](./transcripts/mWKVJx1Cn38.md) — en
+255. [When to Sell Real Estate vs. When to Hold (And How to Know)](./transcripts/3BmEZl6sZBg.md) — en
+256. [Why the MLS Is Outdated (Here's What You Should USE!)](./transcripts/5V71Wa4jZB4.md) — en
