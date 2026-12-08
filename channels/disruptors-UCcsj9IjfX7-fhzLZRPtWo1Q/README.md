@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-07T23:52:05.557Z
+> Automatically updated: 2026-12-08T21:58:46.963Z
 
-240 transcripts are available across 240 long-form videos. Each transcript is stored in its own readable Markdown file.
+244 transcripts are available across 244 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -249,3 +249,7 @@ The archive checks for new uploads once every 24 hours.
 238. [You Need This Creative Strategy In 2023](./transcripts/htWcjntLnKQ.md) — en
 239. [How to find success](./transcripts/sQfdb30M73A.md) — en
 240. [From $7k to $1.6 Million In Rentals](./transcripts/Ez-iYzNVK0w.md) — en
+241. [Meet David Lecko The Wholesaler Speed Racer](./transcripts/oifSS52lLrY.md) — en
+242. [Here's why people struggle to get into Real Estate](./transcripts/pnekvo3MvJY.md) — en
+243. [What They Don't Tell You About TV](./transcripts/oUWSUZliBIY.md) — en
+244. [The KEY to scaling your business is SIMPLER than you think](./transcripts/TXB4Bwnc5Hg.md) — en
