@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-07T23:52:32.036Z
+> Automatically updated: 2026-12-08T21:59:08.315Z
 
-237 transcripts are available across 238 long-form videos. Each transcript is stored in its own readable Markdown file.
+241 transcripts are available across 242 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -247,3 +247,7 @@ The archive checks for new uploads once every 24 hours.
 236. [How To Negotiate Deals Like A SAVAGE!](./transcripts/7fm88FgVXPc.md) — en
 237. [How to Wholesaling Houses (Step-by-Step Guide)](./transcripts/IhxlMf8loHc.md) — en
 238. [EXACTLY How Jen Did Her FIRST DEAL](./transcripts/KHx9OqkxfYs.md) — en
+239. [Why is Real Estate Investing So Popular?](./transcripts/b946wvTnyR8.md) — en
+240. [These 20-Year Old Wholesalers Made $400,000 On 1 Deal!](./transcripts/eySpnyghrPM.md) — en
+241. [Wholesalers BEWARE: More States Moving to Shut Down Wholesaling!](./transcripts/mpGsFRJOKGY.md) — en
+242. [WATCH ME Cold Call A Seller LIVE (In Front of 3,500 People!)](./transcripts/PTim3Y7zq74.md) — en
