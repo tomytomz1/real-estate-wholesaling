@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-08T21:58:46.963Z
+> Automatically updated: 2026-12-10T00:57:08.437Z
 
-244 transcripts are available across 244 long-form videos. Each transcript is stored in its own readable Markdown file.
+248 transcripts are available across 248 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -253,3 +253,7 @@ The archive checks for new uploads once every 24 hours.
 242. [Here's why people struggle to get into Real Estate](./transcripts/pnekvo3MvJY.md) — en
 243. [What They Don't Tell You About TV](./transcripts/oUWSUZliBIY.md) — en
 244. [The KEY to scaling your business is SIMPLER than you think](./transcripts/TXB4Bwnc5Hg.md) — en
+245. [Introducing our Sales Community](./transcripts/br2arT-rqIc.md) — en
+246. [The Reason I'm No Longer Homeless](./transcripts/gK4nH5xi38Y.md) — en
+247. [After this I KNEW Land was the Best Strategy](./transcripts/Ge2IPliWDfE.md) — en
+248. [How to Make $70,000 per Month in Passive Income](./transcripts/hOjsUnBFRsg.md) — en
