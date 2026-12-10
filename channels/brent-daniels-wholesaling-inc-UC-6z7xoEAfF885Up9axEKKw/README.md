@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-08T21:58:15.553Z
+> Automatically updated: 2026-12-10T00:56:44.486Z
 
-245 transcripts are available across 245 long-form videos. Each transcript is stored in its own readable Markdown file.
+249 transcripts are available across 249 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -254,3 +254,7 @@ The archive checks for new uploads once every 24 hours.
 243. [You NEED To Be Using This Resource In Your Wholesaling Business](./transcripts/TFiXp08oXOg.md) — en
 244. [How To Get A Proof of Funds Letter For Wholesaling (3 Free Ways)](./transcripts/AcL3tusr27o.md) — en
 245. [Build A Cash Buyer List Instantly (FREE) | Wholesaling Real Estate](./transcripts/O9Nwh556Hrg.md) — en
+246. [2023 Update: Creative Finance For Real Estate Wholesalers](./transcripts/1nwL7XwpMss.md) — en
+247. [Failed Business To 7-Figure Wholesaler in 2 Years (South Florida)](./transcripts/gDims7rBQl0.md) — en
+248. [Top 5 Mistakes NEW Wholesalers Make and How to Avoid Them](./transcripts/WOlLFKbMgIU.md) — en
+249. [On-Market MLS Deal | 22-Year Old Wholesaler Does First Deal](./transcripts/a_oW0oBNTWI.md) — en
