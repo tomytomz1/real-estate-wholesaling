@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-10T00:57:08.437Z
+> Automatically updated: 2026-12-11T03:34:32.790Z
 
-248 transcripts are available across 248 long-form videos. Each transcript is stored in its own readable Markdown file.
+252 transcripts are available across 252 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -257,3 +257,7 @@ The archive checks for new uploads once every 24 hours.
 246. [The Reason I'm No Longer Homeless](./transcripts/gK4nH5xi38Y.md) — en
 247. [After this I KNEW Land was the Best Strategy](./transcripts/Ge2IPliWDfE.md) — en
 248. [How to Make $70,000 per Month in Passive Income](./transcripts/hOjsUnBFRsg.md) — en
+249. [Meet Jack Bosch The Land Guy](./transcripts/kcWPjJJPTP0.md) — en
+250. [How to Start Flipping with No Money](./transcripts/LePu6AZnauM.md) — en
+251. [How I Became Homeless](./transcripts/uq6RHcyEwyg.md) — en
+252. [The Best Way to Use your Credit Cards](./transcripts/9gMkqzK1YC8.md) — en
