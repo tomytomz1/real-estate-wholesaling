@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-10T00:57:50.043Z
+> Automatically updated: 2026-12-11T03:35:06.748Z
 
-245 transcripts are available across 246 long-form videos. Each transcript is stored in its own readable Markdown file.
+249 transcripts are available across 250 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -255,3 +255,7 @@ The archive checks for new uploads once every 24 hours.
 244. [Real Estate Agents - Learn How To Wholesale Or You Won't Survive!](./transcripts/64gFO_zXv2Y.md) — en
 245. [Don’t Get Crushed in 2025! - 3 Real Estate Rules You Can’t Ignore...](./transcripts/cdRJfz4OecA.md) — en
 246. [WATCH ME Convince An Agent To Make My Low Cash Offer](./transcripts/P_YfHkBSCV0.md) — en
+247. [Dwayne Made $25,000 on His First Deal (BUT He Should Have Made Way MORE)!](./transcripts/3hhyqh46mjo.md) — en
+248. [How to Calculate the Cost of Repairs on ANY House \[In Under 60 seconds!\]](./transcripts/GHzPluack6M.md) — en
+249. [NEW Wholesale Regulation in Tennessee!](./transcripts/zo8qv-Oh1ag.md) — en
+250. [EXACTLY How Clarissa Wholesaled An On-Market Property For $50k Profit ($0 Marketing!)](./transcripts/SfwttmtjKOw.md) — en
