@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-11T03:34:32.790Z
+> Automatically updated: 2026-12-12T03:26:47.742Z
 
-252 transcripts are available across 252 long-form videos. Each transcript is stored in its own readable Markdown file.
+256 transcripts are available across 256 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -261,3 +261,7 @@ The archive checks for new uploads once every 24 hours.
 250. [How to Start Flipping with No Money](./transcripts/LePu6AZnauM.md) — en
 251. [How I Became Homeless](./transcripts/uq6RHcyEwyg.md) — en
 252. [The Best Way to Use your Credit Cards](./transcripts/9gMkqzK1YC8.md) — en
+253. [You NEED This Creative Strategy In 2023](./transcripts/_LOgBW2NnZI.md) — en
+254. [Meet Eddie Speed the Creative Finance Cowboy](./transcripts/XLIJaxtPbq8.md) — en
+255. [Why My First Business Failed](./transcripts/gyYarQOCd80.md) — en
+256. [How This ONE Event Changed My Business](./transcripts/MegbdJtg-gk.md) — en
