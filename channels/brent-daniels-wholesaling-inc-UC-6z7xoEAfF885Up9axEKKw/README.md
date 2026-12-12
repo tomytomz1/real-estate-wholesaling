@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-11T03:34:11.315Z
+> Automatically updated: 2026-12-12T03:26:30.878Z
 
-253 transcripts are available across 253 long-form videos. Each transcript is stored in its own readable Markdown file.
+257 transcripts are available across 257 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -262,3 +262,7 @@ The archive checks for new uploads once every 24 hours.
 251. [The Truth About No Money Down Real Estate Investing](./transcripts/6mPLlUSPihY.md) — en
 252. [$300 Million in Self Storage and 3,000 Multi-Family Units | Lessons From A Master Investor](./transcripts/G566STfYo3Y.md) — en
 253. [Flipping Couches to a 7-Figure Wholesaling Business | Ryan Pineda](./transcripts/FyaYThIsBKs.md) — en
+254. [How To Wholesale While Working A Full-Time Job](./transcripts/rJY1qTIAtbE.md) — en
+255. [New Wholesaler Closes $31,000 Deal // Zero Spent On Marketing](./transcripts/pC8J9sXXgzY.md) — en
+256. [How To Know You're Building TRUE Wealth In Real Estate VS Throwing Your Money Away](./transcripts/rX_BFmVvMFw.md) — en
+257. [How To Make $500K A Year in Mostly Passive Income By Wholesaling Real Estate](./transcripts/Pli0lac7MWg.md) — en
