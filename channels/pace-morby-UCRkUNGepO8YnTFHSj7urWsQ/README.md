@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-12T03:27:40.109Z
+> Automatically updated: 2026-12-13T02:04:18.730Z
 
-272 transcripts are available across 272 long-form videos. Each transcript is stored in its own readable Markdown file.
+276 transcripts are available across 276 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -281,3 +281,7 @@ The archive checks for new uploads once every 24 hours.
 270. [The Easiest Way to Make $5K in Real Estate (Copy & Paste Strategy)](./transcripts/7qDrcZXc9s4.md) — en
 271. [3 Agent Calls That Had the Whole Room Talking](./transcripts/85YIVoBRq_Q.md) — en
 272. [The Seller Finance Strategy Beating Every Bank](./transcripts/db2NnHaY0_g.md) — en
+273. [I Made $10K in 14 Minutes with a Gator Loan](./transcripts/VBq-yFw9Xq8.md) — en
+274. [The 20-Minute Real Estate Game Plan](./transcripts/8frLFzqJf7A.md) — en
+275. [How Single Family Deals Lead to Big Multifamily Wealth](./transcripts/Lm5sGsypPgI.md) — en
+276. [Busting the Biggest Myth in Creative Finance (Due on Sale Clause)](./transcripts/dMDfltvY39k.md) — en
