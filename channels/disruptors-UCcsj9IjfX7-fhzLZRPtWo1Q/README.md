@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-12T03:26:47.742Z
+> Automatically updated: 2026-12-13T02:03:17.184Z
 
-256 transcripts are available across 256 long-form videos. Each transcript is stored in its own readable Markdown file.
+260 transcripts are available across 260 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -265,3 +265,7 @@ The archive checks for new uploads once every 24 hours.
 254. [Meet Eddie Speed the Creative Finance Cowboy](./transcripts/XLIJaxtPbq8.md) — en
 255. [Why My First Business Failed](./transcripts/gyYarQOCd80.md) — en
 256. [How This ONE Event Changed My Business](./transcripts/MegbdJtg-gk.md) — en
+257. [How I Raised Over $100 Million Dollars](./transcripts/NgEV9_fsZpw.md) — en
+258. [How Jamil Damji Went from Nationwide Wholesaling to TV Show on A&E and Top 5 Shows on Bigger Pockets](./transcripts/UdbqBXRXOlk.md) — en
+259. [Meet Jamil Damji The Wholesale Genie](./transcripts/cdWixooxvrM.md) — en
+260. [How To Go Viral On Real Estate TikTok](./transcripts/J1lWHn1gc8I.md) — en
