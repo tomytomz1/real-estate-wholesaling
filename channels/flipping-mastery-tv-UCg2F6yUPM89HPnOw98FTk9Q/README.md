@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-12T03:27:15.750Z
+> Automatically updated: 2026-12-13T02:03:49.744Z
 
-253 transcripts are available across 254 long-form videos. Each transcript is stored in its own readable Markdown file.
+257 transcripts are available across 258 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -263,3 +263,7 @@ The archive checks for new uploads once every 24 hours.
 252. [Use My Offer Process To Get Wholesale Deals…(Even If You’re Stupid)](./transcripts/7NFLVSTdZ94.md) — en
 253. [New To Real Estate..? You HAVE To Wholesale!](./transcripts/zVMF7NBT8TQ.md) — en
 254. [How to NOT Get Sued, Fined or Go To Jail Wholesaling Houses…](./transcripts/3FY38F9KzsA.md) — en
+255. [This is Why We Win BIG at Wholesaling Houses…](./transcripts/t9Cy8vhdW6k.md) — en
+256. [How To Guarantee You FAIL at Real Estate Investing](./transcripts/6Br1jCFLMhU.md) — en
+257. [We Just Made A $55,000 Profit Wholesaling A House (here’s how we did it…)](./transcripts/ZncXYBR4y-0.md) — en
+258. [Hieu Explains His Exact Process That Generated $1.3 Million Wholesaling Houses! (scripts included)](./transcripts/iw6sq1ovChA.md) — en
