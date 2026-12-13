@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-12T03:26:30.878Z
+> Automatically updated: 2026-12-13T02:02:40.383Z
 
-257 transcripts are available across 257 long-form videos. Each transcript is stored in its own readable Markdown file.
+261 transcripts are available across 261 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -266,3 +266,7 @@ The archive checks for new uploads once every 24 hours.
 255. [New Wholesaler Closes $31,000 Deal // Zero Spent On Marketing](./transcripts/pC8J9sXXgzY.md) — en
 256. [How To Know You're Building TRUE Wealth In Real Estate VS Throwing Your Money Away](./transcripts/rX_BFmVvMFw.md) — en
 257. [How To Make $500K A Year in Mostly Passive Income By Wholesaling Real Estate](./transcripts/Pli0lac7MWg.md) — en
+258. [How To Make $20K For Two Hours Of Work Wholesaling Real Estate](./transcripts/hVayYMConw8.md) — en
+259. [How To Get Passed Education Paralysis In Wholesaling | Bigger Pockets Conference 2022](./transcripts/VmLMvq9b19k.md) — en
+260. [Wholesaler Closes 12  Deals WHILE Operating A Dozen Restaurants](./transcripts/v3FZJ877Hhg.md) — en
+261. [How Building A Community Helped Wholesaler Profit 15K](./transcripts/E28X5h5llZE.md) — en
