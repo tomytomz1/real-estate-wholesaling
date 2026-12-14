@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-13T02:04:18.730Z
+> Automatically updated: 2026-12-14T01:59:43.939Z
 
-276 transcripts are available across 276 long-form videos. Each transcript is stored in its own readable Markdown file.
+280 transcripts are available across 280 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -285,3 +285,7 @@ The archive checks for new uploads once every 24 hours.
 274. [The 20-Minute Real Estate Game Plan](./transcripts/8frLFzqJf7A.md) — en
 275. [How Single Family Deals Lead to Big Multifamily Wealth](./transcripts/Lm5sGsypPgI.md) — en
 276. [Busting the Biggest Myth in Creative Finance (Due on Sale Clause)](./transcripts/dMDfltvY39k.md) — en
+277. [Lowball Offers Aren’t Rude, They’re Required - Here’s Why](./transcripts/wnKlSFSTTvY.md) — en
+278. [How We Saved a Family After a Tragedy](./transcripts/CmjJvF9fZDQ.md) — en
+279. [Why I'm Buying PLANES (And You Should Too)](./transcripts/fWCICcXAjlc.md) — en
+280. [Teaching SubTo & Creative Finance to Those In Need](./transcripts/EO9EtMTTjm4.md) — en
