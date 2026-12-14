@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-13T02:02:40.383Z
+> Automatically updated: 2026-12-14T01:58:18.008Z
 
-261 transcripts are available across 261 long-form videos. Each transcript is stored in its own readable Markdown file.
+265 transcripts are available across 265 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -270,3 +270,7 @@ The archive checks for new uploads once every 24 hours.
 259. [How To Get Passed Education Paralysis In Wholesaling | Bigger Pockets Conference 2022](./transcripts/VmLMvq9b19k.md) — en
 260. [Wholesaler Closes 12  Deals WHILE Operating A Dozen Restaurants](./transcripts/v3FZJ877Hhg.md) — en
 261. [How Building A Community Helped Wholesaler Profit 15K](./transcripts/E28X5h5llZE.md) — en
+262. [Take home the money and buy assets!](./transcripts/wqXGmY4DIKQ.md) — en
+263. [☎️ Get over your fear of the phone](./transcripts/7Ky2KlPRGkY.md) — en
+264. [Watch Me Negotiate an On-Market Deal With an Agent LIVE](./transcripts/mt9eHD89bTg.md) — en
+265. [Real Estate Agent Switches to Wholesaling to Profit $400K In Just 18 Months](./transcripts/Q6n5RsUXjLw.md) — en
