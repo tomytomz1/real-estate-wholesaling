@@ -1,0 +1,16 @@
+# You NEED Focus on A.I.
+
+> From [Disruptors](https://www.youtube.com/@DisruptorsPodcast)
+
+- **YouTube:** https://www.youtube.com/watch?v=v3jmDT-xPCQ
+- **Video ID:** `v3jmDT-xPCQ`
+- **Published:** 2023-04-25T21:00:33.000Z
+- **Duration:** 3m 3s
+- **Language:** en
+- **Caption source:** YouTube automatic (en)
+- **Raw VTT SHA-256:** `9081fb773687cc026da07ba9b73ec9b22e76632f1d8f1197767939c2f11b3647`
+- **Raw source:** retained privately (25726 bytes, 149 cues).
+
+## Transcript
+
+um so you know we're talking about machine learning and then on time we talk about AI you know and right now ai is a really hot hot topic uh before we get into AI how to use it I just want to get you know to touch on the difference between machine learning and AI because it's it seems to me when I hear marketing and people talking about this it's the same thing when it's not it's not the same thing can you talk uh touch on that please the simplest way to understand it is so AI is trying to replicate human-like Behavior artificial intelligence so it would be like almost like how a human would such a gbt is obviously a very very hot topic right so that an AI example of that is the conversational ability that has and if you don't know what church PT is it's essentially a conversational AI tool where you can have conversations about whatever topic that you need help with so it's like hey BT can you help me write this SEO article it's like sure what are we writing about so things like that so that is an example of how artificial intelligence is mimicking human behavior whereas machine learning more talks about actual predictive technology so the most common way to do this is something called a regression model A regression model just talks about here are all the things that historically have happened and it can be anything about data or events things like that and the Machine learning aspect of it is predicting what would happen based on historical data a concept right so when we're combining all of these Technologies together there are tons of use cases and you know hundreds oh we're going to talk about a lot of this yeah of course yeah but that is like the simplest way and it gets very very granular from there at high level AI is grow trying to get the computer to act like a person would correct with the data machine learning is just give it all the data in the world and have it try to give us the best guess on future data exactly so an example like very very simple for like real estate so we're using AI to analyze like demographical Behavior as an example so like here are the events that are happening in someone's life and based on like human behavior in the past this is what would have someone sell also based on a machine learning model which is the historical data of transactions that actually happened um just like as a use case for like how our models work right and then as far as data flick then the way you guys work is based off of machine learning correct and we're overlaying some AI elements that are almost taking like the human behavior concepts of like life events that are in people's lives and then tailoring that with our machine learning models based on the historical data okay
