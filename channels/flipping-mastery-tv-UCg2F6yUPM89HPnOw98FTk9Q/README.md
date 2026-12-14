@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-13T02:03:49.744Z
+> Automatically updated: 2026-12-14T01:59:13.710Z
 
-257 transcripts are available across 258 long-form videos. Each transcript is stored in its own readable Markdown file.
+261 transcripts are available across 262 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -267,3 +267,7 @@ The archive checks for new uploads once every 24 hours.
 256. [How To Guarantee You FAIL at Real Estate Investing](./transcripts/6Br1jCFLMhU.md) — en
 257. [We Just Made A $55,000 Profit Wholesaling A House (here’s how we did it…)](./transcripts/ZncXYBR4y-0.md) — en
 258. [Hieu Explains His Exact Process That Generated $1.3 Million Wholesaling Houses! (scripts included)](./transcripts/iw6sq1ovChA.md) — en
+259. [Arizona Sues Wholesalers For SCAMMING Homeowners! - Ft. Attorney Jeff Watson](./transcripts/edh8qPeNAds.md) — en
+260. [How To Start Wholesaling Houses (Regardless of Time, Money or Experience)](./transcripts/w932C02sx4M.md) — en
+261. [EXACTLY What It Takes To Go From Beginner To Million-Dollar Wholesaler. Ft. Brent Daniels](./transcripts/KkFckqgMEpk.md) — en
+262. [Brent Daniels Reveals The FASTEST Way To Get Your First Wholesale Deal](./transcripts/KLSqmqZxo00.md) — en
