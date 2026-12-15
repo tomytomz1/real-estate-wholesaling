@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-14T01:58:46.029Z
+> Automatically updated: 2026-12-15T07:44:32.333Z
 
-264 transcripts are available across 264 long-form videos. Each transcript is stored in its own readable Markdown file.
+268 transcripts are available across 268 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -273,3 +273,7 @@ The archive checks for new uploads once every 24 hours.
 262. [You NEED Focus on A.I.](./transcripts/v3jmDT-xPCQ.md) — en
 263. [A.I. for Real Estate: Maximizing Success](./transcripts/u8FkrPlHxG0.md) — en
 264. [From Homeless to 7 Figure Flipping Working 4 Hours a Day](./transcripts/rDq2e4R13rI.md) — en
+265. [Meet Ray Zhang From Homeless to 7 Figures Entrepreneur](./transcripts/s9hmO7g3iWI.md) — en
+266. [The Power of Dataflik: Why Every Wholesaler Needs It](./transcripts/CoMJo1OwiI8.md) — en
+267. [Building an A.I. Real Estate Company](./transcripts/hEDxkCyp2WY.md) — en
+268. [Creating a Winning Work Culture: Tips and Strategies](./transcripts/1um55wAbKYI.md) — en
