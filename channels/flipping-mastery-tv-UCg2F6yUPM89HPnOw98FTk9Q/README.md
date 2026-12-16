@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-15T07:45:32.496Z
+> Automatically updated: 2026-12-16T04:47:32.356Z
 
-264 transcripts are available across 265 long-form videos. Each transcript is stored in its own readable Markdown file.
+268 transcripts are available across 269 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -274,3 +274,7 @@ The archive checks for new uploads once every 24 hours.
 263. [Brent Daniels Reveals The FASTEST Way To Get Your First Wholesale Deal](./transcripts/KLSqmqZxo00.md) — en
 264. [Watch This BEFORE You Do Your First Fix & Flip](./transcripts/S5n-PgG-AFE.md) — en
 265. [4 Steps To Negotiate AMAZING Wholesale Deals…](./transcripts/gEhmivLvZ50.md) — en
+266. [Breaking News! This New Feature on Zillow Could ELIMINATE Agents…](./transcripts/Ix8EtaaH8R0.md) — en
+267. [Watch This Video If You Want To Make A Million Dollars in Real Estate This Year](./transcripts/5Gs1hmAEnN4.md) — en
+268. [The Very Best “Stacked” List for Wholesalers in 2025!](./transcripts/UkEMdI9sN64.md) — en
+269. [How To INSTANTLY Get "Hidden" Wholesale Leads (Super Cheap)!](./transcripts/QFUtF8esF8Y.md) — en
