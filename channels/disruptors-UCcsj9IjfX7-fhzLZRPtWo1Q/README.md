@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-16T04:47:06.541Z
+> Automatically updated: 2026-12-16T19:57:44.438Z
 
-272 transcripts are available across 272 long-form videos. Each transcript is stored in its own readable Markdown file.
+276 transcripts are available across 276 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -281,3 +281,7 @@ The archive checks for new uploads once every 24 hours.
 270. [Meet Pablo Chinchilla Immigrant Turned Real Estate Mogul](./transcripts/6w6plUXrFgk.md) — en
 271. [My Favorite Lead Source for Closing Real Estate Deals](./transcripts/bdzw2qlEHvY.md) — en
 272. [How I Got Scammed and How You Can Protect Yourself](./transcripts/RiGjFKAnBvY.md) — en
+273. [Biggest Mistake in Real Estate Investing](./transcripts/YosH0UcxBAA.md) — en
+274. [How our Top Rep has Acquired 55 Contracts Year to Date](./transcripts/DA3ZUlZul3E.md) — en
+275. [Meet the Smiths: Father and Son Duo](./transcripts/rId39-DAt-U.md) — en
+276. [The Greatest Wholesaling Techniques to Boost Your Business](./transcripts/V8alvGC2bCk.md) — en
