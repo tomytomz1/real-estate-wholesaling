@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-15T07:43:53.809Z
+> Automatically updated: 2026-12-16T04:46:48.019Z
 
-269 transcripts are available across 269 long-form videos. Each transcript is stored in its own readable Markdown file.
+273 transcripts are available across 273 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -278,3 +278,7 @@ The archive checks for new uploads once every 24 hours.
 267. [Market Update: How to Find REAL Cash Buyers in 2022](./transcripts/K4eZwKx_-t8.md) — en
 268. [21-Year-Old Full-Time Student Makes $110,000 In ALL Virtual Wholesale Deals](./transcripts/-FtNlwB1_Rs.md) — en
 269. [7 Steps To Comping Wholesale Properties](./transcripts/6SI-f7B1E5E.md) — en
+270. [24-Year Olds Reveal Their Hack To Wholesaling Multi-Family Properties](./transcripts/rVBwRvKD38w.md) — en
+271. [New Wholesaler Does 8 Deals Driving For Dollars Part-Time | Wholesaling Inc Podcast](./transcripts/ajjATRCnWww.md) — en
+272. [Closed 142 Real Estate Deals in JUST TWO YEARS](./transcripts/qasHFAAMEMc.md) — en
+273. [He Was About To Give Up Wholesaling Until THIS Happened | Wholesaling Inc. Podcast](./transcripts/8MiVwg4YUcU.md) — en
