@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-15T07:44:32.333Z
+> Automatically updated: 2026-12-16T04:47:06.541Z
 
-268 transcripts are available across 268 long-form videos. Each transcript is stored in its own readable Markdown file.
+272 transcripts are available across 272 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -277,3 +277,7 @@ The archive checks for new uploads once every 24 hours.
 266. [The Power of Dataflik: Why Every Wholesaler Needs It](./transcripts/CoMJo1OwiI8.md) — en
 267. [Building an A.I. Real Estate Company](./transcripts/hEDxkCyp2WY.md) — en
 268. [Creating a Winning Work Culture: Tips and Strategies](./transcripts/1um55wAbKYI.md) — en
+269. [How An Immigrant With Limited English Now Owns 175 Doors](./transcripts/7sNQs4enpBE.md) — en
+270. [Meet Pablo Chinchilla Immigrant Turned Real Estate Mogul](./transcripts/6w6plUXrFgk.md) — en
+271. [My Favorite Lead Source for Closing Real Estate Deals](./transcripts/bdzw2qlEHvY.md) — en
+272. [How I Got Scammed and How You Can Protect Yourself](./transcripts/RiGjFKAnBvY.md) — en
