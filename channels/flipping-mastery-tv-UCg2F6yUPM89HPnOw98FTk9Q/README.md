@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-16T19:58:06.056Z
+> Automatically updated: 2026-12-17T16:40:32.774Z
 
-272 transcripts are available across 273 long-form videos. Each transcript is stored in its own readable Markdown file.
+276 transcripts are available across 277 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -282,3 +282,7 @@ The archive checks for new uploads once every 24 hours.
 271. [How to Get Motivated Sellers To Accept Your Offer - Ft. Tony Mont](./transcripts/UI1L-PaUSI8.md) — en
 272. [How Joshua Exploded His Wholesale Business in 12 Months From Starting!](./transcripts/9tPPTGoUAdE.md) — en
 273. [How To Handle Proof of Funds When Making Cash Offers](./transcripts/9NXVYf_SZCA.md) — en
+274. [The Hard Truth About Earnest Money That Wholesalers DON'T Want To Hear...](./transcripts/0VVeL5q8Vd0.md) — en
+275. [This Proven Method Will Instantly Find A Cash Buyer For Your Wholesale Deals \[Detailed Training\]](./transcripts/DE_kPiZki0c.md) — en
+276. [Proof PPC Is The #1 Marketing Channel For Wholesaling](./transcripts/edSFeC5oZB0.md) — en
+277. [EXACTLY How Cody Wholesaled A Deal & Made Over $21,000 (For FREE Using Propwire!)](./transcripts/sgrObEQ5U1A.md) — en
