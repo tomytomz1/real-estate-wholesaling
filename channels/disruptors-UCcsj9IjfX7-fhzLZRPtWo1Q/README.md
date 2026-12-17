@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-16T19:57:44.438Z
+> Automatically updated: 2026-12-17T16:40:07.662Z
 
-276 transcripts are available across 276 long-form videos. Each transcript is stored in its own readable Markdown file.
+280 transcripts are available across 280 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -285,3 +285,7 @@ The archive checks for new uploads once every 24 hours.
 274. [How our Top Rep has Acquired 55 Contracts Year to Date](./transcripts/DA3ZUlZul3E.md) — en
 275. [Meet the Smiths: Father and Son Duo](./transcripts/rId39-DAt-U.md) — en
 276. [The Greatest Wholesaling Techniques to Boost Your Business](./transcripts/V8alvGC2bCk.md) — en
+277. [How We Balance Marriage and Business](./transcripts/0X9g-V2iqvE.md) — en
+278. [How To Invest With NFL Players](./transcripts/K42ov12oCTk.md) — en
+279. [How to Use AI to Outsmart Your Competition and Find Your Next Motivated Seller](./transcripts/fYxGCYYrBhw.md) — en
+280. [Meet Ty Garrett and Rami Eid Best Friends Turned AI Masterminds](./transcripts/qMfSCls2fRU.md) — en
