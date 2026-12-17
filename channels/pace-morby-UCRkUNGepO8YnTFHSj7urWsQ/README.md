@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-16T19:58:50.378Z
+> Automatically updated: 2026-12-17T16:40:58.619Z
 
-292 transcripts are available across 292 long-form videos. Each transcript is stored in its own readable Markdown file.
+296 transcripts are available across 296 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -301,3 +301,7 @@ The archive checks for new uploads once every 24 hours.
 290. [Airbnb Is a Trap: Why I Stopped and What I’m Doing Instead](./transcripts/8WchXnq3UKw.md) — en
 291. [$0 Down. 0% Interest…. On an Airplane!](./transcripts/LuOQ-fP6hQ8.md) — en
 292. [Live Seller Call: Breaking Down Subject To Step-by-Step](./transcripts/vljLlm4PtrA.md) — en
+293. [This $5M Deal Was a Trap! | How Bad Deals Will Destroy Your Cashflow](./transcripts/XYp63fsN3Ng.md) — en
+294. [How to Make Forever Money with Low Interest Rates 🤑](./transcripts/rxZlXyZ2GGg.md) — en
+295. [How You Can Make SERIOUS Money on Every Call (Negotiation Secrets)](./transcripts/BoYsK9MW_wc.md) — en
+296. [Where This Agent Call Went Wrong (And How to Fix It)](./transcripts/qILB9zB5_qc.md) — en
