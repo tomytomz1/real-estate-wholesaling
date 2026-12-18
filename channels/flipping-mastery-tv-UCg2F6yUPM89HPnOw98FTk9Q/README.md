@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-17T16:40:32.774Z
+> Automatically updated: 2026-12-18T16:19:39.034Z
 
-276 transcripts are available across 277 long-form videos. Each transcript is stored in its own readable Markdown file.
+280 transcripts are available across 281 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -286,3 +286,7 @@ The archive checks for new uploads once every 24 hours.
 275. [This Proven Method Will Instantly Find A Cash Buyer For Your Wholesale Deals \[Detailed Training\]](./transcripts/DE_kPiZki0c.md) — en
 276. [Proof PPC Is The #1 Marketing Channel For Wholesaling](./transcripts/edSFeC5oZB0.md) — en
 277. [EXACTLY How Cody Wholesaled A Deal & Made Over $21,000 (For FREE Using Propwire!)](./transcripts/sgrObEQ5U1A.md) — en
+278. [What Are Government Lists and Why are They So Valuable for Wholesalers?](./transcripts/iDH5khSbwkg.md) — en
+279. [Wholesalers - You're Crazy If You're NOT Doing PPL Marketing!](./transcripts/LWgwFq1ZK_s.md) — en
+280. [How To Get Wholesale Deals For FREE (Using Zillow & Redfin)](./transcripts/4D4Gj1wzCHs.md) — en
+281. [Hottest Real Estate Markets in 2025 (Zillow Predictions)](./transcripts/4t0CL5mzixc.md) — en
