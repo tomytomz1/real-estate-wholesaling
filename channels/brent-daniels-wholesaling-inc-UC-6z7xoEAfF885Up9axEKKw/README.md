@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-17T16:39:41.135Z
+> Automatically updated: 2026-12-18T16:18:39.381Z
 
-281 transcripts are available across 281 long-form videos. Each transcript is stored in its own readable Markdown file.
+285 transcripts are available across 285 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -290,3 +290,7 @@ The archive checks for new uploads once every 24 hours.
 279. [Hot Wholesale Lists You Need to Go After // Updated for 2022](./transcripts/lMVL_I2JfhY.md) — en
 280. [Learn The Only Three Ways to Get Wholesale Deals](./transcripts/5KW3ARis7GA.md) — en
 281. [You will be rejected 99% of the time](./transcripts/5j7VPTWAOZ4.md) — en
+282. [22 Year Old Does 5 Wholesale Deals Virtually From Nigeria](./transcripts/qOBKn-Jiaqs.md) — en
+283. [Market Update: What to Offer on a Wholesale Deal in 2022](./transcripts/negUJ_TYVm4.md) — en
+284. [Bartender Turned Wholesaler Closes $128,000 Deal From an Agent Referral](./transcripts/48XygLMQPjQ.md) — en
+285. [Cold Calling Agents to Find ON MARKET Deals // Part 2️⃣](./transcripts/QabTnf03EoE.md) — en
