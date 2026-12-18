@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-17T16:40:58.619Z
+> Automatically updated: 2026-12-18T16:20:22.107Z
 
-296 transcripts are available across 296 long-form videos. Each transcript is stored in its own readable Markdown file.
+300 transcripts are available across 300 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -305,3 +305,7 @@ The archive checks for new uploads once every 24 hours.
 294. [How to Make Forever Money with Low Interest Rates 🤑](./transcripts/rxZlXyZ2GGg.md) — en
 295. [How You Can Make SERIOUS Money on Every Call (Negotiation Secrets)](./transcripts/BoYsK9MW_wc.md) — en
 296. [Where This Agent Call Went Wrong (And How to Fix It)](./transcripts/qILB9zB5_qc.md) — en
+297. [Agents: Stop Chasing Commissions, Start Building Wealth](./transcripts/J-Xp6BDGDk0.md) — en
+298. [Buying a House Subject To - Everything You Could Possibly Know](./transcripts/GO2Zh9yDGN0.md) — en
+299. [Don’t Miss These Money Making Opportunities in Real Estate](./transcripts/N4pIpHM4m6E.md) — en
+300. [You're WRONG About Trump's Tariffs](./transcripts/XYAHXI-OtWs.md) — en
