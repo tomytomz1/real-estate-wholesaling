@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-17T16:40:07.662Z
+> Automatically updated: 2026-12-18T16:19:09.352Z
 
-280 transcripts are available across 280 long-form videos. Each transcript is stored in its own readable Markdown file.
+284 transcripts are available across 284 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -289,3 +289,7 @@ The archive checks for new uploads once every 24 hours.
 278. [How To Invest With NFL Players](./transcripts/K42ov12oCTk.md) — en
 279. [How to Use AI to Outsmart Your Competition and Find Your Next Motivated Seller](./transcripts/fYxGCYYrBhw.md) — en
 280. [Meet Ty Garrett and Rami Eid Best Friends Turned AI Masterminds](./transcripts/qMfSCls2fRU.md) — en
+281. [REAL DEALS Episode 2 Part 2: It Sold TOO Fast](./transcripts/LF_CrTFukC0.md) — en
+282. [How he did Real Estate in College](./transcripts/4nF4BQGeg_s.md) — en
+283. [REAL DEALS Episode 2 Pt.1 : You Don't Want This House](./transcripts/7nkGol7FtHs.md) — en
+284. [This is What Wholesalers and Realtors Get Wrong About Real Estate](./transcripts/kuuAUe8dNMw.md) — en
