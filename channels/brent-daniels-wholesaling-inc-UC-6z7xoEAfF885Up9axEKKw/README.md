@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-18T16:18:39.381Z
+> Automatically updated: 2026-12-19T15:30:04.539Z
 
-285 transcripts are available across 285 long-form videos. Each transcript is stored in its own readable Markdown file.
+289 transcripts are available across 289 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -294,3 +294,7 @@ The archive checks for new uploads once every 24 hours.
 283. [Market Update: What to Offer on a Wholesale Deal in 2022](./transcripts/negUJ_TYVm4.md) — en
 284. [Bartender Turned Wholesaler Closes $128,000 Deal From an Agent Referral](./transcripts/48XygLMQPjQ.md) — en
 285. [Cold Calling Agents to Find ON MARKET Deals // Part 2️⃣](./transcripts/QabTnf03EoE.md) — en
+286. [How Tadi Was Laid Off to Making 38,000 in a Month // Virtual Wholesaling](./transcripts/hHkui1zyGmo.md) — en
+287. [Prequalify Like A PRO (This Video Can Literally Save You HOURS)](./transcripts/jPdGgPOh3qI.md) — en
+288. [100% Virtual Wholesaler Closes 300+ Deals by Taking MASSIVE ACTION](./transcripts/jWqMOo_8KjM.md) — en
+289. [Making Better Offers with Data (for New Real Estate Wholesalers)](./transcripts/Qrpqvmp3G74.md) — en
