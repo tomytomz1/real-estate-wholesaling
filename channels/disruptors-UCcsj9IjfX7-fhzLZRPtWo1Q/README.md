@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-18T16:19:09.352Z
+> Automatically updated: 2026-12-19T15:30:40.488Z
 
-284 transcripts are available across 284 long-form videos. Each transcript is stored in its own readable Markdown file.
+287 transcripts are available across 288 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -170,126 +170,130 @@ The archive checks for new uploads once every 24 hours.
 159. [How Wholesale Almost Went Extinct in Q1 of 2023](./transcripts/Wx8G4PpRtuo.md) — en
 160. [Selling the Most Difficult Deal on InvestorLift in Just 15 Minutes](./transcripts/Pj5YHCBlpGc.md) — en
 161. [The Best Type of People to Hire](./transcripts/5zJ-F2Ut2-0.md) — en
-162. [How I Made Millions of Dollars By Discovering this Group](./transcripts/S7rDDlj5jR8.md) — en
-163. [There was Less Than 1% This Deal was going to Close and then this HAPPENED](./transcripts/wTTMeEAtIPk.md) — en
-164. [How to Sell Deals Faster & for More Money using AI Inside Investorlift (Wholesaling)](./transcripts/SUdFmchiZTY.md) — en
-165. [How Sean Terry Built his EMPIRE](./transcripts/ow0P3odBnA0.md) — en
-166. [My Checklist Before making a Million Dollar Move](./transcripts/yBLGuNGIS7s.md) — en
-167. [Real? Phony or Guru?](./transcripts/lppCSzWgTjs.md) — en
-168. [My Sober Living Homes (For Recovering Alcoholics) are Nicer then 5 Star Hotels](./transcripts/jDafv3ksKro.md) — en
-169. [Steve's Birthday Party Changed my Life](./transcripts/d7GWic5mvZE.md) — en
-170. [How Leon G. Barnes is Buys 30+ Properties a Year AS A SIDE HUSTLE!!](./transcripts/DAtU1NxDDO0.md) — en
-171. [The Side Effects of Hardcore Drugs in Early Life (It's not good)](./transcripts/00Vlw9oZlno.md) — en
-172. [In the Future Wholesale Will...](./transcripts/okCUOkZeNmA.md) — en
-173. [How Jason Lewis is Wholesaling 6 Figures a Week](./transcripts/sRJb0LrlrZs.md) — en
-174. [I was Almost out of Money in 2008](./transcripts/knjd0xQjH-s.md) — en
-175. [I Almost Quit Wholesaling After THIS](./transcripts/AsJSsfyeKwk.md) — en
-176. [From Homeless Drug Addict to Owning Multiple 8 Figure Companies](./transcripts/hCPNRozCOvM.md) — en
-177. [From homeless drug addict to a millionaire #mindset](./transcripts/00u7_SKgUG0.md) — en
-178. [Why Texting is the Best Way to Close Deals](./transcripts/LHeIlhIiuQ4.md) — en
-179. [Do Cellphone Carriers Actually Care About Cold Text Marketing?](./transcripts/c8SVMQ4y0WM.md) — en
-180. [Sean Terry... Quitting After 20 Years?](./transcripts/xCN2gcAvEFo.md) — en
-181. [Why is Everyone Freaking Out About Airbnbs?](./transcripts/G7uXx_qno8g.md) — en
-182. [How I Help Athletes 3X Their Sports Salary](./transcripts/v35809tHAM4.md) — en
-183. [How to Crush Text Marketing and Not Get Shut Down in 2023](./transcripts/emyapxf6hkg.md) — en
-184. [What's the Real Estate Market Doing Right Now](./transcripts/OMX-4FVYy8U.md) — en
-185. [This is the Real COST of Doing Wholesale Deals](./transcripts/RxWp1oqSTfE.md) — en
-186. [Is the Recession Really Over?](./transcripts/Gympo85EqCI.md) — en
-187. [Real Estate vs Stock Market, Which Makes the Most Millionaires?](./transcripts/H0ilk1f1dOo.md) — en
-188. [The 3 Biggest Mistakes Ryan Zolin Learned from Last Year](./transcripts/L2qdxSA3FRk.md) — en
-189. [Meet Ryan Zolin: The Man Connecting Wholesalers and Realtors](./transcripts/TCZvosgnk34.md) — en
-190. [What the Wholesaling Courses Don't Teach You in Your First Appointment](./transcripts/EoTUOSyIOWs.md) — en
-191. [What to Look for in a Real Estate Course](./transcripts/6HqQJYJntf8.md) — en
-192. [How to Protect your Assets Against the Upcoming Recession](./transcripts/aGQWpJqyUsg.md) — en
-193. [Meet Chris Miles, The Man who Makes your Money Ripple](./transcripts/K7zjg-c0YHI.md) — en
-194. [Here's What to Say When Someone Says "I need to talk to my wife"](./transcripts/3Z_yXe2K46k.md) — en
-195. [Here's What I Tell People When they say "I'm not interested in selling."](./transcripts/AujjHUeK3GA.md) — en
-196. [How I Bought $7MM In Real Estate with $10,000](./transcripts/eFKuvAX1wbA.md) — en
-197. [Meet David Olds the KING of Getting Deals DONE](./transcripts/ujtS5s6sbbQ.md) — en
-198. [How to Overcome Price Objections in Wholesale Real Estate](./transcripts/aFke-E9QpEo.md) — en
-199. [3 Ways To Increase Your Relationship Capital](./transcripts/NncmJ-0PuWc.md) — en
-200. [Rescuing my Dead Lead was Easier than I Thought](./transcripts/P4tvh-0UXXk.md) — en
-201. [Enjoy your family now](./transcripts/xBxgpSZfpOk.md) — en
-202. [How to Overcome the Top Real Estate Objections](./transcripts/aGeM4D8wISo.md) — en
-203. [Use this Strategy to do BIGGER Deals Instead of MORE Deals](./transcripts/sM380uoPbhs.md) — en
-204. [Exclusive! BTS of Me Attending a Wholesale Appointment](./transcripts/NZipz7skl9k.md) — en
-205. [You Don't Need A Lead Manager](./transcripts/R_vBqZq0x58.md) — en
-206. [How to Stop Hiring Bad Cold Callers](./transcripts/fLkdljh_x-E.md) — en
-207. [Meet Scott Morse the Man with the Best Cold Callers](./transcripts/BIq-66mDnss.md) — en
-208. [The #1 Framework you Need to Go Full Time in Real Estate](./transcripts/nXe1IfiVP5I.md) — en
-209. [What People Get Wrong About Setting Goals (Unrealistic)](./transcripts/zR9jylKuKvo.md) — en
-210. [The Most Impactful Change I've Ever Made](./transcripts/nnSyMZc-kB4.md) — en
-211. [How to Transform your Life and Find Good People to Hire](./transcripts/ppFpfwGzHhY.md) — en
-212. [What I learned growing up poor](./transcripts/X8LuTA180jQ.md) — en
-213. [The Event That Brought the Wholesale Community Together](./transcripts/WfsvqjjySbM.md) — en
-214. [The MUST WATCH Real Estate Competition Closer Olympics](./transcripts/JkTtkHlwDRI.md) — en
-215. [We Reserve the Right to Change Our Minds](./transcripts/nyJinMYYtjk.md) — en
-216. [The TRUTH About Debt Collections](./transcripts/sr6vw6aALpo.md) — en
-217. [Why Real Estate Agents come off as disingenuous](./transcripts/BNy0c1hMiJE.md) — en
-218. [From Broke Realtor to Flipping 83 Houses in 2022](./transcripts/ZzlGlGYP0Gs.md) — en
-219. [Chris Burrow's Untold Rags to Riches Story](./transcripts/yHvV2bNCTkk.md) — en
-220. [How to Make Your CASE: Should Steve Build a Realtor Team?](./transcripts/gzr2nnkQZ3Y.md) — en
-221. [Raising $30 Million Dollars is easier than I thought](./transcripts/RT9VVDilEYU.md) — en
-222. [How to Wholesale Self Storages](./transcripts/GZl-jVeRmQ8.md) — en
-223. [The REAL reason your marketing is not working](./transcripts/HU-rEoGf2yU.md) — en
-224. [Airbnb hack](./transcripts/1jdninlJrWg.md) — en
-225. [What people get wrong about Facebook Ads and Facebook Marketing](./transcripts/m88D-pFkn74.md) — en
-226. [Best Digital Marketing for Realtors and Wholesalers](./transcripts/3G1k3lj_tss.md) — en
-227. [The App Everyone in Real Estate Needs](./transcripts/LTzVVe3LBkk.md) — en
-228. [How to Raise $30MM in Private Money](./transcripts/NGKSeYb903w.md) — en
-229. [Meet Alex Quezada The Self-Storage King](./transcripts/-TJeC0fyKsw.md) — en
-230. [How to Use Solvable Problem to Raise More Capital for Your Business](./transcripts/3fT2joY7m0k.md) — en
-231. [REAL DEALS  Episode 3: Nightmare On Elm Street](./transcripts/9_kjvq0aRjQ.md) — en
-232. [What they don't tell you about Driving for Dollars](./transcripts/oeGPrpm5j2A.md) — en
-233. [Best Place To Meet Millionaires](./transcripts/XlRmPZKgkXc.md) — en
-234. [Is college really a SCAM?](./transcripts/GLRC5-YH69g.md) — en
-235. [How Bryan Acquired $5MM in Real Estate as a Side Hustle](./transcripts/PVC7cOz71uA.md) — en
-236. [Meet Bryan Driscoll The Marketing Genius](./transcripts/BQk4QI95wrU.md) — en
-237. [How Elon Musk Rigs the Game and you can too](./transcripts/O_gutBZ6xyg.md) — en
-238. [The Basics of Finding Land Deals](./transcripts/-4xCY1QeFqk.md) — en
-239. [You Need This Creative Strategy In 2023](./transcripts/htWcjntLnKQ.md) — en
-240. [How to find success](./transcripts/sQfdb30M73A.md) — en
-241. [From $7k to $1.6 Million In Rentals](./transcripts/Ez-iYzNVK0w.md) — en
-242. [Meet David Lecko The Wholesaler Speed Racer](./transcripts/oifSS52lLrY.md) — en
-243. [Here's why people struggle to get into Real Estate](./transcripts/pnekvo3MvJY.md) — en
-244. [What They Don't Tell You About TV](./transcripts/oUWSUZliBIY.md) — en
-245. [The KEY to scaling your business is SIMPLER than you think](./transcripts/TXB4Bwnc5Hg.md) — en
-246. [Introducing our Sales Community](./transcripts/br2arT-rqIc.md) — en
-247. [The Reason I'm No Longer Homeless](./transcripts/gK4nH5xi38Y.md) — en
-248. [After this I KNEW Land was the Best Strategy](./transcripts/Ge2IPliWDfE.md) — en
-249. [How to Make $70,000 per Month in Passive Income](./transcripts/hOjsUnBFRsg.md) — en
-250. [Meet Jack Bosch The Land Guy](./transcripts/kcWPjJJPTP0.md) — en
-251. [How to Start Flipping with No Money](./transcripts/LePu6AZnauM.md) — en
-252. [How I Became Homeless](./transcripts/uq6RHcyEwyg.md) — en
-253. [The Best Way to Use your Credit Cards](./transcripts/9gMkqzK1YC8.md) — en
-254. [You NEED This Creative Strategy In 2023](./transcripts/_LOgBW2NnZI.md) — en
-255. [Meet Eddie Speed the Creative Finance Cowboy](./transcripts/XLIJaxtPbq8.md) — en
-256. [Why My First Business Failed](./transcripts/gyYarQOCd80.md) — en
-257. [How This ONE Event Changed My Business](./transcripts/MegbdJtg-gk.md) — en
-258. [How I Raised Over $100 Million Dollars](./transcripts/NgEV9_fsZpw.md) — en
-259. [How Jamil Damji Went from Nationwide Wholesaling to TV Show on A&E and Top 5 Shows on Bigger Pockets](./transcripts/UdbqBXRXOlk.md) — en
-260. [Meet Jamil Damji The Wholesale Genie](./transcripts/cdWixooxvrM.md) — en
-261. [How To Go Viral On Real Estate TikTok](./transcripts/J1lWHn1gc8I.md) — en
-262. [You NEED Focus on A.I.](./transcripts/v3jmDT-xPCQ.md) — en
-263. [A.I. for Real Estate: Maximizing Success](./transcripts/u8FkrPlHxG0.md) — en
-264. [From Homeless to 7 Figure Flipping Working 4 Hours a Day](./transcripts/rDq2e4R13rI.md) — en
-265. [Meet Ray Zhang From Homeless to 7 Figures Entrepreneur](./transcripts/s9hmO7g3iWI.md) — en
-266. [The Power of Dataflik: Why Every Wholesaler Needs It](./transcripts/CoMJo1OwiI8.md) — en
-267. [Building an A.I. Real Estate Company](./transcripts/hEDxkCyp2WY.md) — en
-268. [Creating a Winning Work Culture: Tips and Strategies](./transcripts/1um55wAbKYI.md) — en
-269. [How An Immigrant With Limited English Now Owns 175 Doors](./transcripts/7sNQs4enpBE.md) — en
-270. [Meet Pablo Chinchilla Immigrant Turned Real Estate Mogul](./transcripts/6w6plUXrFgk.md) — en
-271. [My Favorite Lead Source for Closing Real Estate Deals](./transcripts/bdzw2qlEHvY.md) — en
-272. [How I Got Scammed and How You Can Protect Yourself](./transcripts/RiGjFKAnBvY.md) — en
-273. [Biggest Mistake in Real Estate Investing](./transcripts/YosH0UcxBAA.md) — en
-274. [How our Top Rep has Acquired 55 Contracts Year to Date](./transcripts/DA3ZUlZul3E.md) — en
-275. [Meet the Smiths: Father and Son Duo](./transcripts/rId39-DAt-U.md) — en
-276. [The Greatest Wholesaling Techniques to Boost Your Business](./transcripts/V8alvGC2bCk.md) — en
-277. [How We Balance Marriage and Business](./transcripts/0X9g-V2iqvE.md) — en
-278. [How To Invest With NFL Players](./transcripts/K42ov12oCTk.md) — en
-279. [How to Use AI to Outsmart Your Competition and Find Your Next Motivated Seller](./transcripts/fYxGCYYrBhw.md) — en
-280. [Meet Ty Garrett and Rami Eid Best Friends Turned AI Masterminds](./transcripts/qMfSCls2fRU.md) — en
-281. [REAL DEALS Episode 2 Part 2: It Sold TOO Fast](./transcripts/LF_CrTFukC0.md) — en
-282. [How he did Real Estate in College](./transcripts/4nF4BQGeg_s.md) — en
-283. [REAL DEALS Episode 2 Pt.1 : You Don't Want This House](./transcripts/7nkGol7FtHs.md) — en
-284. [This is What Wholesalers and Realtors Get Wrong About Real Estate](./transcripts/kuuAUe8dNMw.md) — en
+162. [The Process Is The Shortcut](./transcripts/j4vI19jfP6Y.md) — Transcript unavailable
+163. [How I Made Millions of Dollars By Discovering this Group](./transcripts/S7rDDlj5jR8.md) — en
+164. [There was Less Than 1% This Deal was going to Close and then this HAPPENED](./transcripts/wTTMeEAtIPk.md) — en
+165. [How to Sell Deals Faster & for More Money using AI Inside Investorlift (Wholesaling)](./transcripts/SUdFmchiZTY.md) — en
+166. [How Sean Terry Built his EMPIRE](./transcripts/ow0P3odBnA0.md) — en
+167. [My Checklist Before making a Million Dollar Move](./transcripts/yBLGuNGIS7s.md) — en
+168. [Real? Phony or Guru?](./transcripts/lppCSzWgTjs.md) — en
+169. [My Sober Living Homes (For Recovering Alcoholics) are Nicer then 5 Star Hotels](./transcripts/jDafv3ksKro.md) — en
+170. [Steve's Birthday Party Changed my Life](./transcripts/d7GWic5mvZE.md) — en
+171. [How Leon G. Barnes is Buys 30+ Properties a Year AS A SIDE HUSTLE!!](./transcripts/DAtU1NxDDO0.md) — en
+172. [The Side Effects of Hardcore Drugs in Early Life (It's not good)](./transcripts/00Vlw9oZlno.md) — en
+173. [In the Future Wholesale Will...](./transcripts/okCUOkZeNmA.md) — en
+174. [How Jason Lewis is Wholesaling 6 Figures a Week](./transcripts/sRJb0LrlrZs.md) — en
+175. [I was Almost out of Money in 2008](./transcripts/knjd0xQjH-s.md) — en
+176. [I Almost Quit Wholesaling After THIS](./transcripts/AsJSsfyeKwk.md) — en
+177. [From Homeless Drug Addict to Owning Multiple 8 Figure Companies](./transcripts/hCPNRozCOvM.md) — en
+178. [From homeless drug addict to a millionaire #mindset](./transcripts/00u7_SKgUG0.md) — en
+179. [Why Texting is the Best Way to Close Deals](./transcripts/LHeIlhIiuQ4.md) — en
+180. [Do Cellphone Carriers Actually Care About Cold Text Marketing?](./transcripts/c8SVMQ4y0WM.md) — en
+181. [Sean Terry... Quitting After 20 Years?](./transcripts/xCN2gcAvEFo.md) — en
+182. [Why is Everyone Freaking Out About Airbnbs?](./transcripts/G7uXx_qno8g.md) — en
+183. [How I Help Athletes 3X Their Sports Salary](./transcripts/v35809tHAM4.md) — en
+184. [How to Crush Text Marketing and Not Get Shut Down in 2023](./transcripts/emyapxf6hkg.md) — en
+185. [What's the Real Estate Market Doing Right Now](./transcripts/OMX-4FVYy8U.md) — en
+186. [This is the Real COST of Doing Wholesale Deals](./transcripts/RxWp1oqSTfE.md) — en
+187. [Is the Recession Really Over?](./transcripts/Gympo85EqCI.md) — en
+188. [Real Estate vs Stock Market, Which Makes the Most Millionaires?](./transcripts/H0ilk1f1dOo.md) — en
+189. [The 3 Biggest Mistakes Ryan Zolin Learned from Last Year](./transcripts/L2qdxSA3FRk.md) — en
+190. [Meet Ryan Zolin: The Man Connecting Wholesalers and Realtors](./transcripts/TCZvosgnk34.md) — en
+191. [What the Wholesaling Courses Don't Teach You in Your First Appointment](./transcripts/EoTUOSyIOWs.md) — en
+192. [What to Look for in a Real Estate Course](./transcripts/6HqQJYJntf8.md) — en
+193. [How to Protect your Assets Against the Upcoming Recession](./transcripts/aGQWpJqyUsg.md) — en
+194. [Meet Chris Miles, The Man who Makes your Money Ripple](./transcripts/K7zjg-c0YHI.md) — en
+195. [Here's What to Say When Someone Says "I need to talk to my wife"](./transcripts/3Z_yXe2K46k.md) — en
+196. [Here's What I Tell People When they say "I'm not interested in selling."](./transcripts/AujjHUeK3GA.md) — en
+197. [How I Bought $7MM In Real Estate with $10,000](./transcripts/eFKuvAX1wbA.md) — en
+198. [Meet David Olds the KING of Getting Deals DONE](./transcripts/ujtS5s6sbbQ.md) — en
+199. [How to Overcome Price Objections in Wholesale Real Estate](./transcripts/aFke-E9QpEo.md) — en
+200. [3 Ways To Increase Your Relationship Capital](./transcripts/NncmJ-0PuWc.md) — en
+201. [Rescuing my Dead Lead was Easier than I Thought](./transcripts/P4tvh-0UXXk.md) — en
+202. [Enjoy your family now](./transcripts/xBxgpSZfpOk.md) — en
+203. [How to Overcome the Top Real Estate Objections](./transcripts/aGeM4D8wISo.md) — en
+204. [Use this Strategy to do BIGGER Deals Instead of MORE Deals](./transcripts/sM380uoPbhs.md) — en
+205. [Exclusive! BTS of Me Attending a Wholesale Appointment](./transcripts/NZipz7skl9k.md) — en
+206. [You Don't Need A Lead Manager](./transcripts/R_vBqZq0x58.md) — en
+207. [How to Stop Hiring Bad Cold Callers](./transcripts/fLkdljh_x-E.md) — en
+208. [Meet Scott Morse the Man with the Best Cold Callers](./transcripts/BIq-66mDnss.md) — en
+209. [The #1 Framework you Need to Go Full Time in Real Estate](./transcripts/nXe1IfiVP5I.md) — en
+210. [What People Get Wrong About Setting Goals (Unrealistic)](./transcripts/zR9jylKuKvo.md) — en
+211. [The Most Impactful Change I've Ever Made](./transcripts/nnSyMZc-kB4.md) — en
+212. [How to Transform your Life and Find Good People to Hire](./transcripts/ppFpfwGzHhY.md) — en
+213. [What I learned growing up poor](./transcripts/X8LuTA180jQ.md) — en
+214. [The Event That Brought the Wholesale Community Together](./transcripts/WfsvqjjySbM.md) — en
+215. [The MUST WATCH Real Estate Competition Closer Olympics](./transcripts/JkTtkHlwDRI.md) — en
+216. [We Reserve the Right to Change Our Minds](./transcripts/nyJinMYYtjk.md) — en
+217. [The TRUTH About Debt Collections](./transcripts/sr6vw6aALpo.md) — en
+218. [Why Real Estate Agents come off as disingenuous](./transcripts/BNy0c1hMiJE.md) — en
+219. [From Broke Realtor to Flipping 83 Houses in 2022](./transcripts/ZzlGlGYP0Gs.md) — en
+220. [Chris Burrow's Untold Rags to Riches Story](./transcripts/yHvV2bNCTkk.md) — en
+221. [How to Make Your CASE: Should Steve Build a Realtor Team?](./transcripts/gzr2nnkQZ3Y.md) — en
+222. [Raising $30 Million Dollars is easier than I thought](./transcripts/RT9VVDilEYU.md) — en
+223. [How to Wholesale Self Storages](./transcripts/GZl-jVeRmQ8.md) — en
+224. [The REAL reason your marketing is not working](./transcripts/HU-rEoGf2yU.md) — en
+225. [Airbnb hack](./transcripts/1jdninlJrWg.md) — en
+226. [What people get wrong about Facebook Ads and Facebook Marketing](./transcripts/m88D-pFkn74.md) — en
+227. [Best Digital Marketing for Realtors and Wholesalers](./transcripts/3G1k3lj_tss.md) — en
+228. [The App Everyone in Real Estate Needs](./transcripts/LTzVVe3LBkk.md) — en
+229. [How to Raise $30MM in Private Money](./transcripts/NGKSeYb903w.md) — en
+230. [Meet Alex Quezada The Self-Storage King](./transcripts/-TJeC0fyKsw.md) — en
+231. [How to Use Solvable Problem to Raise More Capital for Your Business](./transcripts/3fT2joY7m0k.md) — en
+232. [REAL DEALS  Episode 3: Nightmare On Elm Street](./transcripts/9_kjvq0aRjQ.md) — en
+233. [What they don't tell you about Driving for Dollars](./transcripts/oeGPrpm5j2A.md) — en
+234. [Best Place To Meet Millionaires](./transcripts/XlRmPZKgkXc.md) — en
+235. [Is college really a SCAM?](./transcripts/GLRC5-YH69g.md) — en
+236. [How Bryan Acquired $5MM in Real Estate as a Side Hustle](./transcripts/PVC7cOz71uA.md) — en
+237. [Meet Bryan Driscoll The Marketing Genius](./transcripts/BQk4QI95wrU.md) — en
+238. [How Elon Musk Rigs the Game and you can too](./transcripts/O_gutBZ6xyg.md) — en
+239. [The Basics of Finding Land Deals](./transcripts/-4xCY1QeFqk.md) — en
+240. [You Need This Creative Strategy In 2023](./transcripts/htWcjntLnKQ.md) — en
+241. [How to find success](./transcripts/sQfdb30M73A.md) — en
+242. [From $7k to $1.6 Million In Rentals](./transcripts/Ez-iYzNVK0w.md) — en
+243. [Meet David Lecko The Wholesaler Speed Racer](./transcripts/oifSS52lLrY.md) — en
+244. [Here's why people struggle to get into Real Estate](./transcripts/pnekvo3MvJY.md) — en
+245. [What They Don't Tell You About TV](./transcripts/oUWSUZliBIY.md) — en
+246. [The KEY to scaling your business is SIMPLER than you think](./transcripts/TXB4Bwnc5Hg.md) — en
+247. [Introducing our Sales Community](./transcripts/br2arT-rqIc.md) — en
+248. [The Reason I'm No Longer Homeless](./transcripts/gK4nH5xi38Y.md) — en
+249. [After this I KNEW Land was the Best Strategy](./transcripts/Ge2IPliWDfE.md) — en
+250. [How to Make $70,000 per Month in Passive Income](./transcripts/hOjsUnBFRsg.md) — en
+251. [Meet Jack Bosch The Land Guy](./transcripts/kcWPjJJPTP0.md) — en
+252. [How to Start Flipping with No Money](./transcripts/LePu6AZnauM.md) — en
+253. [How I Became Homeless](./transcripts/uq6RHcyEwyg.md) — en
+254. [The Best Way to Use your Credit Cards](./transcripts/9gMkqzK1YC8.md) — en
+255. [You NEED This Creative Strategy In 2023](./transcripts/_LOgBW2NnZI.md) — en
+256. [Meet Eddie Speed the Creative Finance Cowboy](./transcripts/XLIJaxtPbq8.md) — en
+257. [Why My First Business Failed](./transcripts/gyYarQOCd80.md) — en
+258. [How This ONE Event Changed My Business](./transcripts/MegbdJtg-gk.md) — en
+259. [How I Raised Over $100 Million Dollars](./transcripts/NgEV9_fsZpw.md) — en
+260. [How Jamil Damji Went from Nationwide Wholesaling to TV Show on A&E and Top 5 Shows on Bigger Pockets](./transcripts/UdbqBXRXOlk.md) — en
+261. [Meet Jamil Damji The Wholesale Genie](./transcripts/cdWixooxvrM.md) — en
+262. [How To Go Viral On Real Estate TikTok](./transcripts/J1lWHn1gc8I.md) — en
+263. [You NEED Focus on A.I.](./transcripts/v3jmDT-xPCQ.md) — en
+264. [A.I. for Real Estate: Maximizing Success](./transcripts/u8FkrPlHxG0.md) — en
+265. [From Homeless to 7 Figure Flipping Working 4 Hours a Day](./transcripts/rDq2e4R13rI.md) — en
+266. [Meet Ray Zhang From Homeless to 7 Figures Entrepreneur](./transcripts/s9hmO7g3iWI.md) — en
+267. [The Power of Dataflik: Why Every Wholesaler Needs It](./transcripts/CoMJo1OwiI8.md) — en
+268. [Building an A.I. Real Estate Company](./transcripts/hEDxkCyp2WY.md) — en
+269. [Creating a Winning Work Culture: Tips and Strategies](./transcripts/1um55wAbKYI.md) — en
+270. [How An Immigrant With Limited English Now Owns 175 Doors](./transcripts/7sNQs4enpBE.md) — en
+271. [Meet Pablo Chinchilla Immigrant Turned Real Estate Mogul](./transcripts/6w6plUXrFgk.md) — en
+272. [My Favorite Lead Source for Closing Real Estate Deals](./transcripts/bdzw2qlEHvY.md) — en
+273. [How I Got Scammed and How You Can Protect Yourself](./transcripts/RiGjFKAnBvY.md) — en
+274. [Biggest Mistake in Real Estate Investing](./transcripts/YosH0UcxBAA.md) — en
+275. [How our Top Rep has Acquired 55 Contracts Year to Date](./transcripts/DA3ZUlZul3E.md) — en
+276. [Meet the Smiths: Father and Son Duo](./transcripts/rId39-DAt-U.md) — en
+277. [The Greatest Wholesaling Techniques to Boost Your Business](./transcripts/V8alvGC2bCk.md) — en
+278. [How We Balance Marriage and Business](./transcripts/0X9g-V2iqvE.md) — en
+279. [How To Invest With NFL Players](./transcripts/K42ov12oCTk.md) — en
+280. [How to Use AI to Outsmart Your Competition and Find Your Next Motivated Seller](./transcripts/fYxGCYYrBhw.md) — en
+281. [Meet Ty Garrett and Rami Eid Best Friends Turned AI Masterminds](./transcripts/qMfSCls2fRU.md) — en
+282. [REAL DEALS Episode 2 Part 2: It Sold TOO Fast](./transcripts/LF_CrTFukC0.md) — en
+283. [How he did Real Estate in College](./transcripts/4nF4BQGeg_s.md) — en
+284. [REAL DEALS Episode 2 Pt.1 : You Don't Want This House](./transcripts/7nkGol7FtHs.md) — en
+285. [This is What Wholesalers and Realtors Get Wrong About Real Estate](./transcripts/kuuAUe8dNMw.md) — en
+286. [This is Why Real Estate is Better Than the Stock Market](./transcripts/Ia4uGFyt4Y4.md) — en
+287. [The Truth About Working at Merrill Lynch](./transcripts/RKRBcL_NZM4.md) — en
+288. [The Ultimate Business Hack: THIS Changed Everything](./transcripts/Js3zJnj0kAM.md) — en
