@@ -1,15 +1,15 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-19T15:31:52.871Z
+> Automatically updated: 2026-12-20T15:45:26.528Z
 
-303 transcripts are available across 304 long-form videos. Each transcript is stored in its own readable Markdown file.
+307 transcripts are available across 307 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
 ## Videos
 
-1. [Send This One Text to Fund Real Estate Deals](./transcripts/xsOzp6zUqpk.md) — Transcript unavailable
+1. [Send This One Text to Fund Real Estate Deals](./transcripts/xsOzp6zUqpk.md) — en
 2. [How to Teach Your Kids to Build Wealth](./transcripts/MpJMGd4dfLc.md) — en
 3. [How to Turn $0 Into $1,700 a Month](./transcripts/F1XpPyJWURA.md) — en
 4. [I Get Excited When the Fed Raises Rates. Here's Why](./transcripts/HLFw-yk2LIg.md) — en
@@ -313,3 +313,6 @@ The archive checks for new uploads once every 24 hours.
 302. [I Lost Everything at 35… It Was the BEST Thing That Ever Happened](./transcripts/rbolM8Wss50.md) — en
 303. [Fix and Flips Are Dead.. or Are They?](./transcripts/9fs_-TPIUWw.md) — en
 304. [How SUB THREE Unlocks Deals That Subto & Seller Finance Can’t](./transcripts/x3quZNl9zuU.md) — en
+305. [Pace Morby’s BIGGEST Agent Call MISTAKE – Don’t Repeat This!](./transcripts/5ATJjbQpmaQ.md) — en
+306. [Investors Overlook These Deals… But They’re Cash Flow Machines](./transcripts/iAopnL75yNI.md) — en
+307. [My Secret to Turning Bad Real Estate Deals Into BIG Money](./transcripts/fL20oZhDfmc.md) — en
