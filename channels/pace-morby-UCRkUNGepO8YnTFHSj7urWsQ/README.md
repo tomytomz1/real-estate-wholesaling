@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-20T15:45:26.528Z
+> Automatically updated: 2026-12-21T19:55:54.984Z
 
-307 transcripts are available across 307 long-form videos. Each transcript is stored in its own readable Markdown file.
+311 transcripts are available across 311 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -316,3 +316,7 @@ The archive checks for new uploads once every 24 hours.
 305. [Pace Morby’s BIGGEST Agent Call MISTAKE – Don’t Repeat This!](./transcripts/5ATJjbQpmaQ.md) — en
 306. [Investors Overlook These Deals… But They’re Cash Flow Machines](./transcripts/iAopnL75yNI.md) — en
 307. [My Secret to Turning Bad Real Estate Deals Into BIG Money](./transcripts/fL20oZhDfmc.md) — en
+308. [The Step-by-Step Guide to Pre-Foreclosure Investing | Foreclosure Series](./transcripts/z3MF3x2fG2Y.md) — en
+309. [12 Years of Real Estate Knowledge in 20 Minutes](./transcripts/uwp1d6gR1iU.md) — en
+310. [Most Investors Would Have Given Up on This Call…](./transcripts/_76W0k72OuI.md) — en
+311. [Solopreneurs Fail, CEOs Scale - Here’s How](./transcripts/AafwRPE3_tE.md) — en
