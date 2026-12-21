@@ -69,12 +69,12 @@
       "channelUrl": "https://www.youtube.com/@loganfullmer",
       "filePath": "channels/logan-fullmer-UCbl7zJs1jt7_Qaq2Xb-o2zA/README.md",
       "dataPath": "channels/_data/UCbl7zJs1jt7_Qaq2Xb-o2zA.json",
-      "lastCheckedAt": "2026-12-20T15:44:34.336Z",
-      "lastUpdatedAt": "2026-12-14T01:59:26.784Z",
-      "nextCheckAt": "2026-12-21T15:44:34.336Z",
-      "lastError": "All 1 transcript lookups in this check failed (YouTube blocking, proxy trouble, or unreadable captions; the job log lists each video's reason). No transcripts were added.",
+      "lastCheckedAt": "2026-12-21T19:55:13.512Z",
+      "lastUpdatedAt": "2026-12-21T19:55:13.512Z",
+      "nextCheckAt": "2026-12-22T19:55:19.116Z",
+      "lastError": null,
       "discoveredVideoCount": 101,
-      "backlogVideoCount": 1
+      "backlogVideoCount": 0
     },
     {
       "channelId": "UCRkUNGepO8YnTFHSj7urWsQ",
