@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-20T15:43:15.794Z
+> Automatically updated: 2026-12-21T19:53:52.951Z
 
-291 transcripts are available across 291 long-form videos. Each transcript is stored in its own readable Markdown file.
+295 transcripts are available across 295 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -300,3 +300,7 @@ The archive checks for new uploads once every 24 hours.
 289. [I Sold My House To The UFC](./transcripts/klgUrK6RnjE.md) — en
 290. [Finding my Purpose | Collective Genius San Diego](./transcripts/Ka9NH0UxCRg.md) — en
 291. [How Short Term Rentals Made me RICH?](./transcripts/bfa59xJKgi4.md) — en
+292. [Why I Quit Teaching to Pursue Real Estate](./transcripts/VWqWA8TuZoY.md) — en
+293. [My Meetup with  Pace Morby and Jamil Damji](./transcripts/d5WeV0bVfSE.md) — en
+294. [Football Lessons That Real Estate Can't Teach](./transcripts/lSunXn5ryAY.md) — en
+295. [Most People in Real Estate Don't Want THIS | RED Podcast | Stratton Brown](./transcripts/Y9nMQ0iuRBI.md) — en
