@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-21T19:54:37.465Z
+> Automatically updated: 2026-12-22T17:37:54.338Z
 
-291 transcripts are available across 292 long-form videos. Each transcript is stored in its own readable Markdown file.
+295 transcripts are available across 296 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -301,3 +301,7 @@ The archive checks for new uploads once every 24 hours.
 290. [This is How To Unlock Millionaire Status In Real Estate](./transcripts/TJzEC7MoAHg.md) — en
 291. [NEW Proven Method To Analyze Wholesale Deals in 2025 (Detailed Training)](./transcripts/cMcbY-zj2Os.md) — en
 292. [You MUST Understand This Before You Ever Start Wholesaling Houses](./transcripts/XMQDb1Ecgtg.md) — en
+293. [How Much Does It Cost To Borrow Hard Money?](./transcripts/lpG4p1SjHdk.md) — en
+294. [WATCH ME Call & Close Sellers LIVE](./transcripts/SGqsONP8ofk.md) — en
+295. [Follow This Advice To Become Wealthy and Make 2025 Your Best Year Yet!](./transcripts/GC6poyoKiOs.md) — en
+296. [New Investors: 2025 Will Suck AGAIN For You...](./transcripts/ea6KbQcYg-s.md) — en
