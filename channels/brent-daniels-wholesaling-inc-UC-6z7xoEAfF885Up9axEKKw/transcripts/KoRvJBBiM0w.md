@@ -1,0 +1,16 @@
+# Perfect Cold Call Checklist for Real Estate Wholesalers
+
+> From [Brent Daniels - Wholesaling Inc](https://www.youtube.com/@BrentDanielsTTP)
+
+- **YouTube:** https://www.youtube.com/watch?v=KoRvJBBiM0w
+- **Video ID:** `KoRvJBBiM0w`
+- **Published:** 2022-06-23T18:45:00.000Z
+- **Duration:** 2m 37s
+- **Language:** en
+- **Caption source:** YouTube automatic (en-orig)
+- **Raw VTT SHA-256:** `513be7f346dec9703d1278a6906e6a0fcba41c7813c769f07fed25c8991688f2`
+- **Raw source:** retained privately (24816 bytes, 145 cues).
+
+## Transcript
+
+We're going to call this the perfect cold call. All right? There are seven parts to the perfect cold call. All right? First, we know that we have to pre-qualify, right? The condition, the timeline, the motivation, the price. We know that. We know that every conversation that we have with a property owner, those are the four things that we're trying to find out. So, we've got the first four, the condition, timeline, motivation, price. The next one is active listening. All right? These last three are not like what you're trying to get. This is more about the actual call itself. Active listening. Uh-huh. Sure. Okay. Yeah, that makes sense. Mhm. Uh-huh. Okay. Yep. All of that active listening is so critical. And I think that this is what really torpedoes a lot of progress when you hire somebody that's a $4, $5, $6 an hour person, is they really lack the active listening because they have a lot of experience on the phones, but most of that experience is centered around customer service or complaints or something like that, right? So, they're just taking information and trying to get information and get it over to you. These guys at Call Motivated Sellers are $22 to $25 an hour, but the return on investment is bananas. Number six is confirm and approve. Whatever they're saying, I don't care what they're throwing at you. I don't care if it's a crazy price. I don't care if they're telling you you're you're a scammer. I don't care if they're telling you, you know, all of these negative things. You confirm what they're saying. I completely understand what you're saying. And you approve it. And I and and and I would feel that way too, but let me tell you why we're different. It's bananas how strong. Do not cause friction in a conversation by uh uh arguing with them, right? Disapproving them, right? Don't do any of that. Just confirm and approve. And then the seventh one is when they ask you a question, you need to answer the question, then ask a question, right? Like, there's been sales tactics taught that when somebody asks you a question, you just hit them back with a question. Like, how did you get my number? How did you think I got your number? Right? It doesn't work. It causes a lot of friction. Be better than that. And what and literally take a screenshot of this and every call that you're on, make it a little list. Did I get the condition? Did I get the timeline? Did I get the motivation? Did I get the price? Was I actively listening? Did I confirm and approve? Did I answer a question and then answer the question and then ask a question? You do these seven things, you are going to be unbeatable. You will make an absolute fortune.

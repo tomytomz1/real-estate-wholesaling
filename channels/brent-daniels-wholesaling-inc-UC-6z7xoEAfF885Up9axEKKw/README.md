@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-22T17:35:45.582Z
+> Automatically updated: 2026-12-23T17:24:20.516Z
 
-300 transcripts are available across 300 long-form videos. Each transcript is stored in its own readable Markdown file.
+304 transcripts are available across 304 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -309,3 +309,7 @@ The archive checks for new uploads once every 24 hours.
 298. [Former Car Salesman Closes $78,000 Real Estate Wholesale Deal // Interview with Jerry Harris](./transcripts/Iij6jHOnN7I.md) — en
 299. [3 Real Estate Wholesale Deals Close in ONE DAY! 🤯 // Wholesaling Inc Interview w/ Nicco Fazio](./transcripts/P50rdcG12GE.md) — en
 300. [Minimum Wage Employee turned Real Estate Wholesaler  // Interview w/ Char Hiaring](./transcripts/NEFXpDzR-zI.md) — en
+301. [Perfect Cold Call Checklist for Real Estate Wholesalers](./transcripts/KoRvJBBiM0w.md) — en
+302. [Hieu Moved to the US at 16... Later Closed a $70,000+ Real Estate Wholesale Deal 😧](./transcripts/Z2ou0ehNp2M.md) — en
+303. [Take Profit FIRST in Your Real Estate Wholesaling Business](./transcripts/Ui1Ur4NIVWQ.md) — en
+304. [Real Estate Wholesale Team Closes 40+ Deals | Wholesaling Inc.](./transcripts/H9M2CdTfuUQ.md) — en
