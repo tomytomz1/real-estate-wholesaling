@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-23T17:25:16.522Z
+> Automatically updated: 2026-12-24T17:21:23.432Z
 
-299 transcripts are available across 300 long-form videos. Each transcript is stored in its own readable Markdown file.
+303 transcripts are available across 304 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -309,3 +309,7 @@ The archive checks for new uploads once every 24 hours.
 298. [Understanding The Takedown Method Buy Formula](./transcripts/ln0opN8Myzs.md) — en
 299. [It ONLY Takes 13 Deals to Make $1 Million in PROFIT Flipping Houses!](./transcripts/8hKQUkkftFo.md) — en
 300. [Understanding The Fix & Flip Buy Formula (it’s all about the math!)](./transcripts/zEQJ2WSNQZI.md) — en
+301. [Different Ways To Pay Agents For Finding You Deals | Masterclass w/ Jamil Damji](./transcripts/YMl3LCAd3QE.md) — en
+302. [How To ACTUALLY Flip Houses With NO MONEY](./transcripts/q1SDbj-NNaw.md) — en
+303. [How A Brand New Wholesaler Got Paid $10,000 For Finding Me A Deal!](./transcripts/hX891SNHlis.md) — en
+304. [Creating Massive Cash Flow With Real Estate Wraps (NOT Rentals) - Ft. Nick Disney](./transcripts/DAhcIhHIoI0.md) — en
