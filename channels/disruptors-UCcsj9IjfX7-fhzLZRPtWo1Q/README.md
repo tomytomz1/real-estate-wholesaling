@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-23T17:24:38.216Z
+> Automatically updated: 2026-12-24T17:20:55.498Z
 
-301 transcripts are available across 301 long-form videos. Each transcript is stored in its own readable Markdown file.
+305 transcripts are available across 305 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -310,3 +310,7 @@ The archive checks for new uploads once every 24 hours.
 299. [How To Get PPC Leads](./transcripts/TwXIHPVzx1g.md) — en
 300. [The Best Way to Handle Leads | Brandon Bateman | RED Podcast](./transcripts/gg9ktusGKXk.md) — en
 301. [The 2nd Biggest Fraud in the World | Brandon Bateman | RED Podcast](./transcripts/SknO2jy2kj4.md) — en
+302. [Buying 1500+ Houses & Doing Over A Billion Dollars In Real Estate](./transcripts/Bu_DHO28JMA.md) — en
+303. [Meet Tim Herriage Investor and Part- Time Chef](./transcripts/-gCkMhNvZTQ.md) — en
+304. [Meet Max and Kaitlin Vollmer College Students Turned Real Estate Investors](./transcripts/3u40U5Y_rwk.md) — en
+305. [This is HOW ChatGPT Will Change Real Estate | Brandon Bateman | RED Podcast](./transcripts/3E_wccYzb1k.md) — en
