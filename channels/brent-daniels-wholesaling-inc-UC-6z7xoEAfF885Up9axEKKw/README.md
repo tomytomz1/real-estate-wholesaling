@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-23T17:24:20.516Z
+> Automatically updated: 2026-12-24T17:20:37.918Z
 
-304 transcripts are available across 304 long-form videos. Each transcript is stored in its own readable Markdown file.
+308 transcripts are available across 308 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -313,3 +313,7 @@ The archive checks for new uploads once every 24 hours.
 302. [Hieu Moved to the US at 16... Later Closed a $70,000+ Real Estate Wholesale Deal 😧](./transcripts/Z2ou0ehNp2M.md) — en
 303. [Take Profit FIRST in Your Real Estate Wholesaling Business](./transcripts/Ui1Ur4NIVWQ.md) — en
 304. [Real Estate Wholesale Team Closes 40+ Deals | Wholesaling Inc.](./transcripts/H9M2CdTfuUQ.md) — en
+305. [Structuring a $2,000,000 Real Estate Wholesale Business](./transcripts/fonWuiI3YlM.md) — en
+306. [$77,000 Real Estate Wholesale Deal After Quitting 60 Hour/Week Job](./transcripts/ORqy4GmyRfU.md) — en
+307. [FedEx Driver Quits to Go Full Time in Real Estate Wholesaling](./transcripts/xWV0kK1A2DA.md) — en
+308. [5 People Every Real Estate Wholesale Entrepreneur Needs](./transcripts/QmZVOFDpw38.md) — en
