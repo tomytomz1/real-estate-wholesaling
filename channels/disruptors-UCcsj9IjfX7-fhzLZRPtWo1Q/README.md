@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-24T17:20:55.498Z
+> Automatically updated: 2026-12-25T17:16:23.586Z
 
-305 transcripts are available across 305 long-form videos. Each transcript is stored in its own readable Markdown file.
+309 transcripts are available across 309 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -314,3 +314,7 @@ The archive checks for new uploads once every 24 hours.
 303. [Meet Tim Herriage Investor and Part- Time Chef](./transcripts/-gCkMhNvZTQ.md) — en
 304. [Meet Max and Kaitlin Vollmer College Students Turned Real Estate Investors](./transcripts/3u40U5Y_rwk.md) — en
 305. [This is HOW ChatGPT Will Change Real Estate | Brandon Bateman | RED Podcast](./transcripts/3E_wccYzb1k.md) — en
+306. [The Day My Life Changed](./transcripts/bECJv9WRJCA.md) — en
+307. [From Real Estate Success to Board Membership: Meet Marck DeLautour](./transcripts/joTTlIHx7N0.md) — en
+308. [What to Invest In During a Recession | Preston Brown | RED Podcast](./transcripts/WJG8a3hNQeE.md) — en
+309. [7 Stages of Business Growth](./transcripts/ROJU2YA31Pw.md) — en
