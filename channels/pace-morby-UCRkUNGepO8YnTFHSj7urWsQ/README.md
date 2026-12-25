@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-24T17:21:47.707Z
+> Automatically updated: 2026-12-25T17:17:29.977Z
 
-323 transcripts are available across 323 long-form videos. Each transcript is stored in its own readable Markdown file.
+327 transcripts are available across 327 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -332,3 +332,7 @@ The archive checks for new uploads once every 24 hours.
 321. [California Wildfires Are Reshaping LA's Real Estate Market FOREVER!](./transcripts/f58xiaJU34g.md) — en
 322. [The $3.8M Question That SAVED this Home Buyer | LIVE Seller Call](./transcripts/-4lr6XgqZzw.md) — en
 323. [The Ultimate Debate: Should You Buy Real Estate or Businesses in 2025?](./transcripts/piWOd7Bbr6k.md) — en
+324. [The Truth About Co-Living: Myths vs. Reality](./transcripts/46WCLInbkno.md) — en
+325. [Tom Bilyeu’s No-BS Guide to Winning Big in Business](./transcripts/f_ljgxKLwdw.md) — en
+326. [From Solopreneur to $10M Business: Cody Barton's Growth Blueprint](./transcripts/XBKNp1AgXk4.md) — en
+327. [Unstoppable Vision: How Ken McElroy Plans to Scale and Win in Real Estate](./transcripts/ddP1tw5WC6s.md) — en
