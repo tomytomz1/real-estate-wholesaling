@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-24T17:21:23.432Z
+> Automatically updated: 2026-12-25T17:16:53.884Z
 
-303 transcripts are available across 304 long-form videos. Each transcript is stored in its own readable Markdown file.
+307 transcripts are available across 308 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -313,3 +313,7 @@ The archive checks for new uploads once every 24 hours.
 302. [How To ACTUALLY Flip Houses With NO MONEY](./transcripts/q1SDbj-NNaw.md) — en
 303. [How A Brand New Wholesaler Got Paid $10,000 For Finding Me A Deal!](./transcripts/hX891SNHlis.md) — en
 304. [Creating Massive Cash Flow With Real Estate Wraps (NOT Rentals) - Ft. Nick Disney](./transcripts/DAhcIhHIoI0.md) — en
+305. [How To Become A World Cass Real Estate Investor w/ Zachary Kepes](./transcripts/b13jlDTNRdM.md) — en
+306. [How To Create An Army Of Agents Bringing You Deals! | Masterclass w/ Jamil Damji](./transcripts/3zJWrpB8sx0.md) — en
+307. [Money Is Meaningless WITHOUT A Passionate Marriage](./transcripts/Ieu6TGzLaH4.md) — en
+308. [How To Find Cash Buyers For Any Deal In Under 10 Minutes!](./transcripts/gqU_OykhvoI.md) — en
