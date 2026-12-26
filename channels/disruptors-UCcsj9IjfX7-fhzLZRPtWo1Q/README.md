@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-25T17:16:23.586Z
+> Automatically updated: 2026-12-26T16:28:38.402Z
 
-309 transcripts are available across 309 long-form videos. Each transcript is stored in its own readable Markdown file.
+313 transcripts are available across 313 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -318,3 +318,7 @@ The archive checks for new uploads once every 24 hours.
 307. [From Real Estate Success to Board Membership: Meet Marck DeLautour](./transcripts/joTTlIHx7N0.md) — en
 308. [What to Invest In During a Recession | Preston Brown | RED Podcast](./transcripts/WJG8a3hNQeE.md) — en
 309. [7 Stages of Business Growth](./transcripts/ROJU2YA31Pw.md) — en
+310. [Why Entrepreneurs Never Get Their Money Back](./transcripts/x27r83SU6Nc.md) — en
+311. [Meet William Denis Who's Flipped Over $75MM Worth of Real Estate](./transcripts/9ylvoKQuGNM.md) — en
+312. [The REASON You Are Failing As A Entrepreneur](./transcripts/-LB7rEwxZGA.md) — en
+313. [How To Be A Leader In 2023](./transcripts/xQ2EPdIAs28.md) — en
