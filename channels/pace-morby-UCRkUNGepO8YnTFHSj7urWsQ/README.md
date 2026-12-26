@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-25T17:17:29.977Z
+> Automatically updated: 2026-12-26T16:29:25.872Z
 
-327 transcripts are available across 327 long-form videos. Each transcript is stored in its own readable Markdown file.
+331 transcripts are available across 331 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -336,3 +336,7 @@ The archive checks for new uploads once every 24 hours.
 325. [Tom Bilyeu’s No-BS Guide to Winning Big in Business](./transcripts/f_ljgxKLwdw.md) — en
 326. [From Solopreneur to $10M Business: Cody Barton's Growth Blueprint](./transcripts/XBKNp1AgXk4.md) — en
 327. [Unstoppable Vision: How Ken McElroy Plans to Scale and Win in Real Estate](./transcripts/ddP1tw5WC6s.md) — en
+328. [Dan Martell’s Framework to Take Back Your Time and Scale Smarter in 2025](./transcripts/5xvrnjGSo2s.md) — en
+329. [$0 Down, 0% Interest – Full Seller Finance Breakdown and Property Tour](./transcripts/NRUB5_WAs4o.md) — en
+330. [Jim Kwik:“The Ultimate Competitive Advantage Is Your Ability to Unlearn”](./transcripts/bTZJtv_H4rA.md) — en
+331. [Why Most Private Money Lenders Lose Money - and How to Avoid It!](./transcripts/e4uAWiNlypc.md) — en
