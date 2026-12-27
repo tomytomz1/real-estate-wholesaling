@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-26T16:28:17.910Z
+> Automatically updated: 2026-12-27T16:59:33.039Z
 
-315 transcripts are available across 315 long-form videos. Each transcript is stored in its own readable Markdown file.
+319 transcripts are available across 319 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -324,3 +324,7 @@ The archive checks for new uploads once every 24 hours.
 313. [Meet Former Receptionist Doing Multiple 6-Figures with Real Estate Wholesaling (Tasha DeRegis)](./transcripts/SMIWi090Qd4.md) — en
 314. [Do Interest Rates Affect Real Estate Wholesalers?](./transcripts/f62NLdeMQWc.md) — en
 315. [MASSIVE $108,000 Real Estate Wholesale Deal (w/Trystan Trenberth & Christian Riva Mae)](./transcripts/6FmyxJhOuuA.md) — en
+316. [Is Owning Real Estate Wholesale or Businesses Better for Passive Income?](./transcripts/Hbfii0BBwKo.md) — en
+317. [18 Ways You Can Make Money in Real Estate Wholesaler](./transcripts/8ZKkqAwxKy8.md) — en
+318. [10 Beliefs of Successful Real Estate Wholesalers](./transcripts/j8RW-Hw2nWQ.md) — en
+319. [LIVE Call w/ Motivated Seller - Creative Offer w/ Steven Morales | Wholesale Real Estate](./transcripts/NtOjOMxBWEQ.md) — en
