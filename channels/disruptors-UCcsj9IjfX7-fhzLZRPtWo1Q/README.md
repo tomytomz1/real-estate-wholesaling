@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-26T16:28:38.402Z
+> Automatically updated: 2026-12-27T17:00:27.895Z
 
-313 transcripts are available across 313 long-form videos. Each transcript is stored in its own readable Markdown file.
+317 transcripts are available across 317 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -322,3 +322,7 @@ The archive checks for new uploads once every 24 hours.
 311. [Meet William Denis Who's Flipped Over $75MM Worth of Real Estate](./transcripts/9ylvoKQuGNM.md) — en
 312. [The REASON You Are Failing As A Entrepreneur](./transcripts/-LB7rEwxZGA.md) — en
 313. [How To Be A Leader In 2023](./transcripts/xQ2EPdIAs28.md) — en
+314. [These Cities Have the Best Wholesale Deals Right Now!](./transcripts/IrHPNH5KBuo.md) — en
+315. [The 3 Big Things to Fix Your Sales Team Headaches for Good](./transcripts/9OS-Y0KdLV8.md) — en
+316. [From P.E Teacher to Real Estate Rental Expert](./transcripts/jgkezh_e1EM.md) — en
+317. [How To DOMINATE The Real Estate Market](./transcripts/zLozfi17ftc.md) — en
