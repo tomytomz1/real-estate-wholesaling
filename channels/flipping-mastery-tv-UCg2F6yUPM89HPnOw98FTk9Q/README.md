@@ -1,9 +1,9 @@
 # Flipping Mastery TV — Transcript Archive
 
 > Channel: https://www.youtube.com/@FlippingMastery
-> Automatically updated: 2026-12-26T16:29:02.525Z
+> Automatically updated: 2026-12-27T17:00:53.216Z
 
-310 transcripts are available across 312 long-form videos. Each transcript is stored in its own readable Markdown file.
+314 transcripts are available across 316 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -321,3 +321,7 @@ The archive checks for new uploads once every 24 hours.
 310. [EXACTLY How Hieu Earns A Million A Year Wholesaling With Agents!](./transcripts/SS6L4zwYdMo.md) — Transcript unavailable
 311. [South Carolina REC Interprets The Law - NO MORE WHOLESALING!](./transcripts/NHN3UgQi4uI.md) — en
 312. [Wholesalers, STOP Selling Yourself To Agents! | Masterclass Ft. @Jamil Damji](./transcripts/vj4OBkrGsMA.md) — en
+313. [It Took Tylil 4 Years To Get His First Deal…Now He’s Killing It!](./transcripts/rQl7ewkQyG8.md) — en
+314. [How To Wholesale "Tired Landlord” Properties \[LIVE Call Breakdown\]](./transcripts/4QqNkaIaV6c.md) — en
+315. [The PERFECT Script For Cold Calling Agents in 2025 \[NEW & IMPROVED\]](./transcripts/kEkQayKkxAM.md) — en
+316. [Real Estate Would Fail WITHOUT Wholesalers! Why The Top Producers Make Millions - Ft. @JamilDamji](./transcripts/K_1t358GiUA.md) — en
