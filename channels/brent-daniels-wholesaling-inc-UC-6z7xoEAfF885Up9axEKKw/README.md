@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-27T16:59:33.039Z
+> Automatically updated: 2026-12-28T20:51:40.438Z
 
-319 transcripts are available across 319 long-form videos. Each transcript is stored in its own readable Markdown file.
+323 transcripts are available across 323 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -328,3 +328,7 @@ The archive checks for new uploads once every 24 hours.
 317. [18 Ways You Can Make Money in Real Estate Wholesaler](./transcripts/8ZKkqAwxKy8.md) — en
 318. [10 Beliefs of Successful Real Estate Wholesalers](./transcripts/j8RW-Hw2nWQ.md) — en
 319. [LIVE Call w/ Motivated Seller - Creative Offer w/ Steven Morales | Wholesale Real Estate](./transcripts/NtOjOMxBWEQ.md) — en
+320. [Couple Saves Owner from Losing House ... Makes $93,000 from Wholesale Real Estate](./transcripts/ilKZsrHC1Dc.md) — en
+321. [Comping a Property in Real Time (PLUS 7 Steps to Comping) | Wholesale Real Estate](./transcripts/3dPJlM5fI4o.md) — en
+322. [Navy Vet Turned Real Estate Wholesale Investor - Cody Sperber \[Full Interview\]](./transcripts/o_GriFo1tzQ.md) — en
+323. [Pros + Cons of Getting a License || Real Estate Wholesalers](./transcripts/trucmBA5upc.md) — en
