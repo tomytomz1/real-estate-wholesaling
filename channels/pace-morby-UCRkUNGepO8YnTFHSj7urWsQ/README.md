@@ -1,9 +1,9 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-27T17:01:46.747Z
+> Automatically updated: 2026-12-28T20:53:12.764Z
 
-334 transcripts are available across 335 long-form videos. Each transcript is stored in its own readable Markdown file.
+338 transcripts are available across 338 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -255,92 +255,95 @@ The archive checks for new uploads once every 24 hours.
 244. [THIS Is How You Get Your First Real Estate Deal (No Talking To Sellers Required)](./transcripts/s36E297h2nI.md) — en
 245. [Not Ready for Big Real Estate Deals? You're Wrong!](./transcripts/hIH0uoNZJV8.md) — en
 246. [The Government Pays Me Every Month (Super Section 8 Explained)](./transcripts/j7tstp_JXL0.md) — en
-247. [This Real Estate Strategy Helped Me Join the 1% — How You Can Too](./transcripts/oIgWsZGLjHA.md) — Transcript unavailable
-248. [Multifamily Millions: The Power of Creative Finance](./transcripts/tHF89UDtVxs.md) — en
-249. [Own a Neighborhood - It’s Not That Hard](./transcripts/3AN5SCiF1es.md) — en
-250. [How to Start Investing in Multifamily Real Estate: The ONLY Guide You Need](./transcripts/76mMQS43JCk.md) — en
-251. [Negotiating Multifamily & RV Parks With No Bank, No Credit](./transcripts/4PtFgWdAk7w.md) — en
-252. [Real Estate Basics - The First Step to Getting Started](./transcripts/W40UCuWgkac.md) — en
-253. [Quit Your Job With One Flip? Watch This Partnership Work](./transcripts/sUfbtHlMiHk.md) — en
-254. [The Government Contract Deal That Paid Me $220K](./transcripts/TlyTxBb2gLY.md) — en
-255. [How to Work With Agents on Creative Finance Deals](./transcripts/Y6nr1MDcxsI.md) — en
-256. [I Took a Stranger from Homeless to Investor in 30 Days (Ep. 3)](./transcripts/cHR6fzYPFP8.md) — en
-257. [RV Parks: The Secret to Escaping Your 9-5](./transcripts/IFJGKxT-RC0.md) — en
-258. [The Complete Guide to RV Park Investing (Real Deals & Case Studies)](./transcripts/VifXFyFx7Jw.md) — en
-259. [$5M RV Park - No Bank, No Credit, No Money Down](./transcripts/gQfv1GX5Po4.md) — en
-260. [The Real Estate Cheat Code Nobody Talks About](./transcripts/VFThvodDKdE.md) — en
-261. [I Took A Stranger From Homeless To Investor In 30 Days (Ep. 2)](./transcripts/48w_LKeFVsc.md) — en
-262. [Where to Actually Find Real Estate Deals (Not Zillow)](./transcripts/XTDhK6Hq81g.md) — en
-263. [I Took A Stranger From Homeless To Investor In 30 Days (Ep. 1)](./transcripts/hZM-tgonf2M.md) — en
-264. [She Wanted Airbnb - I Showed Her a Better Deal](./transcripts/EFok6E6yiwo.md) — en
-265. [How to Buy Real Estate Without a Bank Loan](./transcripts/AE8Cu68LdJc.md) — en
-266. [99% of People Who Watch This Fail - Here’s Why](./transcripts/mWKVJx1Cn38.md) — en
-267. [When to Sell Real Estate vs. When to Hold (And How to Know)](./transcripts/3BmEZl6sZBg.md) — en
-268. [Why the MLS Is Outdated (Here's What You Should USE!)](./transcripts/5V71Wa4jZB4.md) — en
-269. [How to Make Money From Other People's Deals](./transcripts/OvPRQfUQDVI.md) — en
-270. [Never Done A Deal? Watch This First!](./transcripts/m523ZA85JFg.md) — en
-271. [What is a Fund? My Secret to Building Wealth in Real Estate (Easy)](./transcripts/n6PDC1GZFvU.md) — en
-272. [She Shut Down Our Offer… and We Still Won](./transcripts/s6F0bQGJauM.md) — en
-273. [The Easiest Way to Make Money in Real Estate (That No One Talks About)](./transcripts/aIHVhFGaNAw.md) — en
-274. [The Legal Loopholes Rich People Actually Use](./transcripts/Df9MKuE3_XQ.md) — en
-275. [Bird Dog vs. Wholesaler: What’s the Real Difference?](./transcripts/4UTCNccF8V8.md) — en
-276. [45 Minutes of Work. $10K in Her Pocket. No Flipping Required.](./transcripts/Pr5X0eJ4y18.md) — en
-277. [You’re Already Bird Dogging - You Just Don’t Know It](./transcripts/nefzAyq5LF4.md) — en
-278. [The Easiest Way to Make $5K in Real Estate (Copy & Paste Strategy)](./transcripts/7qDrcZXc9s4.md) — en
-279. [3 Agent Calls That Had the Whole Room Talking](./transcripts/85YIVoBRq_Q.md) — en
-280. [The Seller Finance Strategy Beating Every Bank](./transcripts/db2NnHaY0_g.md) — en
-281. [I Made $10K in 14 Minutes with a Gator Loan](./transcripts/VBq-yFw9Xq8.md) — en
-282. [The 20-Minute Real Estate Game Plan](./transcripts/8frLFzqJf7A.md) — en
-283. [How Single Family Deals Lead to Big Multifamily Wealth](./transcripts/Lm5sGsypPgI.md) — en
-284. [Busting the Biggest Myth in Creative Finance (Due on Sale Clause)](./transcripts/dMDfltvY39k.md) — en
-285. [Lowball Offers Aren’t Rude, They’re Required - Here’s Why](./transcripts/wnKlSFSTTvY.md) — en
-286. [How We Saved a Family After a Tragedy](./transcripts/CmjJvF9fZDQ.md) — en
-287. [Why I'm Buying PLANES (And You Should Too)](./transcripts/fWCICcXAjlc.md) — en
-288. [Teaching SubTo & Creative Finance to Those In Need](./transcripts/EO9EtMTTjm4.md) — en
-289. [Live Pitch Showdown: Who Walks Away With the Deal?](./transcripts/D99hS80pwQg.md) — en
-290. [STOP Wasting Time. I Lost 4 Years Saying “I’ll Think About It”](./transcripts/vkaBSk-WUhI.md) — en
-291. [This $1.3M Deal Took 10 Minutes. How To Negotiate Your First Deal](./transcripts/EhQqIlNejRA.md) — en
-292. [She Got Paid $9,000 for a Text Message / Gator Method Deal](./transcripts/yE3zRwcX9U8.md) — en
-293. [She Got Paid Thousands Just for Sending Me This Address](./transcripts/Ky2jiBln9s0.md) — en
-294. [How Anyone Can Make $100K+ Starting From Nothing!](./transcripts/uj13i5GCU4w.md) — en
-295. [Airbnb Is a Trap: Why I Stopped and What I’m Doing Instead](./transcripts/8WchXnq3UKw.md) — en
-296. [$0 Down. 0% Interest…. On an Airplane!](./transcripts/LuOQ-fP6hQ8.md) — en
-297. [Live Seller Call: Breaking Down Subject To Step-by-Step](./transcripts/vljLlm4PtrA.md) — en
-298. [This $5M Deal Was a Trap! | How Bad Deals Will Destroy Your Cashflow](./transcripts/XYp63fsN3Ng.md) — en
-299. [How to Make Forever Money with Low Interest Rates 🤑](./transcripts/rxZlXyZ2GGg.md) — en
-300. [How You Can Make SERIOUS Money on Every Call (Negotiation Secrets)](./transcripts/BoYsK9MW_wc.md) — en
-301. [Where This Agent Call Went Wrong (And How to Fix It)](./transcripts/qILB9zB5_qc.md) — en
-302. [Agents: Stop Chasing Commissions, Start Building Wealth](./transcripts/J-Xp6BDGDk0.md) — en
-303. [Buying a House Subject To - Everything You Could Possibly Know](./transcripts/GO2Zh9yDGN0.md) — en
-304. [Don’t Miss These Money Making Opportunities in Real Estate](./transcripts/N4pIpHM4m6E.md) — en
-305. [You're WRONG About Trump's Tariffs](./transcripts/XYAHXI-OtWs.md) — en
-306. [I Lost Everything at 35… It Was the BEST Thing That Ever Happened](./transcripts/rbolM8Wss50.md) — en
-307. [Fix and Flips Are Dead.. or Are They?](./transcripts/9fs_-TPIUWw.md) — en
-308. [How SUB THREE Unlocks Deals That Subto & Seller Finance Can’t](./transcripts/x3quZNl9zuU.md) — en
-309. [Pace Morby’s BIGGEST Agent Call MISTAKE – Don’t Repeat This!](./transcripts/5ATJjbQpmaQ.md) — en
-310. [Investors Overlook These Deals… But They’re Cash Flow Machines](./transcripts/iAopnL75yNI.md) — en
-311. [My Secret to Turning Bad Real Estate Deals Into BIG Money](./transcripts/fL20oZhDfmc.md) — en
-312. [The Step-by-Step Guide to Pre-Foreclosure Investing | Foreclosure Series](./transcripts/z3MF3x2fG2Y.md) — en
-313. [12 Years of Real Estate Knowledge in 20 Minutes](./transcripts/uwp1d6gR1iU.md) — en
-314. [Most Investors Would Have Given Up on This Call…](./transcripts/_76W0k72OuI.md) — en
-315. [Solopreneurs Fail, CEOs Scale - Here’s How](./transcripts/AafwRPE3_tE.md) — en
-316. [Here's Why Trump Tariffs and ICE Raids Matter To Real Estate Investors...](./transcripts/XEb85ZYy2lE.md) — en
-317. [The Secrets to Saving Struggling Businesses](./transcripts/vJ2kXpdS33w.md) — en
-318. [Mastering Seller Calls: How to Negotiate Like a Pro](./transcripts/wA2spgbOPaA.md) — en
-319. [$100K Won’t Make You Wealthy (Here’s What Will)](./transcripts/XCoIw3Hnea4.md) — en
-320. [How We Turned a $19M Deal into a Cash-Flowing Goldmine](./transcripts/m3zt24WUqiw.md) — en
-321. [Creative Ways to Get Real Estate Deals in 2025](./transcripts/-LpJNBqA__Q.md) — en
-322. [California Wildfires Are Reshaping LA's Real Estate Market FOREVER!](./transcripts/f58xiaJU34g.md) — en
-323. [The $3.8M Question That SAVED this Home Buyer | LIVE Seller Call](./transcripts/-4lr6XgqZzw.md) — en
-324. [The Ultimate Debate: Should You Buy Real Estate or Businesses in 2025?](./transcripts/piWOd7Bbr6k.md) — en
-325. [The Truth About Co-Living: Myths vs. Reality](./transcripts/46WCLInbkno.md) — en
-326. [Tom Bilyeu’s No-BS Guide to Winning Big in Business](./transcripts/f_ljgxKLwdw.md) — en
-327. [From Solopreneur to $10M Business: Cody Barton's Growth Blueprint](./transcripts/XBKNp1AgXk4.md) — en
-328. [Unstoppable Vision: How Ken McElroy Plans to Scale and Win in Real Estate](./transcripts/ddP1tw5WC6s.md) — en
-329. [Dan Martell’s Framework to Take Back Your Time and Scale Smarter in 2025](./transcripts/5xvrnjGSo2s.md) — en
-330. [$0 Down, 0% Interest – Full Seller Finance Breakdown and Property Tour](./transcripts/NRUB5_WAs4o.md) — en
-331. [Jim Kwik:“The Ultimate Competitive Advantage Is Your Ability to Unlearn”](./transcripts/bTZJtv_H4rA.md) — en
-332. [Why Most Private Money Lenders Lose Money - and How to Avoid It!](./transcripts/e4uAWiNlypc.md) — en
-333. [Codie Sanchez Reveals Her Secrets to Buying Businesses in 2025](./transcripts/F3mLnpwJJRA.md) — en
+247. [Multifamily Millions: The Power of Creative Finance](./transcripts/tHF89UDtVxs.md) — en
+248. [Own a Neighborhood - It’s Not That Hard](./transcripts/3AN5SCiF1es.md) — en
+249. [How to Start Investing in Multifamily Real Estate: The ONLY Guide You Need](./transcripts/76mMQS43JCk.md) — en
+250. [Negotiating Multifamily & RV Parks With No Bank, No Credit](./transcripts/4PtFgWdAk7w.md) — en
+251. [Real Estate Basics - The First Step to Getting Started](./transcripts/W40UCuWgkac.md) — en
+252. [Quit Your Job With One Flip? Watch This Partnership Work](./transcripts/sUfbtHlMiHk.md) — en
+253. [The Government Contract Deal That Paid Me $220K](./transcripts/TlyTxBb2gLY.md) — en
+254. [How to Work With Agents on Creative Finance Deals](./transcripts/Y6nr1MDcxsI.md) — en
+255. [I Took a Stranger from Homeless to Investor in 30 Days (Ep. 3)](./transcripts/cHR6fzYPFP8.md) — en
+256. [RV Parks: The Secret to Escaping Your 9-5](./transcripts/IFJGKxT-RC0.md) — en
+257. [The Complete Guide to RV Park Investing (Real Deals & Case Studies)](./transcripts/VifXFyFx7Jw.md) — en
+258. [$5M RV Park - No Bank, No Credit, No Money Down](./transcripts/gQfv1GX5Po4.md) — en
+259. [The Real Estate Cheat Code Nobody Talks About](./transcripts/VFThvodDKdE.md) — en
+260. [I Took A Stranger From Homeless To Investor In 30 Days (Ep. 2)](./transcripts/48w_LKeFVsc.md) — en
+261. [Where to Actually Find Real Estate Deals (Not Zillow)](./transcripts/XTDhK6Hq81g.md) — en
+262. [I Took A Stranger From Homeless To Investor In 30 Days (Ep. 1)](./transcripts/hZM-tgonf2M.md) — en
+263. [She Wanted Airbnb - I Showed Her a Better Deal](./transcripts/EFok6E6yiwo.md) — en
+264. [How to Buy Real Estate Without a Bank Loan](./transcripts/AE8Cu68LdJc.md) — en
+265. [99% of People Who Watch This Fail - Here’s Why](./transcripts/mWKVJx1Cn38.md) — en
+266. [When to Sell Real Estate vs. When to Hold (And How to Know)](./transcripts/3BmEZl6sZBg.md) — en
+267. [Why the MLS Is Outdated (Here's What You Should USE!)](./transcripts/5V71Wa4jZB4.md) — en
+268. [How to Make Money From Other People's Deals](./transcripts/OvPRQfUQDVI.md) — en
+269. [Never Done A Deal? Watch This First!](./transcripts/m523ZA85JFg.md) — en
+270. [What is a Fund? My Secret to Building Wealth in Real Estate (Easy)](./transcripts/n6PDC1GZFvU.md) — en
+271. [She Shut Down Our Offer… and We Still Won](./transcripts/s6F0bQGJauM.md) — en
+272. [The Easiest Way to Make Money in Real Estate (That No One Talks About)](./transcripts/aIHVhFGaNAw.md) — en
+273. [The Legal Loopholes Rich People Actually Use](./transcripts/Df9MKuE3_XQ.md) — en
+274. [Bird Dog vs. Wholesaler: What’s the Real Difference?](./transcripts/4UTCNccF8V8.md) — en
+275. [45 Minutes of Work. $10K in Her Pocket. No Flipping Required.](./transcripts/Pr5X0eJ4y18.md) — en
+276. [You’re Already Bird Dogging - You Just Don’t Know It](./transcripts/nefzAyq5LF4.md) — en
+277. [The Easiest Way to Make $5K in Real Estate (Copy & Paste Strategy)](./transcripts/7qDrcZXc9s4.md) — en
+278. [3 Agent Calls That Had the Whole Room Talking](./transcripts/85YIVoBRq_Q.md) — en
+279. [The Seller Finance Strategy Beating Every Bank](./transcripts/db2NnHaY0_g.md) — en
+280. [I Made $10K in 14 Minutes with a Gator Loan](./transcripts/VBq-yFw9Xq8.md) — en
+281. [The 20-Minute Real Estate Game Plan](./transcripts/8frLFzqJf7A.md) — en
+282. [How Single Family Deals Lead to Big Multifamily Wealth](./transcripts/Lm5sGsypPgI.md) — en
+283. [Busting the Biggest Myth in Creative Finance (Due on Sale Clause)](./transcripts/dMDfltvY39k.md) — en
+284. [Lowball Offers Aren’t Rude, They’re Required - Here’s Why](./transcripts/wnKlSFSTTvY.md) — en
+285. [How We Saved a Family After a Tragedy](./transcripts/CmjJvF9fZDQ.md) — en
+286. [Why I'm Buying PLANES (And You Should Too)](./transcripts/fWCICcXAjlc.md) — en
+287. [Teaching SubTo & Creative Finance to Those In Need](./transcripts/EO9EtMTTjm4.md) — en
+288. [Live Pitch Showdown: Who Walks Away With the Deal?](./transcripts/D99hS80pwQg.md) — en
+289. [STOP Wasting Time. I Lost 4 Years Saying “I’ll Think About It”](./transcripts/vkaBSk-WUhI.md) — en
+290. [This $1.3M Deal Took 10 Minutes. How To Negotiate Your First Deal](./transcripts/EhQqIlNejRA.md) — en
+291. [She Got Paid $9,000 for a Text Message / Gator Method Deal](./transcripts/yE3zRwcX9U8.md) — en
+292. [She Got Paid Thousands Just for Sending Me This Address](./transcripts/Ky2jiBln9s0.md) — en
+293. [How Anyone Can Make $100K+ Starting From Nothing!](./transcripts/uj13i5GCU4w.md) — en
+294. [Airbnb Is a Trap: Why I Stopped and What I’m Doing Instead](./transcripts/8WchXnq3UKw.md) — en
+295. [$0 Down. 0% Interest…. On an Airplane!](./transcripts/LuOQ-fP6hQ8.md) — en
+296. [Live Seller Call: Breaking Down Subject To Step-by-Step](./transcripts/vljLlm4PtrA.md) — en
+297. [This $5M Deal Was a Trap! | How Bad Deals Will Destroy Your Cashflow](./transcripts/XYp63fsN3Ng.md) — en
+298. [How to Make Forever Money with Low Interest Rates 🤑](./transcripts/rxZlXyZ2GGg.md) — en
+299. [How You Can Make SERIOUS Money on Every Call (Negotiation Secrets)](./transcripts/BoYsK9MW_wc.md) — en
+300. [Where This Agent Call Went Wrong (And How to Fix It)](./transcripts/qILB9zB5_qc.md) — en
+301. [Agents: Stop Chasing Commissions, Start Building Wealth](./transcripts/J-Xp6BDGDk0.md) — en
+302. [Buying a House Subject To - Everything You Could Possibly Know](./transcripts/GO2Zh9yDGN0.md) — en
+303. [Don’t Miss These Money Making Opportunities in Real Estate](./transcripts/N4pIpHM4m6E.md) — en
+304. [You're WRONG About Trump's Tariffs](./transcripts/XYAHXI-OtWs.md) — en
+305. [I Lost Everything at 35… It Was the BEST Thing That Ever Happened](./transcripts/rbolM8Wss50.md) — en
+306. [Fix and Flips Are Dead.. or Are They?](./transcripts/9fs_-TPIUWw.md) — en
+307. [How SUB THREE Unlocks Deals That Subto & Seller Finance Can’t](./transcripts/x3quZNl9zuU.md) — en
+308. [Pace Morby’s BIGGEST Agent Call MISTAKE – Don’t Repeat This!](./transcripts/5ATJjbQpmaQ.md) — en
+309. [Investors Overlook These Deals… But They’re Cash Flow Machines](./transcripts/iAopnL75yNI.md) — en
+310. [My Secret to Turning Bad Real Estate Deals Into BIG Money](./transcripts/fL20oZhDfmc.md) — en
+311. [The Step-by-Step Guide to Pre-Foreclosure Investing | Foreclosure Series](./transcripts/z3MF3x2fG2Y.md) — en
+312. [12 Years of Real Estate Knowledge in 20 Minutes](./transcripts/uwp1d6gR1iU.md) — en
+313. [Most Investors Would Have Given Up on This Call…](./transcripts/_76W0k72OuI.md) — en
+314. [Solopreneurs Fail, CEOs Scale - Here’s How](./transcripts/AafwRPE3_tE.md) — en
+315. [Here's Why Trump Tariffs and ICE Raids Matter To Real Estate Investors...](./transcripts/XEb85ZYy2lE.md) — en
+316. [The Secrets to Saving Struggling Businesses](./transcripts/vJ2kXpdS33w.md) — en
+317. [Mastering Seller Calls: How to Negotiate Like a Pro](./transcripts/wA2spgbOPaA.md) — en
+318. [$100K Won’t Make You Wealthy (Here’s What Will)](./transcripts/XCoIw3Hnea4.md) — en
+319. [How We Turned a $19M Deal into a Cash-Flowing Goldmine](./transcripts/m3zt24WUqiw.md) — en
+320. [Creative Ways to Get Real Estate Deals in 2025](./transcripts/-LpJNBqA__Q.md) — en
+321. [California Wildfires Are Reshaping LA's Real Estate Market FOREVER!](./transcripts/f58xiaJU34g.md) — en
+322. [The $3.8M Question That SAVED this Home Buyer | LIVE Seller Call](./transcripts/-4lr6XgqZzw.md) — en
+323. [The Ultimate Debate: Should You Buy Real Estate or Businesses in 2025?](./transcripts/piWOd7Bbr6k.md) — en
+324. [The Truth About Co-Living: Myths vs. Reality](./transcripts/46WCLInbkno.md) — en
+325. [Tom Bilyeu’s No-BS Guide to Winning Big in Business](./transcripts/f_ljgxKLwdw.md) — en
+326. [From Solopreneur to $10M Business: Cody Barton's Growth Blueprint](./transcripts/XBKNp1AgXk4.md) — en
+327. [Unstoppable Vision: How Ken McElroy Plans to Scale and Win in Real Estate](./transcripts/ddP1tw5WC6s.md) — en
+328. [Dan Martell’s Framework to Take Back Your Time and Scale Smarter in 2025](./transcripts/5xvrnjGSo2s.md) — en
+329. [$0 Down, 0% Interest – Full Seller Finance Breakdown and Property Tour](./transcripts/NRUB5_WAs4o.md) — en
+330. [Jim Kwik:“The Ultimate Competitive Advantage Is Your Ability to Unlearn”](./transcripts/bTZJtv_H4rA.md) — en
+331. [Why Most Private Money Lenders Lose Money - and How to Avoid It!](./transcripts/e4uAWiNlypc.md) — en
+332. [Codie Sanchez Reveals Her Secrets to Buying Businesses in 2025](./transcripts/F3mLnpwJJRA.md) — en
+333. [This Real Estate Strategy Helped Me Join the 1% — How You Can Too](./transcripts/oIgWsZGLjHA.md) — en
 334. [How This Laundromat Makes $20K/Month](./transcripts/csEaNEVadPg.md) — en
 335. [The Perfect 2025 Wholesale Business Setup (Step By Step)](./transcripts/El5z811g8X8.md) — en
+336. [Stop Worrying About Equity - Start Closing Deals in 2025](./transcripts/dA927g55kf0.md) — en
+337. [How To Make Forever Money Like a Billionaire in 2025 (Step By Step)](./transcripts/D-MeEqwyXi4.md) — en
+338. [Trump WON - Now What?! What Investors Need to Know for 2025](./transcripts/vnLBT9fKE3s.md) — en
