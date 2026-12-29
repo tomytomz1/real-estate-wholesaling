@@ -1,0 +1,16 @@
+# Hockey is the Hardest Sport in the World
+
+> From [Disruptors](https://www.youtube.com/@DisruptorsPodcast)
+
+- **YouTube:** https://www.youtube.com/watch?v=-3wtZBvdKnQ
+- **Video ID:** `-3wtZBvdKnQ`
+- **Published:** 2023-01-19T00:00:00.000Z
+- **Duration:** 2m 45s
+- **Language:** en
+- **Caption source:** YouTube automatic (en)
+- **Raw VTT SHA-256:** `9231dfffbe57130930a36f12d7a402d53df0530fa712cac4d4b2ef780079dc0d`
+- **Raw source:** retained privately (27474 bytes, 155 cues).
+
+## Transcript
+
+I play basketball and basketball's fun right yep and I was never that great but you know I was always passionate about it but in basketball you know there are some like devastating injuries but you don't really get as many bumps and bruises hockey's pretty physical I mean talk to me about like recovery and grit and what it takes like the mental fortitude well I think you said I mean it is mindset a lot of it's mindset because you know we're playing three games in three nights sometimes and that's really you know you get beat up you get really really beat up first night you know you're all right but you don't really sleep sleep that well that night next game you're getting beat up you block a shot in the ankle your ankle's swollen you gotta ice it up um every game we go in the cold tank you know you pull a groin or you tweak a groin or or a knee jump in the coal tank and I don't know if you've ever jumped in a coal tank I've done ice baths oh it is cold so every day you got to do that and that's that's a mental grind and just the mental you know you think about the game mentally not only physically but mentally you're talking about you know this guy's getting called up from different organizations from different levels trying to take your job every single day yeah and your plane against the same type of guys so they're gunning for you because they're looking again better they're looking to get called up or or stay where they're at so it's it doesn't end it's just the grind it's the grit every day does it ever feel like a job uh 100 it was a job it was a job yeah 100 and you know your point where like like hockey was a passion and then it no longer was a passion towards the end of my career um it's probably the last two years I started looking at it saying you know what you get you get tired towards the end you know the summer time you're not working as hard you're kind of saying all right I know the end is near um and you know you're not lifting as hard you're not running as hard you kind of know it's coming to an end so you your mind starts changing a little bit and that's what that's exactly what happened to me I knew you know for me I had my first kid I was married and um I'm looking to say all right what's gonna happen next what's gonna be the next step so um that is that's a real in any athlete and I don't know if you know this but I have a podcast called pucks to properties yeah and uh and the mission there is to to help any athlete right now we focus on hockey players because life after the transition is very very difficult you go through kind of a depression or a lull however you want to look at it a loss of identity Bingo that's exactly what it is it's lost identity your whole identity growing up is hockey that's all you have and you're trying to say what's next well you know I'm

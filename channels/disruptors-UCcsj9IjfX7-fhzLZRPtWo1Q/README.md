@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-28T20:51:58.688Z
+> Automatically updated: 2026-12-29T18:08:38.578Z
 
-321 transcripts are available across 321 long-form videos. Each transcript is stored in its own readable Markdown file.
+325 transcripts are available across 325 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -330,3 +330,7 @@ The archive checks for new uploads once every 24 hours.
 319. [My Secret Hack to Finding the Best Deals on the MLS](./transcripts/Z1V-wqXimMA.md) — en
 320. [Meet Stratton Brown From Homeless to Millionaire](./transcripts/en9js0xkL3w.md) — en
 321. [How to Get Buyers to Pay Over Market Value](./transcripts/DfG2qoW-0D0.md) — en
+322. [Hockey is the Hardest Sport in the World](./transcripts/-3wtZBvdKnQ.md) — en
+323. [Meet Brandon Bateman Turning Google Searches into Instant Cash](./transcripts/I5ZB2dmLUHk.md) — en
+324. [How Joining A Mastermind Changed My Business](./transcripts/Bi_pcTzjFVo.md) — en
+325. [How I Built My Virtual Assistance Business](./transcripts/RtU_4ed2MS0.md) — en
