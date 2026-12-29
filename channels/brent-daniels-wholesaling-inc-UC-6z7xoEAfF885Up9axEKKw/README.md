@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-28T20:51:40.438Z
+> Automatically updated: 2026-12-29T18:07:43.618Z
 
-323 transcripts are available across 323 long-form videos. Each transcript is stored in its own readable Markdown file.
+327 transcripts are available across 327 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -332,3 +332,7 @@ The archive checks for new uploads once every 24 hours.
 321. [Comping a Property in Real Time (PLUS 7 Steps to Comping) | Wholesale Real Estate](./transcripts/3dPJlM5fI4o.md) — en
 322. [Navy Vet Turned Real Estate Wholesale Investor - Cody Sperber \[Full Interview\]](./transcripts/o_GriFo1tzQ.md) — en
 323. [Pros + Cons of Getting a License || Real Estate Wholesalers](./transcripts/trucmBA5upc.md) — en
+324. [Real Estate Wholesale Properties in Probate - A Conversation w/ Al Nicoletti](./transcripts/wmbh_a5UnqI.md) — en
+325. [How to Recognize your Potential in Your Business  | Wholesale Real Estate](./transcripts/HxzK-Gzs9tU.md) — en
+326. [What is Driving for Dollars? | Wholesale Real Estate](./transcripts/ExU9e8IVrVE.md) — en
+327. [$650,000 in just ONE Year in the Wholesaling Business | Wholesale Real Estate](./transcripts/XOgi2TIvVpI.md) — en
