@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-29T18:07:43.618Z
+> Automatically updated: 2026-12-30T21:53:55.156Z
 
-327 transcripts are available across 327 long-form videos. Each transcript is stored in its own readable Markdown file.
+331 transcripts are available across 331 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -336,3 +336,7 @@ The archive checks for new uploads once every 24 hours.
 325. [How to Recognize your Potential in Your Business  | Wholesale Real Estate](./transcripts/HxzK-Gzs9tU.md) — en
 326. [What is Driving for Dollars? | Wholesale Real Estate](./transcripts/ExU9e8IVrVE.md) — en
 327. [$650,000 in just ONE Year in the Wholesaling Business | Wholesale Real Estate](./transcripts/XOgi2TIvVpI.md) — en
+328. [How to Start Building Wholesale Opportunities | Wholesale Real Estate](./transcripts/l__gwQgonA0.md) — en
+329. [How to Comp Properties in 7 Simple Steps | Wholesale Real Estate](./transcripts/U-x2nXMGfJo.md) — en
+330. [How to get 200% More From Your Deals | Wholesale Real Estate](./transcripts/57vn2aX7V7M.md) — en
+331. [24 Year Old College Dropout Get His First Wholesale Deal | Wholesale Real Estate](./transcripts/YaT3EwBNgjg.md) — en
