@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-29T18:08:38.578Z
+> Automatically updated: 2026-12-30T21:54:10.994Z
 
-325 transcripts are available across 325 long-form videos. Each transcript is stored in its own readable Markdown file.
+329 transcripts are available across 329 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -334,3 +334,7 @@ The archive checks for new uploads once every 24 hours.
 323. [Meet Brandon Bateman Turning Google Searches into Instant Cash](./transcripts/I5ZB2dmLUHk.md) — en
 324. [How Joining A Mastermind Changed My Business](./transcripts/Bi_pcTzjFVo.md) — en
 325. [How I Built My Virtual Assistance Business](./transcripts/RtU_4ed2MS0.md) — en
+326. [Why I Was Forced To Quit The NHL](./transcripts/jdG9p9U1XG0.md) — en
+327. [Meet Preston Brown The Hippie Business Coach](./transcripts/RteYeAbC_94.md) — en
+328. [Real Estate Scams](./transcripts/Iqr2NI6GmbQ.md) — en
+329. [Meet Benson Juarez Using Software to Track Successful Investments Across the Country](./transcripts/84SUa86iPZk.md) — en
