@@ -1,9 +1,9 @@
 # Brent Daniels - Wholesaling Inc — Transcript Archive
 
 > Channel: https://www.youtube.com/@BrentDanielsTTP
-> Automatically updated: 2026-12-30T21:53:55.156Z
+> Automatically updated: 2026-12-31T17:56:36.255Z
 
-331 transcripts are available across 331 long-form videos. Each transcript is stored in its own readable Markdown file.
+334 transcripts are available across 335 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -282,61 +282,65 @@ The archive checks for new uploads once every 24 hours.
 271. [21-Year-Old Full-Time Student Makes $110,000 In ALL Virtual Wholesale Deals](./transcripts/-FtNlwB1_Rs.md) — en
 272. [7 Steps To Comping Wholesale Properties](./transcripts/6SI-f7B1E5E.md) — en
 273. [24-Year Olds Reveal Their Hack To Wholesaling Multi-Family Properties](./transcripts/rVBwRvKD38w.md) — en
-274. [New Wholesaler Does 8 Deals Driving For Dollars Part-Time | Wholesaling Inc Podcast](./transcripts/ajjATRCnWww.md) — en
-275. [Closed 142 Real Estate Deals in JUST TWO YEARS](./transcripts/qasHFAAMEMc.md) — en
-276. [He Was About To Give Up Wholesaling Until THIS Happened | Wholesaling Inc. Podcast](./transcripts/8MiVwg4YUcU.md) — en
-277. [How Tennessee Native Made $35,000 Driving For Dollars | Wholesale Real Estate](./transcripts/wCHFiNU64qY.md) — en
-278. [Closed A Wholesale Deal With $0 In Just ONE MONTH](./transcripts/baNGs3YX0Mg.md) — en
-279. [26-Year-Old Is On His Way To Making His First Million in Wholesaling](./transcripts/bEDp4l1pkmI.md) — en
-280. [Hot Wholesale Lists You Need to Go After // Updated for 2022](./transcripts/lMVL_I2JfhY.md) — en
-281. [Learn The Only Three Ways to Get Wholesale Deals](./transcripts/5KW3ARis7GA.md) — en
-282. [You will be rejected 99% of the time](./transcripts/5j7VPTWAOZ4.md) — en
-283. [22 Year Old Does 5 Wholesale Deals Virtually From Nigeria](./transcripts/qOBKn-Jiaqs.md) — en
-284. [Market Update: What to Offer on a Wholesale Deal in 2022](./transcripts/negUJ_TYVm4.md) — en
-285. [Bartender Turned Wholesaler Closes $128,000 Deal From an Agent Referral](./transcripts/48XygLMQPjQ.md) — en
-286. [Cold Calling Agents to Find ON MARKET Deals // Part 2️⃣](./transcripts/QabTnf03EoE.md) — en
-287. [How Tadi Was Laid Off to Making 38,000 in a Month // Virtual Wholesaling](./transcripts/hHkui1zyGmo.md) — en
-288. [Prequalify Like A PRO (This Video Can Literally Save You HOURS)](./transcripts/jPdGgPOh3qI.md) — en
-289. [100% Virtual Wholesaler Closes 300+ Deals by Taking MASSIVE ACTION](./transcripts/jWqMOo_8KjM.md) — en
-290. [Making Better Offers with Data (for New Real Estate Wholesalers)](./transcripts/Qrpqvmp3G74.md) — en
-291. [College Student Closes His FIRST Real Estate Wholesale Deal](./transcripts/NSbeWPa2Skw.md) — en
-292. [Wholesaler admits "I should have been MORE proactive"](./transcripts/w7KLuIq9QuE.md) — en
-293. [He started with NO money...now owns two Real Estate Wholesale franchises](./transcripts/q0OFG9AvaB0.md) — en
-294. [Watch me COLD CALL agents...looking for MLS Real Estate Wholesale DEALS!](./transcripts/HKnNVHwSmwQ.md) — en
-295. [$240,000 in FIRST 6 Months Through Real Estate Wholesaling](./transcripts/0AEqpvFHh70.md) — en
-296. [Simple Lead Follow Up Strategy (it's NOT complicated!) | Wholesale Real Estate](./transcripts/BK3_QZMzlQg.md) — en
-297. [How to Respond to Sellers Who Want Retail (Zillow, RedFin Prices are INSANE!)](./transcripts/5VRc8OMIRqQ.md) — en
-298. [Former Car Salesman Closes $78,000 Real Estate Wholesale Deal // Interview with Jerry Harris](./transcripts/Iij6jHOnN7I.md) — en
-299. [3 Real Estate Wholesale Deals Close in ONE DAY! 🤯 // Wholesaling Inc Interview w/ Nicco Fazio](./transcripts/P50rdcG12GE.md) — en
-300. [Minimum Wage Employee turned Real Estate Wholesaler  // Interview w/ Char Hiaring](./transcripts/NEFXpDzR-zI.md) — en
-301. [Perfect Cold Call Checklist for Real Estate Wholesalers](./transcripts/KoRvJBBiM0w.md) — en
-302. [Hieu Moved to the US at 16... Later Closed a $70,000+ Real Estate Wholesale Deal 😧](./transcripts/Z2ou0ehNp2M.md) — en
-303. [Take Profit FIRST in Your Real Estate Wholesaling Business](./transcripts/Ui1Ur4NIVWQ.md) — en
-304. [Real Estate Wholesale Team Closes 40+ Deals | Wholesaling Inc.](./transcripts/H9M2CdTfuUQ.md) — en
-305. [Structuring a $2,000,000 Real Estate Wholesale Business](./transcripts/fonWuiI3YlM.md) — en
-306. [$77,000 Real Estate Wholesale Deal After Quitting 60 Hour/Week Job](./transcripts/ORqy4GmyRfU.md) — en
-307. [FedEx Driver Quits to Go Full Time in Real Estate Wholesaling](./transcripts/xWV0kK1A2DA.md) — en
-308. [5 People Every Real Estate Wholesale Entrepreneur Needs](./transcripts/QmZVOFDpw38.md) — en
-309. [$40,000 Real Estate Wholesale Deal on Double Close (Interview w/ Jamari Thomas)](./transcripts/4Sce6B977DU.md) — en
-310. [75 DAY REAL ESTATE WHOLESALE CHALLENGE 💪](./transcripts/gtby54f4ivs.md) — en
-311. [Dave’s Incredible Story of Persistence (Interview w/ Dave King) | Wholesale Real Estate](./transcripts/alqh1Y-79-4.md) — en
-312. [TTP vs AstroFlipping vs SubTo...Which is Best? | Wholesale Real Estate](./transcripts/5_7hLIej4qA.md) — en
-313. [Meet Former Receptionist Doing Multiple 6-Figures with Real Estate Wholesaling (Tasha DeRegis)](./transcripts/SMIWi090Qd4.md) — en
-314. [Do Interest Rates Affect Real Estate Wholesalers?](./transcripts/f62NLdeMQWc.md) — en
-315. [MASSIVE $108,000 Real Estate Wholesale Deal (w/Trystan Trenberth & Christian Riva Mae)](./transcripts/6FmyxJhOuuA.md) — en
-316. [Is Owning Real Estate Wholesale or Businesses Better for Passive Income?](./transcripts/Hbfii0BBwKo.md) — en
-317. [18 Ways You Can Make Money in Real Estate Wholesaler](./transcripts/8ZKkqAwxKy8.md) — en
-318. [10 Beliefs of Successful Real Estate Wholesalers](./transcripts/j8RW-Hw2nWQ.md) — en
-319. [LIVE Call w/ Motivated Seller - Creative Offer w/ Steven Morales | Wholesale Real Estate](./transcripts/NtOjOMxBWEQ.md) — en
-320. [Couple Saves Owner from Losing House ... Makes $93,000 from Wholesale Real Estate](./transcripts/ilKZsrHC1Dc.md) — en
-321. [Comping a Property in Real Time (PLUS 7 Steps to Comping) | Wholesale Real Estate](./transcripts/3dPJlM5fI4o.md) — en
-322. [Navy Vet Turned Real Estate Wholesale Investor - Cody Sperber \[Full Interview\]](./transcripts/o_GriFo1tzQ.md) — en
-323. [Pros + Cons of Getting a License || Real Estate Wholesalers](./transcripts/trucmBA5upc.md) — en
-324. [Real Estate Wholesale Properties in Probate - A Conversation w/ Al Nicoletti](./transcripts/wmbh_a5UnqI.md) — en
-325. [How to Recognize your Potential in Your Business  | Wholesale Real Estate](./transcripts/HxzK-Gzs9tU.md) — en
-326. [What is Driving for Dollars? | Wholesale Real Estate](./transcripts/ExU9e8IVrVE.md) — en
-327. [$650,000 in just ONE Year in the Wholesaling Business | Wholesale Real Estate](./transcripts/XOgi2TIvVpI.md) — en
-328. [How to Start Building Wholesale Opportunities | Wholesale Real Estate](./transcripts/l__gwQgonA0.md) — en
-329. [How to Comp Properties in 7 Simple Steps | Wholesale Real Estate](./transcripts/U-x2nXMGfJo.md) — en
-330. [How to get 200% More From Your Deals | Wholesale Real Estate](./transcripts/57vn2aX7V7M.md) — en
-331. [24 Year Old College Dropout Get His First Wholesale Deal | Wholesale Real Estate](./transcripts/YaT3EwBNgjg.md) — en
+274. [Easiest Way to Start Wholesaling Real Estate](./transcripts/rN_tMsK3dSo.md) — Transcript unavailable
+275. [New Wholesaler Does 8 Deals Driving For Dollars Part-Time | Wholesaling Inc Podcast](./transcripts/ajjATRCnWww.md) — en
+276. [Closed 142 Real Estate Deals in JUST TWO YEARS](./transcripts/qasHFAAMEMc.md) — en
+277. [He Was About To Give Up Wholesaling Until THIS Happened | Wholesaling Inc. Podcast](./transcripts/8MiVwg4YUcU.md) — en
+278. [How Tennessee Native Made $35,000 Driving For Dollars | Wholesale Real Estate](./transcripts/wCHFiNU64qY.md) — en
+279. [Closed A Wholesale Deal With $0 In Just ONE MONTH](./transcripts/baNGs3YX0Mg.md) — en
+280. [26-Year-Old Is On His Way To Making His First Million in Wholesaling](./transcripts/bEDp4l1pkmI.md) — en
+281. [Hot Wholesale Lists You Need to Go After // Updated for 2022](./transcripts/lMVL_I2JfhY.md) — en
+282. [Learn The Only Three Ways to Get Wholesale Deals](./transcripts/5KW3ARis7GA.md) — en
+283. [You will be rejected 99% of the time](./transcripts/5j7VPTWAOZ4.md) — en
+284. [22 Year Old Does 5 Wholesale Deals Virtually From Nigeria](./transcripts/qOBKn-Jiaqs.md) — en
+285. [Market Update: What to Offer on a Wholesale Deal in 2022](./transcripts/negUJ_TYVm4.md) — en
+286. [Bartender Turned Wholesaler Closes $128,000 Deal From an Agent Referral](./transcripts/48XygLMQPjQ.md) — en
+287. [Cold Calling Agents to Find ON MARKET Deals // Part 2️⃣](./transcripts/QabTnf03EoE.md) — en
+288. [How Tadi Was Laid Off to Making 38,000 in a Month // Virtual Wholesaling](./transcripts/hHkui1zyGmo.md) — en
+289. [Prequalify Like A PRO (This Video Can Literally Save You HOURS)](./transcripts/jPdGgPOh3qI.md) — en
+290. [100% Virtual Wholesaler Closes 300+ Deals by Taking MASSIVE ACTION](./transcripts/jWqMOo_8KjM.md) — en
+291. [Making Better Offers with Data (for New Real Estate Wholesalers)](./transcripts/Qrpqvmp3G74.md) — en
+292. [College Student Closes His FIRST Real Estate Wholesale Deal](./transcripts/NSbeWPa2Skw.md) — en
+293. [Wholesaler admits "I should have been MORE proactive"](./transcripts/w7KLuIq9QuE.md) — en
+294. [He started with NO money...now owns two Real Estate Wholesale franchises](./transcripts/q0OFG9AvaB0.md) — en
+295. [Watch me COLD CALL agents...looking for MLS Real Estate Wholesale DEALS!](./transcripts/HKnNVHwSmwQ.md) — en
+296. [$240,000 in FIRST 6 Months Through Real Estate Wholesaling](./transcripts/0AEqpvFHh70.md) — en
+297. [Simple Lead Follow Up Strategy (it's NOT complicated!) | Wholesale Real Estate](./transcripts/BK3_QZMzlQg.md) — en
+298. [How to Respond to Sellers Who Want Retail (Zillow, RedFin Prices are INSANE!)](./transcripts/5VRc8OMIRqQ.md) — en
+299. [Former Car Salesman Closes $78,000 Real Estate Wholesale Deal // Interview with Jerry Harris](./transcripts/Iij6jHOnN7I.md) — en
+300. [3 Real Estate Wholesale Deals Close in ONE DAY! 🤯 // Wholesaling Inc Interview w/ Nicco Fazio](./transcripts/P50rdcG12GE.md) — en
+301. [Minimum Wage Employee turned Real Estate Wholesaler  // Interview w/ Char Hiaring](./transcripts/NEFXpDzR-zI.md) — en
+302. [Perfect Cold Call Checklist for Real Estate Wholesalers](./transcripts/KoRvJBBiM0w.md) — en
+303. [Hieu Moved to the US at 16... Later Closed a $70,000+ Real Estate Wholesale Deal 😧](./transcripts/Z2ou0ehNp2M.md) — en
+304. [Take Profit FIRST in Your Real Estate Wholesaling Business](./transcripts/Ui1Ur4NIVWQ.md) — en
+305. [Real Estate Wholesale Team Closes 40+ Deals | Wholesaling Inc.](./transcripts/H9M2CdTfuUQ.md) — en
+306. [Structuring a $2,000,000 Real Estate Wholesale Business](./transcripts/fonWuiI3YlM.md) — en
+307. [$77,000 Real Estate Wholesale Deal After Quitting 60 Hour/Week Job](./transcripts/ORqy4GmyRfU.md) — en
+308. [FedEx Driver Quits to Go Full Time in Real Estate Wholesaling](./transcripts/xWV0kK1A2DA.md) — en
+309. [5 People Every Real Estate Wholesale Entrepreneur Needs](./transcripts/QmZVOFDpw38.md) — en
+310. [$40,000 Real Estate Wholesale Deal on Double Close (Interview w/ Jamari Thomas)](./transcripts/4Sce6B977DU.md) — en
+311. [75 DAY REAL ESTATE WHOLESALE CHALLENGE 💪](./transcripts/gtby54f4ivs.md) — en
+312. [Dave’s Incredible Story of Persistence (Interview w/ Dave King) | Wholesale Real Estate](./transcripts/alqh1Y-79-4.md) — en
+313. [TTP vs AstroFlipping vs SubTo...Which is Best? | Wholesale Real Estate](./transcripts/5_7hLIej4qA.md) — en
+314. [Meet Former Receptionist Doing Multiple 6-Figures with Real Estate Wholesaling (Tasha DeRegis)](./transcripts/SMIWi090Qd4.md) — en
+315. [Do Interest Rates Affect Real Estate Wholesalers?](./transcripts/f62NLdeMQWc.md) — en
+316. [MASSIVE $108,000 Real Estate Wholesale Deal (w/Trystan Trenberth & Christian Riva Mae)](./transcripts/6FmyxJhOuuA.md) — en
+317. [Is Owning Real Estate Wholesale or Businesses Better for Passive Income?](./transcripts/Hbfii0BBwKo.md) — en
+318. [18 Ways You Can Make Money in Real Estate Wholesaler](./transcripts/8ZKkqAwxKy8.md) — en
+319. [10 Beliefs of Successful Real Estate Wholesalers](./transcripts/j8RW-Hw2nWQ.md) — en
+320. [LIVE Call w/ Motivated Seller - Creative Offer w/ Steven Morales | Wholesale Real Estate](./transcripts/NtOjOMxBWEQ.md) — en
+321. [Couple Saves Owner from Losing House ... Makes $93,000 from Wholesale Real Estate](./transcripts/ilKZsrHC1Dc.md) — en
+322. [Comping a Property in Real Time (PLUS 7 Steps to Comping) | Wholesale Real Estate](./transcripts/3dPJlM5fI4o.md) — en
+323. [Navy Vet Turned Real Estate Wholesale Investor - Cody Sperber \[Full Interview\]](./transcripts/o_GriFo1tzQ.md) — en
+324. [Pros + Cons of Getting a License || Real Estate Wholesalers](./transcripts/trucmBA5upc.md) — en
+325. [Real Estate Wholesale Properties in Probate - A Conversation w/ Al Nicoletti](./transcripts/wmbh_a5UnqI.md) — en
+326. [How to Recognize your Potential in Your Business  | Wholesale Real Estate](./transcripts/HxzK-Gzs9tU.md) — en
+327. [What is Driving for Dollars? | Wholesale Real Estate](./transcripts/ExU9e8IVrVE.md) — en
+328. [$650,000 in just ONE Year in the Wholesaling Business | Wholesale Real Estate](./transcripts/XOgi2TIvVpI.md) — en
+329. [How to Start Building Wholesale Opportunities | Wholesale Real Estate](./transcripts/l__gwQgonA0.md) — en
+330. [How to Comp Properties in 7 Simple Steps | Wholesale Real Estate](./transcripts/U-x2nXMGfJo.md) — en
+331. [How to get 200% More From Your Deals | Wholesale Real Estate](./transcripts/57vn2aX7V7M.md) — en
+332. [24 Year Old College Dropout Get His First Wholesale Deal | Wholesale Real Estate](./transcripts/YaT3EwBNgjg.md) — en
+333. [How to Find Hedge Funds in Your Market | Wholesale Real Estate](./transcripts/sAzehwqSKwo.md) — en
+334. [What does the 2020 Census for Real Estate Investors look like? | Wholesale Real Estate](./transcripts/9thsYXuwI9Y.md) — en
+335. [Find the Best Real Estate Deals with this Tool | Wholesale Real Estate](./transcripts/KLVHqQF4T9U.md) — en
