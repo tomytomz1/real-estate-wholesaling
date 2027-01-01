@@ -1,9 +1,9 @@
 # Disruptors — Transcript Archive
 
 > Channel: https://www.youtube.com/@DisruptorsPodcast
-> Automatically updated: 2026-12-31T17:57:14.704Z
+> Automatically updated: 2027-01-01T18:18:38.617Z
 
-333 transcripts are available across 333 long-form videos. Each transcript is stored in its own readable Markdown file.
+337 transcripts are available across 337 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
@@ -342,3 +342,7 @@ The archive checks for new uploads once every 24 hours.
 331. [Real Estate Disruptors Best of 2022](./transcripts/B0J0G7qtK4s.md) — en
 332. [Meet Bob Lachance From NHL Player To Real Estate Millionaire](./transcripts/bCZ9gD7wVoo.md) — en
 333. [What's Like Inside a NFL Locker Room](./transcripts/myVnUa1gmSM.md) — en
+334. [I Finally Won!](./transcripts/neUdEMKP6KU.md) — en
+335. [Why I Quit The NFL After Only 1 Year | Dean Rogers](./transcripts/RKdoQlQ4ooI.md) — en
+336. [Why Most People Can Never Scale](./transcripts/XqbIqBFxZ_s.md) — en
+337. [Why is no one Talking About China?](./transcripts/x0q1Km9nR5E.md) — en
