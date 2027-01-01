@@ -1,15 +1,15 @@
 # Pace Morby — Transcript Archive
 
 > Channel: https://www.youtube.com/@PaceMorby
-> Automatically updated: 2026-12-31T17:58:13.559Z
+> Automatically updated: 2027-01-01T18:19:51.258Z
 
-348 transcripts are available across 349 long-form videos. Each transcript is stored in its own readable Markdown file.
+352 transcripts are available across 352 long-form videos. Each transcript is stored in its own readable Markdown file.
 
 The archive checks for new uploads once every 24 hours.
 
 ## Videos
 
-1. [They're Making More Money Renting Beds Than Entire Houses](./transcripts/1kf2vzseuK4.md) — Transcript unavailable
+1. [They're Making More Money Renting Beds Than Entire Houses](./transcripts/1kf2vzseuK4.md) — en
 2. [We Bought a $2.5 Million RV Park With $0 Down](./transcripts/r439pA9Odjg.md) — en
 3. [How He Bought a $450,000 Duplex Without a Bank](./transcripts/nya4yqaFM7Q.md) — en
 4. [They Took Over an Abandoned Mansion With $0 Out of Pocket](./transcripts/Jx7TWufWMaQ.md) — en
@@ -358,3 +358,6 @@ The archive checks for new uploads once every 24 hours.
 347. [This Multifamily Strategy Creates New Millionaires Every Day! (Full Breakdown)](./transcripts/dh-FFjmFfBM.md) — en
 348. [The Surprising Truth About Multifamily Apartments Nobody Tells You](./transcripts/RLzUOuOf88Y.md) — en
 349. [Quit Your Job?! This NEW Strategy Will Make You $230K Per Year!](./transcripts/4a_BAkfSyWU.md) — en
+350. [How to Master Wholesaling and Go from Zero to MILLIONS in 2026!](./transcripts/uD_m4nxE2H4.md) — en
+351. [Get PAID BIG by Solving This ONE Real Estate Issue!](./transcripts/THFxz4mu9P0.md) — en
+352. [Stop Wasting Time! This Simple Trick Will 10x Your Real Estate Deal Flow](./transcripts/1cfE4tJpAKE.md) — en
